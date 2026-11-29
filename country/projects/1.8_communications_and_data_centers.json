@@ -1,0 +1,70 @@
+{
+  "version": "1.0",
+  "kind": "project",
+  "source": "1.8_communications_and_data_centers.xlsx",
+  "dt_exported": "2026-11-29T04:54:16Z",
+  "timezone": "UTC",
+  "data": {
+    "project": [
+      {
+        "key": "CP-1.8",
+        "name": "Country 1.8 Communications and data centers",
+        "category": "implementation",
+        "status": "open",
+        "priority": 2,
+        "intent": "Enable resilient distributed communications",
+        "situation": "Country-specific baseline and responsible people to be established.",
+        "objective": {
+          "summary": "Enable resilient distributed communications"
+        },
+        "parent": "CP-1"
+      }
+    ],
+    "action": [
+      {
+        "key": "CP-1.8.1",
+        "action": "1.8.1 Map connectivity and data governance rules",
+        "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Coverage and legal requirements.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 10,
+        "project": "CP-1.8"
+      },
+      {
+        "key": "CP-1.8.2",
+        "action": "1.8.2 Design redundant communications and computing",
+        "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Architecture, energy budget and failover tests.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 20,
+        "project": "CP-1.8"
+      },
+      {
+        "key": "CP-1.8.3",
+        "action": "1.8.3 Assess cybersecurity and privacy",
+        "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Risk register and independent test plan.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 30,
+        "project": "CP-1.8"
+      },
+      {
+        "key": "CP-1.8.4",
+        "action": "1.8.4 Approve service requirements",
+        "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Documented availability and data protection criteria.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 40,
+        "project": "CP-1.8"
+      }
+    ]
+  }
+}

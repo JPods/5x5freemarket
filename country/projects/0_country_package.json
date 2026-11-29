@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "kind": "project",
+  "source": "0_country_package.xlsx",
+  "dt_exported": "2026-11-29T04:54:14Z",
+  "timezone": "UTC",
+  "data": {
+    "project": [
+      {
+        "key": "CP-0",
+        "name": "Country Package",
+        "category": "implementation",
+        "status": "open",
+        "priority": 2,
+        "intent": "Stage the sixteen country projects for deploying JPods networks in a country",
+        "situation": "Draft library. Dates, budgets and named contacts are assigned locally; every action is open.",
+        "objective": {
+          "summary": "Each of the sixteen projects has responsible people, evidence and a recorded decision."
+        }
+      },
+      {
+        "key": "CP-1",
+        "name": "Country 1 Issues",
+        "category": "implementation",
+        "status": "open",
+        "priority": 2,
+        "intent": "What the country needs, measured",
+        "situation": "Draft library. Dates, budgets and named contacts are assigned locally.",
+        "objective": {
+          "summary": "Each service has a verified baseline, compared options and a decision on a pilot."
+        },
+        "parent": "CP-0"
+      },
+      {
+        "key": "CP-2",
+        "name": "Country 2 Financing",
+        "category": "implementation",
+        "status": "open",
+        "priority": 2,
+        "intent": "The rules and agreements private capital needs before it invests",
+        "situation": "Draft library. Dates, budgets and named contacts are assigned locally.",
+        "objective": {
+          "summary": "Published rules, executed agreements with verified security, and private financing commitments."
+        },
+        "parent": "CP-0"
+      },
+      {
+        "key": "CP-3",
+        "name": "Country 3 Wealth",
+        "category": "implementation",
+        "status": "open",
+        "priority": 2,
+        "intent": "What the country keeps: local value added and protected principal",
+        "situation": "Draft library. Dates, budgets and named contacts are assigned locally.",
+        "objective": {
+          "summary": "Local processing chosen on its commercial case; sovereign wealth principal protected by law."
+        },
+        "parent": "CP-0"
+      },
+      {
+        "key": "CP-4",
+        "name": "Country 4 Execution",
+        "category": "implementation",
+        "status": "open",
+        "priority": 2,
+        "intent": "Certified, built and operating",
+        "situation": "Draft library. Dates, budgets and named contacts are assigned locally.",
+        "objective": {
+          "summary": "Independent certification, commissioned infrastructure and demonstrated operating performance."
+        },
+        "parent": "CP-0"
+      }
+    ],
+    "action": []
+  }
+}

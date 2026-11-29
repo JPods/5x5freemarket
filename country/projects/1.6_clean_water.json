@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "kind": "project",
+  "source": "1.6_clean_water.xlsx",
+  "dt_exported": "2026-11-29T04:54:15Z",
+  "timezone": "UTC",
+  "data": {
+    "project": [
+      {
+        "key": "CP-1.6",
+        "name": "Country 1.6 Clean water",
+        "category": "implementation",
+        "status": "open",
+        "priority": 2,
+        "intent": "Improve safe water access",
+        "situation": "Country-specific baseline and responsible people to be established.",
+        "objective": {
+          "summary": "Improve safe water access"
+        },
+        "parent": "CP-1",
+        "group": "Water"
+      }
+    ],
+    "action": [
+      {
+        "key": "CP-1.6.1",
+        "action": "1.6.1 Map water quality, demand and supply gaps",
+        "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Water tests and service baseline.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 10,
+        "project": "CP-1.6"
+      },
+      {
+        "key": "CP-1.6.2",
+        "action": "1.6.2 Compare pipes, sealed cassettes and other delivery options",
+        "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Lifecycle cost and contamination risk assessment.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 20,
+        "project": "CP-1.6"
+      },
+      {
+        "key": "CP-1.6.3",
+        "action": "1.6.3 Design sanitation-safe handling and monitoring",
+        "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Validated cleaning, traceability and sampling plan.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 30,
+        "project": "CP-1.6"
+      },
+      {
+        "key": "CP-1.6.4",
+        "action": "1.6.4 Approve water pilot",
+        "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Health authority acceptance and service targets.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 40,
+        "project": "CP-1.6"
+      }
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+"""Build the Country Package web pages from the package itself.
+
+    python3 build_site.py
+
+Reads, beside this script:
+    projects/country-package.json   the projects and steps (made from the workbooks by xlsx_to_bundle.py)
+    projects/safety_data.md         becomes safety.html
+    projects/reciprocal-bonds.md    becomes bonds.html
+    site.json                       the words of the home page and the resource links
+
+Writes index.html, one CP-N.M.html per project, safety.html, bonds.html and resources.html.
+The pages link to the workbooks and pictures in projects/; nothing is copied. Run it again after
+the package changes. style.css is written by hand. Standard library only.
+
+Who leads a step and which steps are gates are read as make_svgs.py reads them: "Lead:" on a
+party's line makes that party the lead, on both the step is joint; priority 1 marks a gate."""
+import glob, html, json, os, re, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+LEADS = {'government': 'Government leads', 'innovator': 'Innovator leads', 'joint': 'Joint lead', 'none': 'No lead named'}
+SELF_URL = 'https://www.5x5freemarket.com/country/'
+
+
+def esc(s):
+    return html.escape(str(s), quote=True)
+
+
+def read(path):
+    with open(os.path.join(HERE, path), encoding='utf-8') as f:
+        return f.read()
+
+
+def write(name, text):
+    with open(os.path.join(HERE, name), 'w', encoding='utf-8') as f:
+        f.write(text)
+    print('wrote', name)
+
+
+def must_exist(path, used_by):
+    if not re.match(r'https?://', path) and not os.path.exists(os.path.join(HERE, path.split('#')[0])):
+        sys.exit(f'{used_by}: {path} does not exist')
+    return path
+
+
+# ---- the package
+
+def parts(action):
+    """The description's labelled lines as a dict; a line without a label continues the one above."""
+    out, key = {}, None
+    for line in action['description'].split('\n'):
+        m = re.match(r'([A-Z/]+): ?(.*)', line)
+        if m:
+            key = m.group(1); out[key] = m.group(2)
+        elif key:
+            out[key] += '\n' + line
+    return out
+
+
+def lead(p):
+    g, i = 'Lead:' in p.get('GOVERNMENT', ''), 'Lead:' in p.get('INNOVATOR', '')
+    return 'joint' if g and i else 'government' if g else 'innovator' if i else 'none'
+
+
+def role(text):
+    text = text.replace('Lead: ', '')
+    return text[:1].upper() + text[1:]
+
+
+def number(key):
+    return key.split('-', 1)[1]            # CP-2.1 -> 2.1
+
+
+def title(project):
+    """'Country 2.1 Regulatory framework' -> '2.1 Regulatory framework'."""
+    n = number(project['key'])
+    return project['name'][project['name'].index(n):]
+
+
+def workbook(project):
+    hits = glob.glob(os.path.join(HERE, 'projects', number(project['key']) + '_*.xlsx'))
+    if len(hits) != 1:
+        sys.exit(f"{project['key']}: expected one workbook projects/{number(project['key'])}_*.xlsx, found {len(hits)}")
+    return 'projects/' + os.path.basename(hits[0])
+
+
+# ---- Markdown, the part the notes use
+
+def inline(s):
+    s = esc(s)
+    s = re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', r'<a href="\2">\1</a>', s)
+    s = re.sub(r'(?<!["=>])(https?://[^\s<]+[^\s<.,;)])', r'<a href="\1">\1</a>', s)
+    return s
+
+
+def markdown(text, base):
+    """Headings, paragraphs, tables, lists and pictures. `base` is the folder the note is in:
+    a picture's path is given from the page, not from the note. Returns (h1 text, html)."""
+    out, h1, blocks = [], '', re.split(r'\n\s*\n', text.strip())
+    for block in blocks:
+        lines = block.split('\n')
+        first = lines[0]
+        m = re.match(r'(#+) (.*)', first)
+        img = re.match(r'!\[([^\]]*)\]\(([^)]+)\)$', block.strip())
+        if m:
+            level = len(m.group(1))
+            if level == 1:
+                h1 = m.group(2)
+            out.append(f'<h{level}>{inline(m.group(2))}</h{level}>')
+        elif img:
+            src = must_exist(base + img.group(2), 'picture in a note')
+            out.append(f'<figure><img src="{esc(src)}" alt="{esc(img.group(1))}"></figure>')
+        elif first.startswith('|'):
+            rows = [[c.strip() for c in line.strip().strip('|').split('|')] for line in lines]
+            head, body = rows[0], rows[2:]
+            out.append('<div class="scroll"><table><thead><tr>' + ''.join(f'<th>{inline(c)}</th>' for c in head) + '</tr></thead><tbody>'
+                       + ''.join('<tr>' + ''.join(f'<td>{inline(c)}</td>' for c in r) + '</tr>' for r in body) + '</tbody></table></div>')
+        elif re.match(r'- ', first) or re.match(r'\d+\. ', first):
+            tag = 'ul' if first.startswith('- ') else 'ol'
+            items = []
+            for line in lines:
+                m2 = re.match(r'(?:- |\d+\. )(.*)', line)
+                if m2:
+                    items.append(m2.group(1))
+                else:
+                    items[-1] += ' ' + line.strip()
+            out.append(f'<{tag}>' + ''.join(f'<li>{inline(i)}</li>' for i in items) + f'</{tag}>')
+        else:
+            out.append('<p>' + inline(' '.join(l.strip() for l in lines)) + '</p>')
+    return h1, '\n'.join(out)
+
+
+# ---- pages
+
+def shell(site, page_title, body, main_class=''):
+    nav = [('index.html', 'Home'), ('index.html#projects', 'Projects'), ('index.html#framework', 'Framework')]
+    nav += [(n['page'], n['nav']) for n in site['notes'] if n.get('nav')] + [('resources.html', 'Resources')]
+    links = ''.join(f'<a href="{h}">{esc(t)}</a>' for h, t in nav)
+    cls = f' class="{main_class}"' if main_class else ''
+    return f'''<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(page_title)} | {esc(site['site'])}</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav><div class="brand"><a href="../index.html"><span>◎</span> {esc(site['site'])}</a> <b>|</b> <a href="index.html">{esc(site['title'])}</a></div><div class="navlinks">{links}</div></nav></header>
+<main{cls}>
+{body}
+</main>
+<footer>{esc(site['footer'])}</footer>
+</body>
+</html>
+'''
+
+
+def home(site, root, clusters, children, steps):
+    hero, funded, intro = site['hero'], site['funded'], site['intro']
+    count = sum(len(children[c['key']]) for c in clusters)
+    b = [f'''<section class="hero" style="--hero:url({esc(must_exist(hero['image'], 'site.json hero'))})"><div class="hero-copy"><h1>{esc(hero['heading'])}</h1>
+<h2>{'<br>'.join(esc(l) for l in hero['lines'])}</h2><div class="accent"></div><p>{esc(hero['text'])}</p>
+<div class="buttons"><a class="button" href="#projects">Explore the {count} Projects →</a><a class="button secondary" href="#framework">How It Works</a></div></div></section>''']
+    b.append('<div class="principles">' + ''.join(
+        f'''<a href="{esc(must_exist(p['href'], 'site.json principles'))}"><span class="symbol">{esc(p['symbol'])}</span><div><strong>{esc(p['title'])}</strong><small>{esc(p['text'])}</small></div></a>'''
+        for p in site['principles']) + '</div>')
+    streams = ''.join(
+        f'''<a class="stream stream{number(c['key'])}" href="#group-{number(c['key'])}"><strong>{esc(title(c))}<small>({len(children[c['key']])} projects)</small></strong><p>{esc(c['intent'])}</p></a>'''
+        for c in clusters)
+    b.append(f'''<div class="overview" id="framework"><section class="funding"><h2>{esc(funded['heading'])}</h2><p>{esc(funded['text'])} <strong>{esc(funded['strong'])}</strong></p>
+<ul>{''.join(f'<li>{esc(i)}</li>' for i in funded['list'])}</ul></section>
+<section class="framework"><h2>The Framework: {len(clusters)} Concurrent Workstreams</h2><div class="streams">{streams}</div>
+<p class="concurrent">Concurrent workstreams: begin each as early as practical</p></section></div>''')
+    b.append('<div class="feature-grid">' + ''.join(
+        f'''<a class="feature" href="{esc(must_exist(f['href'], 'site.json features'))}"><img src="{esc(must_exist(f['image'], 'site.json features'))}" alt=""><div><strong>{esc(f['title'])}</strong><small>{esc(f['text'])}</small></div></a>'''
+        for f in site['features']) + '</div>')
+    b.append(f'''<section class="intro"><h2>{esc(intro['heading'])}</h2>{''.join(f'<p>{esc(p)}</p>' for p in intro['paragraphs'])}
+<a class="button" href="bonds.html">Reciprocal accountability</a> <a class="button outline" href="projects/country-package.xlsx">Download master action workbook</a>
+<details><summary>View complete project map</summary><a href="projects/svg/country-package.svg"><img class="diagram" src="projects/svg/country-package.svg" alt="The {count} projects and {steps} steps of the {esc(root['name'])} on one page"></a></details></section>''')
+    b.append(f'''<div id="projects"><h2>{esc(site['projects_heading'])}</h2><p>{esc(site['projects_text'])}</p></div>''')
+    for c in clusters:
+        tiles = ''
+        for p in children[c['key']]:
+            group = f" ({esc(p['group'])})" if p.get('group') else ''
+            n = number(p['key'])
+            name = title(p)[len(n) + 1:]
+            tiles += f'''<a class="tile" href="{p['key']}.html"><span class="eyebrow">PROJECT {n} · {p['_count']} STEPS</span><h3>{esc(name)}{group}</h3><p>{esc(p['intent'])}</p><span>Explore project →</span></a>'''
+        b.append(f'''<section id="group-{number(c['key'])}"><h2>{esc(title(c))}</h2><p>{esc(c['intent'])}</p><div class="tiles">{tiles}</div></section>''')
+    return shell(site, site['title'], '\n'.join(b), 'home')
+
+
+def project_page(site, project, cluster, actions):
+    t = title(project)
+    names = {i['href']: i['text'] for i in site['resources']['files']}      # a reference is shown by its name when the resources list has it
+    rows = []
+    for a in actions:
+        p = parts(a)
+        who = lead(p)
+        gate = '<span class="gate" title="Gate: must be in place before the work goes on">◆ Gate</span>' if a.get('priority') == 1 else ''
+        refs = [u for u in p.get('REFERENCES', '').split() if u != SELF_URL]
+        ref_row = f'''<dt>References</dt><dd>{' · '.join(f'<a href="{esc(u)}">{esc(names.get(u, u))}</a>' for u in refs)}</dd>''' if refs else ''
+        rows.append(f'''<li id="{a['key']}"><h3>{esc(a['action'])} {gate}</h3>
+<p class="who"><span class="dot {who}"></span>{LEADS[who]}<span class="key">{a['key']}</span></p>
+<dl><dt>Government</dt><dd>{esc(role(p.get('GOVERNMENT', '')))}</dd>
+<dt>Innovator</dt><dd>{esc(role(p.get('INNOVATOR', '')))}</dd>
+<dt>Evidence or decision</dt><dd>{esc(p.get('EVIDENCE/DECISION', ''))}</dd>
+<dt>Completion</dt><dd>{esc(p.get('COMPLETION', ''))}</dd>{ref_row}</dl></li>''')
+    svg = must_exist(f"projects/svg/{project['key']}.svg", project['key'])
+    prompt = site['prompt'].format(title=t)
+    body = f'''<a href="index.html#group-{number(cluster['key'])}">← {esc(title(cluster))}</a>
+<h1>{esc(t)}</h1>
+<p class="lead">{esc(project['intent'])}</p>
+<a class="button" href="{esc(workbook(project))}">Download action workbook</a> <a class="button outline" href="{svg}">Picture of the steps</a>
+<section><h2>Steps and evidence</h2>
+<p class="legend"><span class="dot government"></span>Government leads <span class="dot innovator"></span>Innovator leads <span class="dot joint"></span>Joint lead <span class="gate">◆ Gate</span> must be in place before the work goes on</p>
+<ol class="steps">
+{chr(10).join(rows)}
+</ol>
+<p>Assign named government and innovator personnel and deadlines in your local project copy.</p></section>
+<section><h2>Verify independently</h2><pre id="prompt">{esc(prompt)}</pre><button onclick="navigator.clipboard.writeText(document.getElementById('prompt').innerText)">Copy AI prompt</button></section>'''
+    return shell(site, t, body)
+
+
+def note_page(site, note):
+    h1, body = markdown(read(note['source']), os.path.dirname(note['source']) + '/')
+    return shell(site, h1, body + f'''\n<p><a href="{esc(note['source'])}">This page as Markdown</a></p>''')
+
+
+def resources(site):
+    r = site['resources']
+    links = lambda items: ''.join(f'''<li><a href="{esc(must_exist(i['href'], 'site.json resources'))}">{esc(i['text'])}</a></li>''' for i in items)
+    body = f'''<h1>{esc(r['heading'])}</h1><p>{esc(r['text'])}</p><ul>{links(r['files'])}</ul><p>{esc(r['files_note'])}</p>
+<h2>{esc(r['international_heading'])}</h2><p>{esc(r['international_text'])}</p><ul>{links(r['international'])}</ul>'''
+    return shell(site, r['heading'], body)
+
+
+def main():
+    site = json.loads(read('site.json'))
+    data = json.loads(read('projects/country-package.json'))['data']
+    projects, actions = data['project'], data['action']
+    root = next(p for p in projects if not p.get('parent'))
+    clusters = [p for p in projects if p.get('parent') == root['key']]
+    children = {c['key']: [p for p in projects if p.get('parent') == c['key']] for c in clusters}
+    by_project = {}
+    for a in sorted(actions, key=lambda a: a['sequence']):
+        by_project.setdefault(a['project'], []).append(a)
+    pages = 0
+    for c in clusters:
+        for p in children[c['key']]:
+            p['_count'] = len(by_project.get(p['key'], []))
+            write(p['key'] + '.html', project_page(site, p, c, by_project.get(p['key'], [])))
+            pages += 1
+    for note in site['notes']:
+        write(note['page'], note_page(site, note))
+    write('resources.html', resources(site))
+    write('index.html', home(site, root, clusters, children, len(actions)))
+    print(f'{pages} project pages, {len(actions)} steps')
+
+
+if __name__ == '__main__':
+    main()

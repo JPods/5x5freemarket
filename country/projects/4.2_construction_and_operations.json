@@ -1,0 +1,92 @@
+{
+  "version": "1.0",
+  "kind": "project",
+  "source": "4.2_construction_and_operations.xlsx",
+  "dt_exported": "2026-11-29T04:54:17Z",
+  "timezone": "UTC",
+  "data": {
+    "project": [
+      {
+        "key": "CP-4.2",
+        "name": "Country 4.2 Construction and operations",
+        "category": "implementation",
+        "status": "open",
+        "priority": 2,
+        "intent": "Deliver functioning commercially operated assets",
+        "situation": "Country-specific baseline and responsible people to be established.",
+        "objective": {
+          "summary": "Deliver functioning commercially operated assets"
+        },
+        "parent": "CP-4"
+      }
+    ],
+    "action": [
+      {
+        "key": "CP-4.2.1",
+        "action": "4.2.1 Finalize procurement and construction schedule",
+        "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Funded schedule and qualified suppliers.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 10,
+        "project": "CP-4.2"
+      },
+      {
+        "key": "CP-4.2.2",
+        "action": "4.2.2 Construct and commission infrastructure",
+        "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Inspection records and as-built documentation.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 20,
+        "project": "CP-4.2"
+      },
+      {
+        "key": "CP-4.2.3",
+        "action": "4.2.3 Verify ROW restoration and compliance",
+        "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Inspection and public safety records.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 30,
+        "project": "CP-4.2"
+      },
+      {
+        "key": "CP-4.2.4",
+        "action": "4.2.4 Demonstrate operating performance",
+        "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Revenue, reliability, energy and safety records.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 40,
+        "project": "CP-4.2"
+      },
+      {
+        "key": "CP-4.2.5",
+        "action": "4.2.5 Review expansion or remediation",
+        "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Audited results and decision.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 50,
+        "project": "CP-4.2"
+      },
+      {
+        "key": "CP-4.2.6",
+        "action": "4.2.6 Maintain reciprocal security during operations",
+        "description": "GOVERNMENT: Lead: Government contract administrator.\nINNOVATOR: Lead: Innovator operations and finance leads.\nEVIDENCE/DECISION: Current removal and compensation bonds, renewal dates, updated valuations and public exposure disclosures; record deficiencies and corrective actions.\nCOMPLETION: Responsible people verify evidence and record approval or no-go decision.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 1,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 60,
+        "project": "CP-4.2"
+      }
+    ]
+  }
+}

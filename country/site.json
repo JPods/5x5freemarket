@@ -1,0 +1,77 @@
+{
+  "site": "5X5 Free Market",
+  "title": "Country Package",
+  "footer": "5X5 Free Market · Country Package · Draft for review · Technology and vendor neutral",
+  "hero": {
+    "heading": "The Country Package",
+    "lines": ["Create Local Wealth. Live Within a Solar Budget.", "Preserve Wealth for Future Generations."],
+    "text": "A fundable framework for privately financed infrastructure, energy self-reliance and sovereign wealth, based on liberty to innovate and reciprocal accountability.",
+    "image": "images/mobility.webp"
+  },
+  "principles": [
+    {"symbol": "⚙", "title": "Liberty to Innovate", "text": "Technology and vendor neutrality", "href": "CP-2.1.html"},
+    {"symbol": "▤", "title": "Private Funding", "text": "Market-based, no monopolies", "href": "CP-2.3.html"},
+    {"symbol": "◇", "title": "Reciprocal Accountability", "text": "Each party bonds its commitments", "href": "bonds.html"},
+    {"symbol": "♧", "title": "For Posterity", "text": "Preserve the capacity of future generations to prosper", "href": "CP-3.2.html"}
+  ],
+  "funded": {
+    "heading": "What We Believe Can Be Funded",
+    "text": "The Country Package describes what we believe can be funded.",
+    "strong": "Changes are negotiable, if they are fundable.",
+    "list": [
+      "Predictable and enforceable rules",
+      "Proven, insurable safety standards (ASTM F24 and like)",
+      "Private capital with public accountability",
+      "Concurrent execution for speed and scale"
+    ]
+  },
+  "features": [
+    {"title": "Transportation", "text": "Safer, more efficient, lower cost", "image": "images/mobility.webp", "href": "CP-1.4.html"},
+    {"title": "Energy", "text": "Live within a solar budget", "image": "images/energy.webp", "href": "CP-1.2.html"},
+    {"title": "Local Value Added", "text": "Manufacture, assemble and create jobs", "image": "images/manufacturing.webp", "href": "CP-3.1.html"},
+    {"title": "Sovereign Wealth", "text": "Preserve wealth for posterity", "image": "images/wealth.webp", "href": "CP-3.2.html"}
+  ],
+  "intro": {
+    "heading": "Secure the Blessings of Liberty for Posterity",
+    "paragraphs": [
+      "If there is uncertainty, capital will not invest. Specialty regulations are not fundable. Governments establish proven safety standards and bond their commitments; innovators provide removal and restoration bonds and private construction capital. Changes to the framework must justify themselves to those who will invest.",
+      "Each country implementation uses a separate company and database. Sovereign wealth preservation depends ultimately on cultural self-discipline, public disclosure and accountability. Principal is not for direct spending; initially it may back bonds secured by functioning assets, with a transition toward earnings-only backing."
+    ]
+  },
+  "projects_heading": "Understand · Verify · Implement",
+  "projects_text": "Numbers are addresses, not a schedule. Work can proceed in parallel; dates and named contacts are assigned locally.",
+  "prompt": "Review project {title} for [country]. Identify applicable laws, current primary data, missing evidence, alternatives, risks and decision criteria for every numbered action. Distinguish verified facts from assumptions. Propose responsible government and innovator roles and realistic deadlines. Do not assume funding or approvals.",
+  "notes": [
+    {"page": "safety.html", "source": "projects/safety_data.md", "nav": "Evidence"},
+    {"page": "bonds.html", "source": "projects/reciprocal-bonds.md"}
+  ],
+  "resources": {
+    "heading": "Resources and implementation files",
+    "text": "Download, adapt and independently verify. Google Workspace and WebClerk are optional.",
+    "files": [
+      {"text": "Consolidated project workbook", "href": "projects/country-package.xlsx"},
+      {"text": "Parent project workbook", "href": "projects/0_country_package.xlsx"},
+      {"text": "Master action list (Markdown)", "href": "projects/country-actions.md"},
+      {"text": "Staging example XLSX", "href": "project-staging-example.xlsx"},
+      {"text": "Staging example JSON", "href": "project-staging-example.json"},
+      {"text": "Published Google Sheets staging example", "href": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQWkbh3r74mJjrb12p4BAIWdGbvKyqh-FSYrmXoMEGRwmZUiyoc17AdTCK4n4eOPA-mqZIckMtBXFcN/pubhtml"},
+      {"text": "Prime Law", "href": "https://library.jpods.com/primelaw/"},
+      {"text": "JPods metrics, an example technology", "href": "https://www.jpods.com/metrics"},
+      {"text": "Example MOU", "href": "https://docs.google.com/document/d/e/2PACX-1vTpoWlyibzi77VwskZ3vW2Twnu7VqW4NFdSR5MZMJcJLWo6rDRTxjqPhDzD9dyj2TZR8DRMmEdOEBQA/pub"},
+      {"text": "Example franchise agreement", "href": "https://docs.google.com/document/d/e/2PACX-1vSlNZsIAvl21x1jke2yyKcDpTr1kJ9vWTObo4uJxgtC3qgZEIEwsPBk3Yz56ijGnfBfx_SUGrEu55Go/pub"},
+      {"text": "Example MOU (PDF)", "href": "sources/MOU_MOA_2026-04-28.pdf"},
+      {"text": "Example franchise agreement (PDF)", "href": "sources/5X5Standard_Franchise_MS-2024-04-12.pdf"}
+    ],
+    "files_note": "These are examples, not mandatory vendor agreements.",
+    "international_heading": "Potential international resources",
+    "international_text": "Investigate eligibility; no funding or guarantees are assumed.",
+    "international": [
+      {"text": "World Bank", "href": "https://www.worldbank.org/"},
+      {"text": "IFC", "href": "https://www.ifc.org/"},
+      {"text": "MIGA", "href": "https://www.miga.org/"},
+      {"text": "UNIDO", "href": "https://www.unido.org/"},
+      {"text": "UNDP", "href": "https://www.undp.org/"},
+      {"text": "Green Climate Fund", "href": "https://www.greenclimate.fund/"}
+    ]
+  }
+}

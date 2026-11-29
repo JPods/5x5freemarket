@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "kind": "project",
+  "source": "1.2_solar_budget.xlsx",
+  "dt_exported": "2026-11-29T04:54:14Z",
+  "timezone": "UTC",
+  "data": {
+    "project": [
+      {
+        "key": "CP-1.2",
+        "name": "Country 1.2 Solar budget",
+        "category": "implementation",
+        "status": "open",
+        "priority": 2,
+        "intent": "Balance transport and manufacturing within renewable energy supply",
+        "situation": "Country-specific baseline and responsible people to be established.",
+        "objective": {
+          "summary": "Balance transport and manufacturing within renewable energy supply"
+        },
+        "parent": "CP-1",
+        "group": "Energy"
+      }
+    ],
+    "action": [
+      {
+        "key": "CP-1.2.1",
+        "action": "1.2.1 Compile local solar and energy demand data",
+        "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Seasonal resource and consumption datasets.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 10,
+        "project": "CP-1.2"
+      },
+      {
+        "key": "CP-1.2.2",
+        "action": "1.2.2 Model generation and end-use demand",
+        "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Hourly and seasonal energy balance including losses.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 20,
+        "project": "CP-1.2"
+      },
+      {
+        "key": "CP-1.2.3",
+        "action": "1.2.3 Compare efficiency and generation alternatives",
+        "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Measured or projected kWh per service unit, clearly distinguished.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 30,
+        "project": "CP-1.2"
+      },
+      {
+        "key": "CP-1.2.4",
+        "action": "1.2.4 Agree energy self-reliance targets",
+        "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Reviewed budget and shortfall response plan.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 40,
+        "project": "CP-1.2"
+      }
+    ]
+  }
+}

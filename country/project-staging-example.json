@@ -1,0 +1,175 @@
+{
+  "version": "1.0",
+  "kind": "project",
+  "source": "project-staging-example.xlsx",
+  "dt_exported": "2026-11-28T23:24:52Z",
+  "timezone": "America/Chicago",
+  "data": {
+    "project": [
+      {
+        "key": "P1",
+        "name": "Warehouse reorganization",
+        "category": "implementation",
+        "status": "open",
+        "priority": 2,
+        "intent": "Cut pick time in half before the spring season",
+        "situation": "Fast movers are at the back; pickers walk the full aisle for most orders.",
+        "objective": {
+          "summary": "Fast movers within 10 m of packing; every bin labelled and counted."
+        },
+        "logistics": {
+          "budget": 12000
+        },
+        "dt_start": 1796191199000,
+        "dt_end": 1801288799000
+      }
+    ],
+    "action": [
+      {
+        "key": "A1",
+        "action": "Rank items by picks per week",
+        "description": "Use the last 13 weeks of invoices.",
+        "assigned_to": [
+          {
+            "email": "accounting.employee@demo.fake"
+          }
+        ],
+        "status": "open",
+        "priority": 1,
+        "action_type": "task",
+        "kanban_column": "Planning",
+        "difficulty": 3,
+        "dt_start": 1796191199000,
+        "dt_deadline": 1796450399000,
+        "duration": 4,
+        "sequence": 10,
+        "project": "P1"
+      },
+      {
+        "key": "A2",
+        "action": "Draw the new bin map",
+        "description": "Top 40 items nearest packing.",
+        "assigned_to": [
+          {
+            "email": "warehouse.employee@demo.fake"
+          }
+        ],
+        "status": "open",
+        "priority": 1,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "difficulty": 5,
+        "dt_start": 1796709599000,
+        "dt_deadline": 1797055199000,
+        "duration": 5,
+        "sequence": 20,
+        "project": "P1"
+      },
+      {
+        "key": "A3",
+        "action": "Walk the map with the pickers",
+        "assigned_to": [
+          {
+            "email": "warehouse.employee@demo.fake"
+          },
+          {
+            "email": "support.employee@demo.fake"
+          }
+        ],
+        "status": "open",
+        "priority": 2,
+        "action_type": "meeting",
+        "kanban_column": "Backlog",
+        "difficulty": 2,
+        "dt_start": 1797314399000,
+        "dt_deadline": 1797314399000,
+        "duration": 1,
+        "sequence": 30,
+        "parent": "A2",
+        "project": "P1"
+      },
+      {
+        "key": "A4",
+        "action": "Order bin labels and shelf tags",
+        "description": "Quote from two vendors.",
+        "assigned_to": [
+          {
+            "email": "admin.employee@demo.fake"
+          }
+        ],
+        "status": "open",
+        "priority": 2,
+        "action_type": "email",
+        "kanban_column": "Backlog",
+        "difficulty": 2,
+        "dt_start": 1796709599000,
+        "dt_deadline": 1796882399000,
+        "duration": 3,
+        "sequence": 40,
+        "project": "P1"
+      },
+      {
+        "key": "A5",
+        "action": "Move stock to the new bins",
+        "description": "One aisle per evening; count each bin as it is filled.",
+        "assigned_to": [
+          {
+            "email": "warehouse.employee@demo.fake"
+          }
+        ],
+        "status": "open",
+        "priority": 1,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "difficulty": 13,
+        "dt_start": 1799128799000,
+        "dt_deadline": 1800079199000,
+        "duration": 10,
+        "sequence": 50,
+        "parent": "A2",
+        "project": "P1"
+      },
+      {
+        "key": "A6",
+        "action": "Tell customers about faster shipping",
+        "assigned_to": [
+          {
+            "email": "sales.employee@demo.fake"
+          }
+        ],
+        "status": "open",
+        "priority": 3,
+        "action_type": "email",
+        "kanban_column": "Backlog",
+        "difficulty": 2,
+        "dt_start": 1800338399000,
+        "dt_deadline": 1800683999000,
+        "duration": 5,
+        "sequence": 60,
+        "parent": "A5",
+        "project": "P1"
+      },
+      {
+        "key": "A7",
+        "action": "Measure pick time for two weeks",
+        "description": "Compare with the December baseline.",
+        "assigned_to": [
+          {
+            "email": "production.employee@demo.fake"
+          }
+        ],
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "difficulty": 3,
+        "dt_start": 1800338399000,
+        "dt_deadline": 1801288799000,
+        "duration": 10,
+        "sequence": 70,
+        "parent": "A5",
+        "project": "P1"
+      }
+    ]
+  }
+}

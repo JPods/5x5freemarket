@@ -1,0 +1,70 @@
+{
+  "version": "1.0",
+  "kind": "project",
+  "source": "1.1_national_economic_baseline.xlsx",
+  "dt_exported": "2026-11-29T04:54:14Z",
+  "timezone": "UTC",
+  "data": {
+    "project": [
+      {
+        "key": "CP-1.1",
+        "name": "Country 1.1 National economic baseline",
+        "category": "implementation",
+        "status": "open",
+        "priority": 2,
+        "intent": "Establish a verified country baseline",
+        "situation": "Country-specific baseline and responsible people to be established.",
+        "objective": {
+          "summary": "Establish a verified country baseline"
+        },
+        "parent": "CP-1"
+      }
+    ],
+    "action": [
+      {
+        "key": "CP-1.1.1",
+        "action": "1.1.1 Compile population, trade and resource data",
+        "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Dated official statistics with sources.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 10,
+        "project": "CP-1.1"
+      },
+      {
+        "key": "CP-1.1.2",
+        "action": "1.1.2 Measure transport, energy and water service baseline",
+        "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Demand, costs, imports, safety and service gaps.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 20,
+        "project": "CP-1.1"
+      },
+      {
+        "key": "CP-1.1.3",
+        "action": "1.1.3 Estimate addressable demand and household savings",
+        "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Transparent assumptions and sensitivity analysis.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 30,
+        "project": "CP-1.1"
+      },
+      {
+        "key": "CP-1.1.4",
+        "action": "1.1.4 Approve baseline and data gaps",
+        "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Reviewed dataset and prioritized gaps.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 40,
+        "project": "CP-1.1"
+      }
+    ]
+  }
+}

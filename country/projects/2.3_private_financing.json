@@ -1,0 +1,81 @@
+{
+  "version": "1.0",
+  "kind": "project",
+  "source": "2.3_private_financing.xlsx",
+  "dt_exported": "2026-11-29T04:54:16Z",
+  "timezone": "UTC",
+  "data": {
+    "project": [
+      {
+        "key": "CP-2.3",
+        "name": "Country 2.3 Private financing",
+        "category": "implementation",
+        "status": "open",
+        "priority": 2,
+        "intent": "Mobilize private construction capital",
+        "situation": "Country-specific baseline and responsible people to be established.",
+        "objective": {
+          "summary": "Mobilize private construction capital"
+        },
+        "parent": "CP-2"
+      }
+    ],
+    "action": [
+      {
+        "key": "CP-2.3.1",
+        "action": "2.3.1 Build commercial model and capital plan",
+        "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Demand sensitivities, costs and cash flows.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 10,
+        "project": "CP-2.3"
+      },
+      {
+        "key": "CP-2.3.2",
+        "action": "2.3.2 Identify investors and development institutions",
+        "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Eligibility and documented investor interest, not assumed commitments.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 20,
+        "project": "CP-2.3"
+      },
+      {
+        "key": "CP-2.3.3",
+        "action": "2.3.3 Confirm absence of public construction funding or guarantees",
+        "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Written fiscal and legal review.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 30,
+        "project": "CP-2.3"
+      },
+      {
+        "key": "CP-2.3.4",
+        "action": "2.3.4 Verify political-risk protection before financial close",
+        "description": "GOVERNMENT: Government treasury.\nINNOVATOR: Lead: Innovator finance lead and lenders.\nEVIDENCE/DECISION: Independent review of compensation security, issuer credit, enforceability, currency and coverage gaps; consider political-risk insurance as supplementary protection. No government guarantee of construction or returns.\nCOMPLETION: Responsible people verify evidence and record approval or no-go decision.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 1,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 40,
+        "project": "CP-2.3"
+      },
+      {
+        "key": "CP-2.3.5",
+        "action": "2.3.5 Secure private financing commitments",
+        "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Executed commitments and conditions precedent.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/country/",
+        "status": "open",
+        "priority": 2,
+        "action_type": "task",
+        "kanban_column": "Backlog",
+        "sequence": 50,
+        "project": "CP-2.3"
+      }
+    ]
+  }
+}
