@@ -88,7 +88,7 @@ def workbook(project):
 
 def inline(s):
     s = esc(s)
-    s = re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', r'<a href="\2">\1</a>', s)
+    s = re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>', s)
     s = re.sub(r'(?<!["=>])(https?://[^\s<]+[^\s<.,;)])', r'<a href="\1">\1</a>', s)
     return s
 

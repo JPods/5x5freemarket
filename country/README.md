@@ -68,6 +68,8 @@ in JPods tools they mean inbound and outbound.
 
 - `projects/reciprocal-bonds.md`: each party bonds its commitments; the government bond is forfeit
   if it changes the agreed rules (steps 2.1.3, 2.2.5, 2.2.6).
+- `projects/environment.md`: the environmental standard and the steps that measure it.
+- `projects/rights-of-way.md`: the 5X5 Standard for use of public ways, rejection, restoration and removal.
 - `projects/safety_data.md`: the safety and cost figures behind step 2.1.2, with sources and a
   list of what is not yet sourced.
 
@@ -75,15 +77,18 @@ in JPods tools they mean inbound and outbound.
 
     python3 build_site.py
 
-writes `index.html`, one page per project (`CP-2.1.html` ...), `safety.html`, `bonds.html` and
-`resources.html` from `projects/country-package.json`, the two notes above and `site.json`.
+writes `index.html`, one page per project (`CP-2.1.html` ...), a page per note (`safety.html`,
+`environment.html`, `rights-of-way.html`, `bonds.html`) and `resources.html` from
+`projects/country-package.json`, the notes above and `site.json`. A link in a note is written
+as the page sees it (`CP-2.1.html#CP-2.1.5`, `sources/...`).
 Nothing is copied: the pages link to the workbooks and pictures in `projects/`. Run it again
 after the package or a note changes; a link to a file that is not there stops the build.
 
 | To change | Edit | Then |
 |---|---|---|
 | A project or step | its workbook, then `xlsx_to_bundle.py` and `make_svgs.py` | `build_site.py` |
-| The safety or bonds page | `projects/safety_data.md`, `projects/reciprocal-bonds.md` | `build_site.py` |
+| A note's page | its Markdown file in `projects/` | `build_site.py` |
+| Add a page | a Markdown file in `projects/` and a line in `notes` in `site.json` | `build_site.py` |
 | Home page words, resource links | `site.json` | `build_site.py` |
 | Colours and layout | `style.css` | nothing |
 

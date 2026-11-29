@@ -42,7 +42,9 @@
   "projects_text": "Numbers are addresses, not a schedule. Work can proceed in parallel; dates and named contacts are assigned locally.",
   "prompt": "Review project {title} for [country]. Identify applicable laws, current primary data, missing evidence, alternatives, risks and decision criteria for every numbered action. Distinguish verified facts from assumptions. Propose responsible government and innovator roles and realistic deadlines. Do not assume funding or approvals.",
   "notes": [
-    {"page": "safety.html", "source": "projects/safety_data.md", "nav": "Evidence"},
+    {"page": "safety.html", "source": "projects/safety_data.md", "nav": "Safety"},
+    {"page": "environment.html", "source": "projects/environment.md", "nav": "Environment"},
+    {"page": "rights-of-way.html", "source": "projects/rights-of-way.md", "nav": "Rights of Way"},
     {"page": "bonds.html", "source": "projects/reciprocal-bonds.md"}
   ],
   "resources": {
