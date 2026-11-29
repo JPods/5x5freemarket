@@ -31,6 +31,7 @@ def read(path):
 
 
 def write(name, text):
+    text = re.sub(r'<a href="(https?://[^"]*)"', r'<a href="\1" target="_blank" rel="noopener"', text)   # every outside link opens in a new tab
     with open(os.path.join(HERE, name), 'w', encoding='utf-8') as f:
         f.write(text)
     print('wrote', name)
