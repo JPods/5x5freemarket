@@ -1,0 +1,1127 @@
+{
+ "version": 1,
+ "kind": "project",
+ "source": "../country/projects/country-package.json and city.json",
+ "dt_exported": "2026-11-30T23:53:49Z",
+ "timezone": "UTC",
+ "data": {
+  "project": [
+   {
+    "key": "CY-0",
+    "name": "City Package",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "Stage the sixteen city projects for deploying JPods networks in a city",
+    "situation": "Draft library. Dates, budgets and named contacts are assigned locally; every action is open.",
+    "objective": {
+     "summary": "Each of the sixteen projects has responsible people, evidence and a recorded decision."
+    }
+   },
+   {
+    "key": "CY-1",
+    "name": "City 1 Issues",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "What the city needs, measured",
+    "situation": "Draft library. Dates, budgets and named contacts are assigned locally.",
+    "objective": {
+     "summary": "Each service has a verified baseline, compared options and a decision on a pilot."
+    },
+    "parent": "CY-0"
+   },
+   {
+    "key": "CY-1.1",
+    "name": "City 1.1 Economic baseline",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "Establish a verified city baseline",
+    "situation": "City-specific baseline and responsible people to be established.",
+    "objective": {
+     "summary": "Establish a verified city baseline"
+    },
+    "parent": "CY-1"
+   },
+   {
+    "key": "CY-1.2",
+    "name": "City 1.2 Solar budget",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "Balance transport and manufacturing within renewable energy supply",
+    "situation": "City-specific baseline and responsible people to be established.",
+    "objective": {
+     "summary": "Balance transport and manufacturing within renewable energy supply"
+    },
+    "parent": "CY-1",
+    "group": "Energy"
+   },
+   {
+    "key": "CY-1.3",
+    "name": "City 1.3 Energy storage",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "Provide reliable energy across variable supply",
+    "situation": "City-specific baseline and responsible people to be established.",
+    "objective": {
+     "summary": "Provide reliable energy across variable supply"
+    },
+    "parent": "CY-1",
+    "group": "Energy"
+   },
+   {
+    "key": "CY-1.4",
+    "name": "City 1.4 Mobility networks",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "Plan safe and efficient mobility services",
+    "situation": "City-specific baseline and responsible people to be established.",
+    "objective": {
+     "summary": "Plan safe and efficient mobility services"
+    },
+    "parent": "CY-1",
+    "group": "Mobility"
+   },
+   {
+    "key": "CY-1.5",
+    "name": "City 1.5 Cargo and Physical Internet",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "Improve freight interoperability and logistics",
+    "situation": "City-specific baseline and responsible people to be established.",
+    "objective": {
+     "summary": "Improve freight interoperability and logistics"
+    },
+    "parent": "CY-1",
+    "group": "Mobility"
+   },
+   {
+    "key": "CY-1.6",
+    "name": "City 1.6 Clean water",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "Improve safe water access",
+    "situation": "City-specific baseline and responsible people to be established.",
+    "objective": {
+     "summary": "Improve safe water access"
+    },
+    "parent": "CY-1",
+    "group": "Water"
+   },
+   {
+    "key": "CY-1.7",
+    "name": "City 1.7 Sewage and sanitation",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "Enable safe collection and treatment",
+    "situation": "City-specific baseline and responsible people to be established.",
+    "objective": {
+     "summary": "Enable safe collection and treatment"
+    },
+    "parent": "CY-1",
+    "group": "Water"
+   },
+   {
+    "key": "CY-1.8",
+    "name": "City 1.8 Communications and data centers",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "Enable resilient distributed communications",
+    "situation": "City-specific baseline and responsible people to be established.",
+    "objective": {
+     "summary": "Enable resilient distributed communications"
+    },
+    "parent": "CY-1"
+   },
+   {
+    "key": "CY-1.9",
+    "name": "City 1.9 Economic Lifeboats",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "Maintain critical services during disasters",
+    "situation": "City-specific baseline and responsible people to be established.",
+    "objective": {
+     "summary": "Maintain critical services during disasters"
+    },
+    "parent": "CY-1"
+   },
+   {
+    "key": "CY-2",
+    "name": "City 2 Financing",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "The rules and agreements private capital needs before it invests",
+    "situation": "Draft library. Dates, budgets and named contacts are assigned locally.",
+    "objective": {
+     "summary": "Published rules, executed agreements with verified security, and private financing commitments."
+    },
+    "parent": "CY-0"
+   },
+   {
+    "key": "CY-2.1",
+    "name": "City 2.1 Regulatory framework",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "Establish non-exclusive performance-based access",
+    "situation": "City-specific baseline and responsible people to be established.",
+    "objective": {
+     "summary": "Establish non-exclusive performance-based access"
+    },
+    "parent": "CY-2"
+   },
+   {
+    "key": "CY-2.2",
+    "name": "City 2.2 MOU and franchise agreements",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "Establish predictable commercial rights and obligations",
+    "situation": "City-specific baseline and responsible people to be established.",
+    "objective": {
+     "summary": "Establish predictable commercial rights and obligations"
+    },
+    "parent": "CY-2"
+   },
+   {
+    "key": "CY-2.3",
+    "name": "City 2.3 Private financing",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "Mobilize private construction capital",
+    "situation": "City-specific baseline and responsible people to be established.",
+    "objective": {
+     "summary": "Mobilize private construction capital"
+    },
+    "parent": "CY-2"
+   },
+   {
+    "key": "CY-3",
+    "name": "City 3 Wealth",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "What the city keeps: local value added and protected principal",
+    "situation": "Draft library. Dates, budgets and named contacts are assigned locally.",
+    "objective": {
+     "summary": "Local supply chosen on its commercial case; the principal of the city's fund protected by law."
+    },
+    "parent": "CY-0"
+   },
+   {
+    "key": "CY-3.1",
+    "name": "City 3.1 Local value added",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "Identify commercially viable local supply and manufacture",
+    "situation": "City-specific baseline and responsible people to be established.",
+    "objective": {
+     "summary": "Identify commercially viable local supply and manufacture"
+    },
+    "parent": "CY-3"
+   },
+   {
+    "key": "CY-3.2",
+    "name": "City 3.2 Sovereign fund and refinancing",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "Preserve principal and optionally recycle capital against functioning assets",
+    "situation": "City-specific baseline and responsible people to be established.",
+    "objective": {
+     "summary": "Preserve principal and optionally recycle capital against functioning assets"
+    },
+    "parent": "CY-3"
+   },
+   {
+    "key": "CY-4",
+    "name": "City 4 Execution",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "Certified, built and operating",
+    "situation": "Draft library. Dates, budgets and named contacts are assigned locally.",
+    "objective": {
+     "summary": "Independent certification, commissioned infrastructure and demonstrated operating performance."
+    },
+    "parent": "CY-0"
+   },
+   {
+    "key": "CY-4.1",
+    "name": "City 4.1 Engineering and certification",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "Demonstrate compliance before service",
+    "situation": "City-specific baseline and responsible people to be established.",
+    "objective": {
+     "summary": "Demonstrate compliance before service"
+    },
+    "parent": "CY-4"
+   },
+   {
+    "key": "CY-4.2",
+    "name": "City 4.2 Construction and operations",
+    "category": "implementation",
+    "status": "open",
+    "priority": 2,
+    "intent": "Deliver functioning commercially operated assets",
+    "situation": "City-specific baseline and responsible people to be established.",
+    "objective": {
+     "summary": "Deliver functioning commercially operated assets"
+    },
+    "parent": "CY-4"
+   }
+  ],
+  "action": [
+   {
+    "key": "CY-1.1.1",
+    "action": "1.1.1 Compile population, employment and tax-base data",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Dated official statistics with sources.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 10,
+    "project": "CY-1.1"
+   },
+   {
+    "key": "CY-1.1.2",
+    "action": "1.1.2 Measure transport, energy and water service baseline",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Demand, costs, money leaving the city for fuel and vehicles, safety and service gaps.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 20,
+    "project": "CY-1.1"
+   },
+   {
+    "key": "CY-1.1.3",
+    "action": "1.1.3 Estimate addressable demand and household savings",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Transparent assumptions and sensitivity analysis.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 30,
+    "project": "CY-1.1"
+   },
+   {
+    "key": "CY-1.1.4",
+    "action": "1.1.4 Approve baseline and data gaps",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Reviewed dataset and prioritized gaps.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 40,
+    "project": "CY-1.1"
+   },
+   {
+    "key": "CY-1.2.1",
+    "action": "1.2.1 Compile local solar and energy demand data",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Seasonal resource and consumption datasets.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 10,
+    "project": "CY-1.2"
+   },
+   {
+    "key": "CY-1.2.2",
+    "action": "1.2.2 Model generation and end-use demand",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Hourly and seasonal energy balance including losses.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 20,
+    "project": "CY-1.2"
+   },
+   {
+    "key": "CY-1.2.3",
+    "action": "1.2.3 Compare efficiency and generation alternatives",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Measured or projected kWh per service unit, clearly distinguished.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 30,
+    "project": "CY-1.2"
+   },
+   {
+    "key": "CY-1.2.4",
+    "action": "1.2.4 Agree energy self-reliance targets",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Reviewed budget and shortfall response plan.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 40,
+    "project": "CY-1.2"
+   },
+   {
+    "key": "CY-1.3.1",
+    "action": "1.3.1 Model storage duration and critical loads",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Load profiles and reliability scenarios.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 10,
+    "project": "CY-1.3"
+   },
+   {
+    "key": "CY-1.3.2",
+    "action": "1.3.2 Compare storage technologies and safety",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Lifecycle cost, losses and hazard assessment.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 20,
+    "project": "CY-1.3"
+   },
+   {
+    "key": "CY-1.3.3",
+    "action": "1.3.3 Identify permitting and emergency requirements",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Applicable codes and response requirements.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 30,
+    "project": "CY-1.3"
+   },
+   {
+    "key": "CY-1.3.4",
+    "action": "1.3.4 Select storage strategy",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Verified capacity and acceptance criteria.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 40,
+    "project": "CY-1.3"
+   },
+   {
+    "key": "CY-1.4.1",
+    "action": "1.4.1 Map ROW, settlements and existing transit",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: GIS layers and access constraints.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 10,
+    "project": "CY-1.4"
+   },
+   {
+    "key": "CY-1.4.2",
+    "action": "1.4.2 Compare network and competing mobility designs",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Demand, accessibility, capacity and energy models.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 20,
+    "project": "CY-1.4"
+   },
+   {
+    "key": "CY-1.4.3",
+    "action": "1.4.3 Develop phased route and station plans",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Costed concept and connection points.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 30,
+    "project": "CY-1.4"
+   },
+   {
+    "key": "CY-1.4.4",
+    "action": "1.4.4 Review safety, affordability and environmental impacts",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Decision on pilot scope and independent review.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 40,
+    "project": "CY-1.4"
+   },
+   {
+    "key": "CY-1.5.1",
+    "action": "1.5.1 Map freight flows and logistics rules",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Origin-destination data and applicable regulations.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 10,
+    "project": "CY-1.5"
+   },
+   {
+    "key": "CY-1.5.2",
+    "action": "1.5.2 Design interoperable cargo handling and transfer",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Payload, dimensions, custody and transfer tests.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 20,
+    "project": "CY-1.5"
+   },
+   {
+    "key": "CY-1.5.3",
+    "action": "1.5.3 Compare railhead and last-mile options",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Cost and energy per tonne-km.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 30,
+    "project": "CY-1.5"
+   },
+   {
+    "key": "CY-1.5.4",
+    "action": "1.5.4 Select cargo pilot",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Documented service and acceptance criteria.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 40,
+    "project": "CY-1.5"
+   },
+   {
+    "key": "CY-1.6.1",
+    "action": "1.6.1 Map water quality, demand and supply gaps",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Water tests and service baseline.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 10,
+    "project": "CY-1.6"
+   },
+   {
+    "key": "CY-1.6.2",
+    "action": "1.6.2 Compare pipes, sealed cassettes and other delivery options",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Lifecycle cost and contamination risk assessment.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 20,
+    "project": "CY-1.6"
+   },
+   {
+    "key": "CY-1.6.3",
+    "action": "1.6.3 Design sanitation-safe handling and monitoring",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Validated cleaning, traceability and sampling plan.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 30,
+    "project": "CY-1.6"
+   },
+   {
+    "key": "CY-1.6.4",
+    "action": "1.6.4 Approve water pilot",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Health authority acceptance and service targets.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 40,
+    "project": "CY-1.6"
+   },
+   {
+    "key": "CY-1.7.1",
+    "action": "1.7.1 Map sanitation gaps and treatment capacity",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Health and environmental baseline.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 10,
+    "project": "CY-1.7"
+   },
+   {
+    "key": "CY-1.7.2",
+    "action": "1.7.2 Compare sewer and sealed collection alternatives",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Lifecycle cost, leakage and treatment assessment.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 20,
+    "project": "CY-1.7"
+   },
+   {
+    "key": "CY-1.7.3",
+    "action": "1.7.3 Design segregated collection and treatment logistics",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Containment, disinfection and disposal tests.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 30,
+    "project": "CY-1.7"
+   },
+   {
+    "key": "CY-1.7.4",
+    "action": "1.7.4 Approve sanitation pilot",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Regulatory acceptance and documented treatment pathway.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 40,
+    "project": "CY-1.7"
+   },
+   {
+    "key": "CY-1.8.1",
+    "action": "1.8.1 Map connectivity and data governance rules",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Coverage and legal requirements.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 10,
+    "project": "CY-1.8"
+   },
+   {
+    "key": "CY-1.8.2",
+    "action": "1.8.2 Design redundant communications and computing",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Architecture, energy budget and failover tests.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 20,
+    "project": "CY-1.8"
+   },
+   {
+    "key": "CY-1.8.3",
+    "action": "1.8.3 Assess cybersecurity and privacy",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Risk register and independent test plan.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 30,
+    "project": "CY-1.8"
+   },
+   {
+    "key": "CY-1.8.4",
+    "action": "1.8.4 Approve service requirements",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Documented availability and data protection criteria.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 40,
+    "project": "CY-1.8"
+   },
+   {
+    "key": "CY-1.9.1",
+    "action": "1.9.1 Identify hazards and critical service priorities",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Risk map and emergency service requirements.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 10,
+    "project": "CY-1.9"
+   },
+   {
+    "key": "CY-1.9.2",
+    "action": "1.9.2 Compare temporary and permanent infrastructure options",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Deployment time, cost and resilience analysis.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 20,
+    "project": "CY-1.9"
+   },
+   {
+    "key": "CY-1.9.3",
+    "action": "1.9.3 Plan water, energy, cargo and communications continuity",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Coordinated response plan and exercise criteria.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 30,
+    "project": "CY-1.9"
+   },
+   {
+    "key": "CY-1.9.4",
+    "action": "1.9.4 Conduct readiness exercise",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Exercise results and corrective actions.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 40,
+    "project": "CY-1.9"
+   },
+   {
+    "key": "CY-2.1.1",
+    "action": "2.1.1 Identify legal authority and ROW administrators",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Written legal determination under state law and the city charter, and a map of who administers each right of way: city, county, state and utilities.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/\nhttps://library.jpods.com/primelaw/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 10,
+    "project": "CY-2.1"
+   },
+   {
+    "key": "CY-2.1.2",
+    "action": "2.1.2 Define fivefold efficiency and safety acceptance criteria",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Published baseline, measurement boundaries and applicable standards. Recommended as fundable regulations: the ASTM F24 amusement ride standards, and like standards. Reasons: existing enforcement, an existing insurance industry, wide use and an extraordinary safety record. Specialty regulations are not fundable. Example to avoid: US freight railroads average 470 ton-miles per gallon, 188 times the efficiency of moving a person at 25 mpg on highways, yet Federal policy singled out railroads to be regulated not on performance, and 45% of railroads were abandoned. A key aspect of the ASTM standards is that there is no sovereign immunity: every injury is subject to jury review. DOT regulations, by contrast, set criteria that, if met, give sovereign immunity for harmful outcomes. In 2024 North American amusement rides had 0.78 injuries per million rides, 8% of them serious (National Safety Council for IAAPA). In 2024 US traffic injured 712 people per 100,000 population (NHTSA). Morgantown's PRT reported no injuries in its first 42 years of service. Wuppertal's suspended railway carries about 25 million passengers a year with one fatal crash since 1901. Helsinki (about 690,000 people) went twelve months to July 2025 with zero traffic deaths; US cities of similar size kill about 70 to 120 people a year. Regulations matter.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/\nhttps://library.jpods.com/primelaw/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 20,
+    "project": "CY-2.1"
+   },
+   {
+    "key": "CY-2.1.3",
+    "action": "2.1.3 Fix the safety law the franchise is granted under",
+    "description": "GOVERNMENT: Lead: City attorney and the safety authority.\nINNOVATOR: Innovator legal counsel and lenders.\nEVIDENCE/DECISION: The safety law and the enforcing authority are named for the term of the franchise. No change unless mutually agreed to.\nCOMPLETION: Responsible people verify evidence and record approval or no-go decision.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 1,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 30,
+    "project": "CY-2.1"
+   },
+   {
+    "key": "CY-2.1.4",
+    "action": "2.1.4 Compare qualifying technologies",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Independent comparison including alternatives and limitations.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/\nhttps://library.jpods.com/primelaw/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 40,
+    "project": "CY-2.1"
+   },
+   {
+    "key": "CY-2.1.5",
+    "action": "2.1.5 Adopt non-exclusive access and 5% gross transport revenue framework",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Published decision; no construction funding, guarantees or government equity.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/\nhttps://library.jpods.com/primelaw/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 50,
+    "project": "CY-2.1"
+   },
+   {
+    "key": "CY-2.1.6",
+    "action": "2.1.6 Name responsible people and agree review schedule",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Named contacts, deadlines and recorded decisions.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/\nhttps://library.jpods.com/primelaw/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 60,
+    "project": "CY-2.1"
+   },
+   {
+    "key": "CY-2.1.7",
+    "action": "2.1.7 Establish authority for reciprocal property-rights security",
+    "description": "GOVERNMENT: Lead: City attorney and finance department.\nINNOVATOR: Innovator legal counsel.\nEVIDENCE/DECISION: Written authority to issue enforceable compensation security; define lawful taking, due process and just compensation. Publish fiscal exposure and identify independent claims forum.\nCOMPLETION: Responsible people verify evidence and record approval or no-go decision.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 1,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 70,
+    "project": "CY-2.1"
+   },
+   {
+    "key": "CY-2.2.1",
+    "action": "2.2.1 Review example MOU and franchise",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Clause-by-clause comparison with local law and 5X5 principles.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/\nhttps://docs.google.com/document/d/e/2PACX-1vTpoWlyibzi77VwskZ3vW2Twnu7VqW4NFdSR5MZMJcJLWo6rDRTxjqPhDzD9dyj2TZR8DRMmEdOEBQA/pub\nhttps://docs.google.com/document/d/e/2PACX-1vSlNZsIAvl21x1jke2yyKcDpTr1kJ9vWTObo4uJxgtC3qgZEIEwsPBk3Yz56ijGnfBfx_SUGrEu55Go/pub",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 10,
+    "project": "CY-2.2"
+   },
+   {
+    "key": "CY-2.2.2",
+    "action": "2.2.2 Confirm non-exclusivity and authority to sign",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Legal opinion and approval pathway.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/\nhttps://docs.google.com/document/d/e/2PACX-1vTpoWlyibzi77VwskZ3vW2Twnu7VqW4NFdSR5MZMJcJLWo6rDRTxjqPhDzD9dyj2TZR8DRMmEdOEBQA/pub\nhttps://docs.google.com/document/d/e/2PACX-1vSlNZsIAvl21x1jke2yyKcDpTr1kJ9vWTObo4uJxgtC3qgZEIEwsPBk3Yz56ijGnfBfx_SUGrEu55Go/pub",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 20,
+    "project": "CY-2.2"
+   },
+   {
+    "key": "CY-2.2.3",
+    "action": "2.2.3 Draft project scope and restoration security",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Scope, removal bond proposal and risk allocation.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/\nhttps://docs.google.com/document/d/e/2PACX-1vTpoWlyibzi77VwskZ3vW2Twnu7VqW4NFdSR5MZMJcJLWo6rDRTxjqPhDzD9dyj2TZR8DRMmEdOEBQA/pub\nhttps://docs.google.com/document/d/e/2PACX-1vSlNZsIAvl21x1jke2yyKcDpTr1kJ9vWTObo4uJxgtC3qgZEIEwsPBk3Yz56ijGnfBfx_SUGrEu55Go/pub",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 30,
+    "project": "CY-2.2"
+   },
+   {
+    "key": "CY-2.2.4",
+    "action": "2.2.4 Negotiate disclosure, fees and dispute resolution",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Agreed terms including public exposure disclosure.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/\nhttps://docs.google.com/document/d/e/2PACX-1vTpoWlyibzi77VwskZ3vW2Twnu7VqW4NFdSR5MZMJcJLWo6rDRTxjqPhDzD9dyj2TZR8DRMmEdOEBQA/pub\nhttps://docs.google.com/document/d/e/2PACX-1vSlNZsIAvl21x1jke2yyKcDpTr1kJ9vWTObo4uJxgtC3qgZEIEwsPBk3Yz56ijGnfBfx_SUGrEu55Go/pub",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 40,
+    "project": "CY-2.2"
+   },
+   {
+    "key": "CY-2.2.5",
+    "action": "2.2.5 Bind the city by bond to the agreed rules",
+    "description": "GOVERNMENT: Lead: City finance department and city attorney.\nINNOVATOR: Lead: Innovator finance and legal leads and lenders.\nEVIDENCE/DECISION: A city bond binds it to the agreed rules for the term of the franchise, through any change of council or administration. No change unless mutually agreed to. The bond is forfeit if the city changes the rules, whatever the reason.\nCOMPLETION: Responsible people verify evidence and record approval or no-go decision.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 1,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 50,
+    "project": "CY-2.2"
+   },
+   {
+    "key": "CY-2.2.6",
+    "action": "2.2.6 Negotiate reciprocal removal and property-rights bonds",
+    "description": "GOVERNMENT: Lead: City finance department and city attorney.\nINNOVATOR: Lead: Innovator finance and legal leads.\nEVIDENCE/DECISION: Agreed bond issuer, independent security, coverage amount, valuation method, duration, renewal, claims triggers and payment deadlines. Cover confiscation, expropriation without just compensation, and a change of the agreed rules; exclude ordinary commercial losses and enforcement of the agreed rules.\nCOMPLETION: Responsible people verify evidence and record approval or no-go decision.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 1,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 60,
+    "project": "CY-2.2"
+   },
+   {
+    "key": "CY-2.2.7",
+    "action": "2.2.7 Execute agreements if acceptable",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Signed MOU and franchise or documented no-go decision.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/\nhttps://docs.google.com/document/d/e/2PACX-1vTpoWlyibzi77VwskZ3vW2Twnu7VqW4NFdSR5MZMJcJLWo6rDRTxjqPhDzD9dyj2TZR8DRMmEdOEBQA/pub\nhttps://docs.google.com/document/d/e/2PACX-1vSlNZsIAvl21x1jke2yyKcDpTr1kJ9vWTObo4uJxgtC3qgZEIEwsPBk3Yz56ijGnfBfx_SUGrEu55Go/pub",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 70,
+    "project": "CY-2.2"
+   },
+   {
+    "key": "CY-2.2.8",
+    "action": "2.2.8 Verify compensation bond before construction",
+    "description": "GOVERNMENT: Lead: Authorized government signatory.\nINNOVATOR: Lead: Innovator counsel and lenders.\nEVIDENCE/DECISION: Executed and independently verified bond or equivalent enforceable security; evidence of issuer capacity and claims enforceability. No construction notice to proceed until both parties provide agreed security.\nCOMPLETION: Responsible people verify evidence and record approval or no-go decision.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 1,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 80,
+    "project": "CY-2.2"
+   },
+   {
+    "key": "CY-2.3.1",
+    "action": "2.3.1 Build commercial model and capital plan",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Demand sensitivities, costs and cash flows.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 10,
+    "project": "CY-2.3"
+   },
+   {
+    "key": "CY-2.3.2",
+    "action": "2.3.2 Identify investors and lenders",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Eligibility and documented investor interest, not assumed commitments.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 20,
+    "project": "CY-2.3"
+   },
+   {
+    "key": "CY-2.3.3",
+    "action": "2.3.3 Confirm absence of public construction funding or guarantees",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Written fiscal and legal review.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 30,
+    "project": "CY-2.3"
+   },
+   {
+    "key": "CY-2.3.4",
+    "action": "2.3.4 Verify compensation security before financial close",
+    "description": "GOVERNMENT: City finance department.\nINNOVATOR: Lead: Innovator finance lead and lenders.\nEVIDENCE/DECISION: Independent review of compensation security, issuer credit, enforceability and coverage gaps. No government guarantee of construction or returns.\nCOMPLETION: Responsible people verify evidence and record approval or no-go decision.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 1,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 40,
+    "project": "CY-2.3"
+   },
+   {
+    "key": "CY-2.3.5",
+    "action": "2.3.5 Secure private financing commitments",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Executed commitments and conditions precedent.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 50,
+    "project": "CY-2.3"
+   },
+   {
+    "key": "CY-3.1.1",
+    "action": "3.1.1 Inventory resources and existing industrial capacity",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Resource and skills inventory.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 10,
+    "project": "CY-3.1"
+   },
+   {
+    "key": "CY-3.1.2",
+    "action": "3.1.2 Compare goods bought from outside the city with local supply",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Value-chain economics and energy requirements.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 20,
+    "project": "CY-3.1"
+   },
+   {
+    "key": "CY-3.1.3",
+    "action": "3.1.3 Identify local suppliers and training needs",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Supplier qualification and workforce plan.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 30,
+    "project": "CY-3.1"
+   },
+   {
+    "key": "CY-3.1.4",
+    "action": "3.1.4 Select feasible opportunities",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Documented commercial case without exclusive privileges.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 40,
+    "project": "CY-3.1"
+   },
+   {
+    "key": "CY-3.2.1",
+    "action": "3.2.1 Establish protections for the city's sovereign fund",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Legal prohibition on direct spending of principal and disclosure rules. The fund is built from a small sliver of the sales and property tax the city collects.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 10,
+    "project": "CY-3.2"
+   },
+   {
+    "key": "CY-3.2.2",
+    "action": "3.2.2 Define optional secured bond policy",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Exposure limits, enforceable collateral and no government equity.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 20,
+    "project": "CY-3.2"
+   },
+   {
+    "key": "CY-3.2.3",
+    "action": "3.2.3 Demonstrate functioning revenue-generating collateral",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Independent valuation, operating history and cash flow.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 30,
+    "project": "CY-3.2"
+   },
+   {
+    "key": "CY-3.2.4",
+    "action": "3.2.4 Evaluate refinancing and default scenarios",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Audit, security priority, recoverability and public risk disclosure.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 40,
+    "project": "CY-3.2"
+   },
+   {
+    "key": "CY-3.2.5",
+    "action": "3.2.5 Decide whether to refinance",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Recorded approval or rejection; plan to transition toward earnings-only backing.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 50,
+    "project": "CY-3.2"
+   },
+   {
+    "key": "CY-3.2.6",
+    "action": "3.2.6 Separate compensation obligations from sovereign fund refinancing",
+    "description": "GOVERNMENT: Lead: City finance department and fund trustees.\nINNOVATOR: Innovator finance and legal leads.\nEVIDENCE/DECISION: Document separate lawful funding for compensation bond; do not spend or pledge protected sovereign wealth principal for this purpose. Asset-secured refinancing remains a separate optional decision.\nCOMPLETION: Responsible people verify evidence and record approval or no-go decision.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 1,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 60,
+    "project": "CY-3.2"
+   },
+   {
+    "key": "CY-4.1.1",
+    "action": "4.1.1 Develop engineering and quality plans",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Design basis, hazard log and inspection plan.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 10,
+    "project": "CY-4.1"
+   },
+   {
+    "key": "CY-4.1.2",
+    "action": "4.1.2 Identify independent certification authority",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Applicable standards and approval pathway.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 20,
+    "project": "CY-4.1"
+   },
+   {
+    "key": "CY-4.1.3",
+    "action": "4.1.3 Complete testing and corrective actions",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Traceable test results and independent inspection reports.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 30,
+    "project": "CY-4.1"
+   },
+   {
+    "key": "CY-4.1.4",
+    "action": "4.1.4 Decide readiness for service",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Independent certification and recorded go/no-go.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 40,
+    "project": "CY-4.1"
+   },
+   {
+    "key": "CY-4.2.1",
+    "action": "4.2.1 Finalize procurement and construction schedule",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Funded schedule and qualified suppliers.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 10,
+    "project": "CY-4.2"
+   },
+   {
+    "key": "CY-4.2.2",
+    "action": "4.2.2 Construct and commission infrastructure",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Inspection records and as-built documentation.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 20,
+    "project": "CY-4.2"
+   },
+   {
+    "key": "CY-4.2.3",
+    "action": "4.2.3 Verify ROW restoration and compliance",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Provide technical input as required.\nEVIDENCE/DECISION: Inspection and public safety records.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 30,
+    "project": "CY-4.2"
+   },
+   {
+    "key": "CY-4.2.4",
+    "action": "4.2.4 Demonstrate operating performance",
+    "description": "GOVERNMENT: Consult as required.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Revenue, reliability, energy and safety records.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 40,
+    "project": "CY-4.2"
+   },
+   {
+    "key": "CY-4.2.5",
+    "action": "4.2.5 Review expansion or remediation",
+    "description": "GOVERNMENT: Lead: designated public authority.\nINNOVATOR: Lead: designated project specialist.\nEVIDENCE/DECISION: Audited results and decision.\nCOMPLETION: Responsible people review evidence and record disposition.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 2,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 50,
+    "project": "CY-4.2"
+   },
+   {
+    "key": "CY-4.2.6",
+    "action": "4.2.6 Maintain reciprocal security during operations",
+    "description": "GOVERNMENT: Lead: City contract administrator.\nINNOVATOR: Lead: Innovator operations and finance leads.\nEVIDENCE/DECISION: Current removal and compensation bonds, renewal dates, updated valuations and public exposure disclosures; record deficiencies and corrective actions.\nCOMPLETION: Responsible people verify evidence and record approval or no-go decision.\nREFERENCES: https://www.5x5freemarket.com/city/",
+    "status": "open",
+    "priority": 1,
+    "action_type": "task",
+    "kanban_column": "Backlog",
+    "sequence": 60,
+    "project": "CY-4.2"
+   }
+  ]
+ }
+}

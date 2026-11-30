@@ -1,6 +1,9 @@
 {
   "site": "5X5 Free Market",
   "title": "Country Package",
+  "package": "country-package",
+  "place_word": "country",
+  "self_url": "https://www.5x5freemarket.com/country/",
   "footer": "5X5 Free Market · Country Package · Draft for review · JPods as the baseline",
   "hero": {
     "heading": "The Country Package",

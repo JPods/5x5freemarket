@@ -20,14 +20,14 @@ Policy makers look at mass transit without looking at the need for just-in-time 
 
 | Mode | Speed | People in each vehicle | People an hour in one lane or track | Ground for each person moving | Ground when parked | Available |
 |---|---|---|---|---|---|---|
-| Proximity: walking, 4 abreast | 4.4 km/h | the person is the vehicle | 6,336 in the width of a car lane | 2.2 m² | none | any time |
-| Bicycle, 2 abreast | 15 km/h | 1 | 3,727 in a lane 2.2 m wide | 8.9 m² | about 2 m² | any time |
-| Motorcycle | 30 km/h | 1 | 1,599 in a lane 1.6 m wide | 30 m² | not counted | any time |
-| Car | 48 km/h (30 mph) | 1.57 | 2,459 | 63 m² | 51 m² | any time |
-| Bus in its own lane, one every 5 minutes | 13 km/h | 6.0 | 72 | 578 m² | a depot | by timetable |
-| Bus in its own lane, one every minute | 13 km/h | 6.0 | 360 | 116 m² | a depot | by timetable |
-| Metro train of 8 cars, one every 2.5 minutes | 35 km/h | 131 | 3,149 | 91 m² | a yard | by timetable |
-| JPods guideway | 48 km/h (30 mph) | 1.57, counted as a car | 8,415, if there is that demand | 0.7 m² | none on the street | on demand, day and night |
+| Proximity: walking, 4 abreast | 4.4 km/h (2.7 mph) | the person is the vehicle | 6,336 in the width of a car lane | 2.2 m² (24 sq ft) | none | any time |
+| Bicycle, 2 abreast | 15 km/h (9 mph) | 1 | 3,727 in a lane 2.2 m (7 ft) wide | 8.9 m² (95 sq ft) | about 2 m² (22 sq ft) | any time |
+| Motorcycle | 30 km/h (19 mph) | 1 | 1,599 in a lane 1.6 m (5 ft) wide | 30 m² (323 sq ft) | not counted | any time |
+| Car | 48 km/h (30 mph) | 1.57 | 2,459 | 63 m² (676 sq ft) | 51 m² (551 sq ft) | any time |
+| Bus in its own lane, one every 5 minutes | 13 km/h (8 mph) | 6.0 | 72 | 578 m² (6,219 sq ft) | a depot | by timetable |
+| Bus in its own lane, one every minute | 13 km/h (8 mph) | 6.0 | 360 | 116 m² (1,244 sq ft) | a depot | by timetable |
+| Metro train of 8 cars, one every 2.5 minutes | 35 km/h (22 mph) | 131 | 3,149 | 91 m² (985 sq ft) | a yard | by timetable |
+| JPods guideway | 48 km/h (30 mph) | 1.57, counted as a car | 8,415, if there is that demand | 0.7 m² (8 sq ft) | none on the street | on demand, day and night |
 
 The table counts every vehicle as it runs: the average load carried in the United States in 2023
 [8]. That is 6.0 people on a transit bus, 16.4 in each car of a transit train, and 1.57 in a car.
@@ -65,9 +65,9 @@ What the table does not count:
 
 The ground a JPods network takes:
 
-- One column is 1 metre in diameter, counted as the 1 m² it stands in. One column every 30 metres is 34 m² for each km.
-- One station is 16 x 6 metres, 96 m².
-- 1 km of network with one station takes 130 m². 1 km of two-lane road takes 7,300 m². The network takes under 2% of the ground of the road, and the ground between the columns stays in use for walking, bicycles and commerce.
+- One column is 1 metre in diameter, counted as the 1 m² it stands in. One column every 30 metres (98 feet) is 34 m² for each km (589 sq ft for each mile).
+- One station is 16 x 6 metres (52 x 20 feet), 96 m² (1,033 sq ft).
+- 1 km of network with one station takes 130 m² (1,400 sq ft). 1 km of two-lane road takes 7,300 m² (78,600 sq ft). The network takes under 2% of the ground of the road, and the ground between the columns stays in use for walking, bicycles and commerce.
 
 The ground a car takes when all of it is counted, in the United States:
 

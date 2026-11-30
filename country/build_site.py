@@ -18,7 +18,6 @@ import glob, html, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LEADS = {'government': 'Government leads', 'innovator': 'Innovator leads', 'joint': 'Joint lead', 'none': 'No lead named'}
-SELF_URL = 'https://www.5x5freemarket.com/country/'
 
 
 def esc(s):
@@ -133,11 +132,8 @@ def markdown(text, base):
 # ---- pages
 
 def shell(site, page_title, body, main_class=''):
-    if 'nav' in site:   # a site with its own short menu, such as the city page
-        nav = site['nav']
-    else:
-        nav = [('../index.html', 'Home'), ('index.html#projects', 'Projects'), ('index.html#framework', 'Framework')]
-        nav += [(n['page'], n['nav']) for n in site['notes'] if n.get('nav')] + [('questionnaire.html', 'Questionnaire'), ('resources.html', 'Resources')]
+    nav = [('../index.html', 'Home'), ('index.html#projects', 'Projects'), ('index.html#framework', 'Framework')]
+    nav += [(n['page'], n['nav']) for n in site['notes'] if n.get('nav')] + [('questionnaire.html', 'Questionnaire'), ('resources.html', 'Resources')]
     links = ''.join(f'<a href="{h}">{esc(t)}</a>' for h, t in nav)
     cls = f' class="{main_class}"' if main_class else ''
     return f'''<!doctype html>
@@ -179,8 +175,8 @@ def home(site, root, clusters, children, steps):
         f'''<a class="feature" href="{esc(must_exist(f['href'], 'site.json features'))}"><img src="{esc(must_exist(f['image'], 'site.json features'))}" alt=""><div><strong>{esc(f['title'])}</strong><small>{esc(f['text'])}</small></div></a>'''
         for f in site['features']) + '</div>')
     b.append(f'''<section class="intro"><h2>{esc(intro['heading'])}</h2>{''.join(f'<p>{esc(p)}</p>' for p in intro['paragraphs'])}
-<a class="button" href="bonds.html">Reciprocal accountability</a> <a class="button outline" href="projects/country-package.xlsx">Download master action workbook</a>
-<details><summary>View complete project map</summary><a href="projects/svg/country-package.svg"><img class="diagram" src="projects/svg/country-package.svg" alt="The {count} projects and {steps} steps of the {esc(root['name'])} on one page"></a></details></section>''')
+<a class="button" href="bonds.html">Reciprocal accountability</a> <a class="button outline" href="projects/{site['package']}.xlsx">Download master action workbook</a>
+<details><summary>View complete project map</summary><a href="projects/svg/{site['package']}.svg"><img class="diagram" src="projects/svg/{site['package']}.svg" alt="The {count} projects and {steps} steps of the {esc(root['name'])} on one page"></a></details></section>''')
     b.append(f'''<div id="projects"><h2>{esc(site['projects_heading'])}</h2><p>{esc(site['projects_text'])}</p></div>''')
     for c in clusters:
         tiles = ''
@@ -201,7 +197,7 @@ def project_page(site, project, cluster, actions):
         p = parts(a)
         who = lead(p)
         gate = '<span class="gate" title="Gate: must be in place before the work goes on">◆ Gate</span>' if a.get('priority') == 1 else ''
-        refs = [u for u in p.get('REFERENCES', '').split() if u != SELF_URL]
+        refs = [u for u in p.get('REFERENCES', '').split() if u != site['self_url']]
         ref_row = f'''<dt>References</dt><dd>{' · '.join(f'<a href="{esc(u)}">{esc(names.get(u, u))}</a>' for u in refs)}</dd>''' if refs else ''
         rows.append(f'''<li id="{a['key']}"><h3>{esc(a['action'])} {gate}</h3>
 <p class="who"><span class="dot {who}"></span>{LEADS[who]}<span class="key">{a['key']}</span></p>
@@ -221,7 +217,7 @@ def project_page(site, project, cluster, actions):
 </ol>
 <p>Assign named government and innovator personnel and deadlines in your local project copy.</p></section>
 <section><h2>Verify independently</h2>
-<p>The <a href="questionnaire.html">questionnaire</a> takes what you already know and writes one prompt for the whole country, covering all four sectors.</p></section>'''
+<p>The <a href="questionnaire.html">questionnaire</a> takes what you already know and writes one prompt for the whole {site['place_word']}, covering all four sectors.</p></section>'''
     return shell(site, t, body)
 
 
@@ -282,14 +278,20 @@ def resources(site):
     r = site['resources']
     links = lambda items: ''.join(f'''<li><a href="{esc(must_exist(i['href'], 'site.json resources'))}">{esc(i['text'])}</a></li>''' for i in items)
     body = f'''<h1>{esc(r['heading'])}</h1><p>{esc(r['text'])}</p><ul>{links(r['files'])}</ul><p>{esc(r['files_note'])}</p>
-<h2>{esc(r['international_heading'])}</h2><p>{esc(r['international_text'])}</p><ul>{links(r['international'])}</ul>'''
+'''
+    if r['international']:   # a city has none
+        body += f'''<h2>{esc(r['international_heading'])}</h2><p>{esc(r['international_text'])}</p><ul>{links(r['international'])}</ul>'''
     return shell(site, r['heading'], body)
 
 
 def main():
     site = json.loads(read('site.json'))
-    sources = json.loads(read('data-sources.json'))
-    data = json.loads(read('projects/country-package.json'))['data']
+    build(site, json.loads(read('data-sources.json')), json.loads(read(f"projects/{site['package']}.json"))['data'])
+
+
+def build(site, sources, data):
+    # Every page of one site. The country calls it with its own files; ../city/build_site.py calls it
+    # with the same package after the city's differences are applied.
     projects, actions = data['project'], data['action']
     root = next(p for p in projects if not p.get('parent'))
     clusters = [p for p in projects if p.get('parent') == root['key']]
