@@ -124,3 +124,13 @@ main ol li, main ul li { overflow-wrap:anywhere }
   dd { margin-bottom:8px }
   .key { float:none; margin-left:10px }
 }
+
+/* questionnaire */
+input, select { font:inherit; padding:7px 9px; border:1px solid #b9c7c2; border-radius:6px; max-width:100% }
+.place { display:flex; flex-wrap:wrap; gap:12px 20px }
+.place label { display:grid; gap:4px; font-size:14px; font-weight:700; color:var(--muted) }
+.fact { border-top:1px solid var(--rule); padding:12px 0 }
+.factrow { display:flex; flex-wrap:wrap; gap:8px; margin:6px 0 }
+.factrow .v { width:150px } .factrow .y { width:80px } .factrow .s { flex:1 1 220px }
+.filebutton { border:1px solid #08744e; border-radius:6px; padding:8px 14px; color:#075d42; cursor:pointer }
+.filebutton input { display:none }

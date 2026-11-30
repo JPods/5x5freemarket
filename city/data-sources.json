@@ -1,0 +1,474 @@
+{
+ "about": "Data sources and questions for a US city. Edit here, then run build_site.py in this folder. ../country/add_country_data.py adds the sources a city reports.",
+ "fund": {
+  "inputs": [
+   "sales_tax",
+   "property_tax"
+  ],
+  "sliver_percent": 2,
+  "return_percent": 6,
+  "years": [
+   10,
+   20,
+   30
+  ],
+  "base_label": "Sales and property tax entered",
+  "empty": "Enter the sales tax and the property tax under Wealth above, in US$ million."
+ },
+ "sources": [
+  {
+   "id": "personalize",
+   "name": "Personalize Transit",
+   "url": "https://www.personalizetransit.com/",
+   "covers": "Enter a US city and get its population, households, cars, road miles and a first assessment in seconds. Start here.",
+   "topic": "start here",
+   "projects": []
+  },
+  {
+   "id": "meshmobility",
+   "name": "MeshMobility",
+   "url": "https://meshmobility.com/",
+   "covers": "Draw a network on a map of the city over traffic counts, crashes, population, property values and jobs.",
+   "topic": "start here",
+   "projects": []
+  },
+  {
+   "id": "acs",
+   "name": "US Census American Community Survey",
+   "url": "https://data.census.gov/",
+   "covers": "Population, households, income, vehicles per household and commute time, by city.",
+   "topic": "people and households",
+   "projects": []
+  },
+  {
+   "id": "onthemap",
+   "name": "Census OnTheMap",
+   "url": "https://onthemap.ces.census.gov/",
+   "covers": "Where the people of a city work and where its workers live.",
+   "topic": "people and households",
+   "projects": []
+  },
+  {
+   "id": "access",
+   "name": "Accessibility Observatory, University of Minnesota",
+   "url": "https://access.umn.edu/",
+   "covers": "How many jobs can be reached in 10 to 60 minutes by car, transit, bicycle and on foot.",
+   "topic": "people and households",
+   "projects": []
+  },
+  {
+   "id": "hta",
+   "name": "Housing and Transportation Affordability Index",
+   "url": "https://htaindex.cnt.org/",
+   "covers": "What households spend on housing and transport together, by neighborhood.",
+   "topic": "people and households",
+   "projects": []
+  },
+  {
+   "id": "cex",
+   "name": "BLS Consumer Expenditure Survey",
+   "url": "https://www.bls.gov/cex/",
+   "covers": "What households spend on vehicles, fuel, food and housing.",
+   "topic": "people and households",
+   "projects": []
+  },
+  {
+   "id": "aaa",
+   "name": "AAA Your Driving Costs",
+   "url": "https://newsroom.aaa.com/auto/your-driving-costs/",
+   "covers": "Yearly cost to own and run a car.",
+   "topic": "cars, roads and energy",
+   "projects": []
+  },
+  {
+   "id": "fhwa",
+   "name": "FHWA Highway Statistics",
+   "url": "https://www.fhwa.dot.gov/policyinformation/statistics.cfm",
+   "covers": "Road miles, lane miles and vehicle miles traveled.",
+   "topic": "cars, roads and energy",
+   "projects": []
+  },
+  {
+   "id": "umr",
+   "name": "Urban Mobility Report, Texas A&M",
+   "url": "https://mobility.tamu.edu/umr/",
+   "covers": "Hours of delay and cost of congestion by urban area.",
+   "topic": "cars, roads and energy",
+   "projects": []
+  },
+  {
+   "id": "eia",
+   "name": "EIA gasoline and diesel prices",
+   "url": "https://www.eia.gov/petroleum/gasdiesel/",
+   "covers": "Fuel prices by region, week by week.",
+   "topic": "cars, roads and energy",
+   "projects": []
+  },
+  {
+   "id": "tedb",
+   "name": "Transportation Energy Data Book, Oak Ridge",
+   "url": "https://tedb.ornl.gov/",
+   "covers": "Energy used per passenger-mile by each mode.",
+   "topic": "cars, roads and energy",
+   "projects": []
+  },
+  {
+   "id": "bts",
+   "name": "Bureau of Transportation Statistics",
+   "url": "https://www.bts.gov/",
+   "covers": "Trips by length, freight flows and transport spending.",
+   "topic": "cars, roads and energy",
+   "projects": []
+  },
+  {
+   "id": "walkscore",
+   "name": "Walk Score",
+   "url": "https://www.walkscore.com/",
+   "covers": "Walkability of a city, a neighborhood or an address.",
+   "topic": "cars, roads and energy",
+   "projects": []
+  },
+  {
+   "id": "fars",
+   "name": "NHTSA Fatality Analysis Reporting System",
+   "url": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars",
+   "covers": "Every traffic death, by place, road and kind of person killed.",
+   "topic": "harms",
+   "projects": []
+  },
+  {
+   "id": "nsc",
+   "name": "National Safety Council Injury Facts",
+   "url": "https://injuryfacts.nsc.org/",
+   "covers": "Injuries and the cost of crashes.",
+   "topic": "harms",
+   "projects": []
+  },
+  {
+   "id": "acfr",
+   "name": "The city's Annual Comprehensive Financial Report",
+   "url": "",
+   "covers": "Sales tax, property tax, debt, and what the city spends on streets. Ask the finance department.",
+   "topic": "city finances",
+   "projects": []
+  },
+  {
+   "id": "budget",
+   "name": "The city's operating and capital budgets",
+   "url": "",
+   "covers": "Street maintenance spending and the backlog of unfunded repairs.",
+   "topic": "city finances",
+   "projects": []
+  },
+  {
+   "id": "assessor",
+   "name": "County assessor parcel data",
+   "url": "",
+   "covers": "Taxable value and tax paid, parcel by parcel: the basis of tax per acre.",
+   "topic": "city finances",
+   "projects": []
+  },
+  {
+   "id": "govfin",
+   "name": "Census Survey of State and Local Government Finances",
+   "url": "https://www.census.gov/programs-surveys/gov-finances.html",
+   "covers": "Revenue, spending and debt of every local government.",
+   "topic": "city finances",
+   "projects": []
+  },
+  {
+   "id": "emma",
+   "name": "MSRB EMMA",
+   "url": "https://emma.msrb.org/",
+   "covers": "The city's bonds, ratings and financial disclosures.",
+   "topic": "city finances",
+   "projects": []
+  },
+  {
+   "id": "tia",
+   "name": "Truth in Accounting",
+   "url": "https://www.truthinaccounting.org/",
+   "covers": "Unfunded liabilities of cities and states.",
+   "topic": "city finances",
+   "projects": []
+  },
+  {
+   "id": "urban3",
+   "name": "Urban3",
+   "url": "https://www.urbanthree.com/",
+   "covers": "Tax revenue and cost per acre by land use, city by city.",
+   "topic": "city finances",
+   "projects": []
+  },
+  {
+   "id": "strongtowns",
+   "name": "Strong Towns",
+   "url": "https://www.strongtowns.org/",
+   "covers": "Method for comparing what a pattern of development pays against what it costs to maintain.",
+   "topic": "city finances",
+   "projects": []
+  },
+  {
+   "id": "parking",
+   "name": "Parking Reform Network",
+   "url": "https://parkingreform.org/",
+   "covers": "Maps of land given to parking in city centers, and parking rules by city.",
+   "topic": "city finances",
+   "projects": []
+  }
+ ],
+ "questions": [
+  {
+   "id": "population",
+   "text": "Population of the city",
+   "unit": "people",
+   "sector": "Issues",
+   "sources": [
+    "personalize",
+    "acs"
+   ]
+  },
+  {
+   "id": "households",
+   "text": "Households",
+   "unit": "households",
+   "sector": "Issues",
+   "sources": [
+    "personalize",
+    "acs"
+   ]
+  },
+  {
+   "id": "vehicles",
+   "text": "Vehicles per household",
+   "unit": "",
+   "sector": "Issues",
+   "sources": [
+    "personalize",
+    "acs"
+   ]
+  },
+  {
+   "id": "income",
+   "text": "Median household income",
+   "unit": "per year",
+   "sector": "Issues",
+   "sources": [
+    "acs"
+   ]
+  },
+  {
+   "id": "car_cost",
+   "text": "Yearly cost to own and run one car",
+   "unit": "US$",
+   "sector": "Issues",
+   "sources": [
+    "aaa"
+   ]
+  },
+  {
+   "id": "commute",
+   "text": "Average commute, one way",
+   "unit": "minutes",
+   "sector": "Issues",
+   "sources": [
+    "acs"
+   ]
+  },
+  {
+   "id": "jobs_30",
+   "text": "Jobs a resident can reach in 30 minutes: by car, by transit, on foot",
+   "unit": "",
+   "sector": "Issues",
+   "sources": [
+    "access",
+    "onthemap"
+   ]
+  },
+  {
+   "id": "deaths",
+   "text": "People killed in traffic each year",
+   "unit": "people",
+   "sector": "Issues",
+   "sources": [
+    "fars",
+    "meshmobility"
+   ]
+  },
+  {
+   "id": "injured",
+   "text": "People injured in traffic each year",
+   "unit": "people",
+   "sector": "Issues",
+   "sources": [
+    "nsc"
+   ]
+  },
+  {
+   "id": "walk_score",
+   "text": "Walk Score of the city",
+   "unit": "",
+   "sector": "Issues",
+   "sources": [
+    "walkscore"
+   ]
+  },
+  {
+   "id": "road_miles",
+   "text": "Road miles the city maintains",
+   "unit": "miles",
+   "sector": "Issues",
+   "sources": [
+    "fhwa",
+    "personalize"
+   ]
+  },
+  {
+   "id": "street_budget",
+   "text": "Yearly spending on streets",
+   "unit": "US$ million",
+   "sector": "Issues",
+   "sources": [
+    "budget",
+    "acfr"
+   ]
+  },
+  {
+   "id": "street_backlog",
+   "text": "Backlog of unfunded street repairs",
+   "unit": "US$ million",
+   "sector": "Issues",
+   "sources": [
+    "budget"
+   ]
+  },
+  {
+   "id": "row_authority",
+   "text": "Who controls the public rights of way: city, county or state",
+   "unit": "",
+   "sector": "Financing",
+   "sources": []
+  },
+  {
+   "id": "franchise_law",
+   "text": "Law under which the city grants a franchise over rights of way",
+   "unit": "",
+   "sector": "Financing",
+   "sources": []
+  },
+  {
+   "id": "ride_inspection",
+   "text": "State body that inspects amusement rides under ASTM F24",
+   "unit": "",
+   "sector": "Financing",
+   "sources": []
+  },
+  {
+   "id": "debt",
+   "text": "City debt outstanding",
+   "unit": "US$ million",
+   "sector": "Financing",
+   "sources": [
+    "acfr",
+    "emma"
+   ]
+  },
+  {
+   "id": "unfunded",
+   "text": "Unfunded pension and other liabilities",
+   "unit": "US$ million",
+   "sector": "Financing",
+   "sources": [
+    "acfr",
+    "tia"
+   ]
+  },
+  {
+   "id": "rating",
+   "text": "The city's credit rating",
+   "unit": "",
+   "sector": "Financing",
+   "sources": [
+    "emma"
+   ]
+  },
+  {
+   "id": "sales_tax",
+   "text": "Sales tax the city collects each year",
+   "unit": "US$ million",
+   "sector": "Wealth",
+   "sources": [
+    "acfr",
+    "govfin"
+   ]
+  },
+  {
+   "id": "property_tax",
+   "text": "Property tax the city collects each year",
+   "unit": "US$ million",
+   "sector": "Wealth",
+   "sources": [
+    "acfr",
+    "assessor",
+    "govfin"
+   ]
+  },
+  {
+   "id": "tax_acre_walkable",
+   "text": "Tax paid per acre in the walkable center",
+   "unit": "US$ per acre",
+   "sector": "Wealth",
+   "sources": [
+    "assessor",
+    "urban3"
+   ]
+  },
+  {
+   "id": "tax_acre_car",
+   "text": "Tax paid per acre in car-centered development",
+   "unit": "US$ per acre",
+   "sector": "Wealth",
+   "sources": [
+    "assessor",
+    "urban3"
+   ]
+  },
+  {
+   "id": "parking_land",
+   "text": "Share of downtown land given to parking",
+   "unit": "%",
+   "sector": "Wealth",
+   "sources": [
+    "parking"
+   ]
+  },
+  {
+   "id": "destinations",
+   "text": "The largest employers and destinations",
+   "unit": "",
+   "sector": "Execution",
+   "sources": [
+    "onthemap"
+   ]
+  },
+  {
+   "id": "worst_corridor",
+   "text": "The corridor with the most crashes",
+   "unit": "",
+   "sector": "Execution",
+   "sources": [
+    "meshmobility",
+    "fars"
+   ]
+  },
+  {
+   "id": "first_network",
+   "text": "Where a first network would go, if you have a view",
+   "unit": "",
+   "sector": "Execution",
+   "sources": [
+    "meshmobility"
+   ]
+  }
+ ]
+}

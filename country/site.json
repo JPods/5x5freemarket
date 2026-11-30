@@ -1,18 +1,41 @@
 {
   "site": "5X5 Free Market",
   "title": "Country Package",
-  "footer": "5X5 Free Market · Country Package · Draft for review · Technology and vendor neutral",
+  "footer": "5X5 Free Market · Country Package · Draft for review · JPods as the baseline",
   "hero": {
     "heading": "The Country Package",
-    "lines": ["Create Local Wealth. Live Within a Solar Budget.", "Preserve Wealth for Future Generations."],
+    "lines": [
+      "Create Local Wealth. Live Within a Solar Budget.",
+      "Preserve Wealth for Future Generations."
+    ],
     "text": "A fundable framework for privately financed infrastructure, energy self-reliance and sovereign wealth, based on liberty to innovate and reciprocal accountability.",
     "image": "images/mobility.webp"
   },
   "principles": [
-    {"symbol": "⚙", "title": "Liberty to Innovate", "text": "Technology and vendor neutrality", "href": "CP-2.1.html"},
-    {"symbol": "▤", "title": "Private Funding", "text": "Market-based, no monopolies", "href": "CP-2.3.html"},
-    {"symbol": "◇", "title": "Reciprocal Accountability", "text": "Each party bonds its commitments", "href": "bonds.html"},
-    {"symbol": "♧", "title": "For Posterity", "text": "Preserve the capacity of future generations to prosper", "href": "CP-3.2.html"}
+    {
+      "symbol": "⚙",
+      "title": "Liberty to Innovate",
+      "text": "Open, non-exclusive access to rights of way",
+      "href": "CP-2.1.html"
+    },
+    {
+      "symbol": "▤",
+      "title": "Private Funding",
+      "text": "Market-based, no monopolies",
+      "href": "CP-2.3.html"
+    },
+    {
+      "symbol": "◇",
+      "title": "Reciprocal Accountability",
+      "text": "Each party bonds its commitments",
+      "href": "bonds.html"
+    },
+    {
+      "symbol": "♧",
+      "title": "For Posterity",
+      "text": "Preserve the capacity of future generations to prosper",
+      "href": "CP-3.2.html"
+    }
   ],
   "funded": {
     "heading": "What We Believe Can Be Funded",
@@ -26,54 +49,190 @@
     ]
   },
   "features": [
-    {"title": "Transportation", "text": "Safer, more efficient, lower cost", "image": "images/mobility.webp", "href": "CP-1.4.html"},
-    {"title": "Energy", "text": "Live within a solar budget", "image": "images/energy.webp", "href": "CP-1.2.html"},
-    {"title": "Local Value Added", "text": "Manufacture, assemble and create jobs", "image": "images/manufacturing.webp", "href": "CP-3.1.html"},
-    {"title": "Sovereign Wealth", "text": "Preserve wealth for posterity", "image": "images/wealth.webp", "href": "CP-3.2.html"}
+    {
+      "title": "Transportation",
+      "text": "Safer, more efficient, lower cost",
+      "image": "images/mobility.webp",
+      "href": "CP-1.4.html"
+    },
+    {
+      "title": "Energy",
+      "text": "Live within a solar budget",
+      "image": "images/energy.webp",
+      "href": "CP-1.2.html"
+    },
+    {
+      "title": "Local Value Added",
+      "text": "Manufacture, assemble and create jobs",
+      "image": "images/manufacturing.webp",
+      "href": "CP-3.1.html"
+    },
+    {
+      "title": "Sovereign Wealth",
+      "text": "Preserve wealth for posterity",
+      "image": "images/wealth.webp",
+      "href": "CP-3.2.html"
+    }
   ],
   "intro": {
     "heading": "Secure the Blessings of Liberty for Posterity",
     "paragraphs": [
       "If there is uncertainty, capital will not invest. Specialty regulations are not fundable. Governments establish proven safety standards and bond their commitments; innovators provide removal and restoration bonds and private construction capital. Changes to the framework must justify themselves to those who will invest.",
-      "Each country implementation uses a separate company and database. Sovereign wealth preservation depends ultimately on cultural self-discipline, public disclosure and accountability. Principal is not for direct spending; initially it may back bonds secured by functioning assets, with a transition toward earnings-only backing."
+      "Each country implementation uses a separate company and database. Sovereign wealth preservation depends ultimately on cultural self-discipline, public disclosure and accountability. Principal is not for direct spending; initially it may back bonds secured by functioning assets, with a transition toward earnings-only backing.",
+      "The package rests on the savings from transport. JPods is the baseline for calculating them. Other technologies may do as well; access to rights of way is non-exclusive, and any network that meets the standard may apply."
     ]
   },
   "projects_heading": "Understand · Verify · Implement",
   "projects_text": "Numbers are addresses, not a schedule. Work can proceed in parallel; dates and named contacts are assigned locally.",
-  "prompt": "Review project {title} for [country]. Identify applicable laws, current primary data, missing evidence, alternatives, risks and decision criteria for every numbered action. Distinguish verified facts from assumptions. Propose responsible government and innovator roles and realistic deadlines. Do not assume funding or approvals.",
+  "prompt_open": "COUNTRY: [country]\nCITY: [the city under study]\n\nAnswer for this COUNTRY, and for this CITY where a city is needed. Give money in local currency and in US dollars.",
+  "prompt_close": "Show the arithmetic, so that a person who is not a specialist can check it. For every figure give the source and its date. Separate what you verified from what you assumed. List what you could not verify and where that figure could be found. Do not assume funding or approvals.",
   "notes": [
-    {"page": "safety.html", "source": "projects/safety_data.md", "nav": "Safety"},
-    {"page": "environment.html", "source": "projects/environment.md", "nav": "Environment"},
-    {"page": "rights-of-way.html", "source": "projects/rights-of-way.md", "nav": "Rights of Way"},
-    {"page": "bonds.html", "source": "projects/reciprocal-bonds.md"}
+    {
+      "page": "safety.html",
+      "source": "projects/safety_data.md",
+      "nav": "Safety"
+    },
+    {
+      "page": "environment.html",
+      "source": "projects/environment.md",
+      "nav": "Environment"
+    },
+    {
+      "page": "rights-of-way.html",
+      "source": "projects/rights-of-way.md",
+      "nav": "Rights of Way"
+    },
+    {
+      "page": "land-use.html",
+      "source": "projects/land-use.md",
+      "nav": "Land Use"
+    },
+    {
+      "page": "bonds.html",
+      "source": "projects/reciprocal-bonds.md"
+    }
   ],
   "resources": {
     "heading": "Resources and implementation files",
     "text": "Download, adapt and independently verify. Google Workspace and WebClerk are optional.",
     "files": [
-      {"text": "Consolidated project workbook", "href": "projects/country-package.xlsx"},
-      {"text": "Parent project workbook", "href": "projects/0_country_package.xlsx"},
-      {"text": "Master action list (Markdown)", "href": "projects/country-actions.md"},
-      {"text": "Staging example XLSX", "href": "project-staging-example.xlsx"},
-      {"text": "Staging example JSON", "href": "project-staging-example.json"},
-      {"text": "Published Google Sheets staging example", "href": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQWkbh3r74mJjrb12p4BAIWdGbvKyqh-FSYrmXoMEGRwmZUiyoc17AdTCK4n4eOPA-mqZIckMtBXFcN/pubhtml"},
-      {"text": "Prime Law", "href": "https://library.jpods.com/primelaw/"},
-      {"text": "JPods metrics, an example technology", "href": "https://www.jpods.com/metrics"},
-      {"text": "Example MOU", "href": "https://docs.google.com/document/d/e/2PACX-1vTpoWlyibzi77VwskZ3vW2Twnu7VqW4NFdSR5MZMJcJLWo6rDRTxjqPhDzD9dyj2TZR8DRMmEdOEBQA/pub"},
-      {"text": "Example franchise agreement", "href": "https://docs.google.com/document/d/e/2PACX-1vSlNZsIAvl21x1jke2yyKcDpTr1kJ9vWTObo4uJxgtC3qgZEIEwsPBk3Yz56ijGnfBfx_SUGrEu55Go/pub"},
-      {"text": "Example MOU (PDF)", "href": "sources/MOU_MOA_2026-04-28.pdf"},
-      {"text": "Example franchise agreement (PDF)", "href": "sources/5X5Standard_Franchise_MS-2024-04-12.pdf"}
+      {
+        "text": "Consolidated project workbook",
+        "href": "projects/country-package.xlsx"
+      },
+      {
+        "text": "Parent project workbook",
+        "href": "projects/0_country_package.xlsx"
+      },
+      {
+        "text": "Master action list (Markdown)",
+        "href": "projects/country-actions.md"
+      },
+      {
+        "text": "Staging example XLSX",
+        "href": "project-staging-example.xlsx"
+      },
+      {
+        "text": "Staging example JSON",
+        "href": "project-staging-example.json"
+      },
+      {
+        "text": "Published Google Sheets staging example",
+        "href": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQWkbh3r74mJjrb12p4BAIWdGbvKyqh-FSYrmXoMEGRwmZUiyoc17AdTCK4n4eOPA-mqZIckMtBXFcN/pubhtml"
+      },
+      {
+        "text": "Prime Law",
+        "href": "https://library.jpods.com/primelaw/"
+      },
+      {
+        "text": "JPods metrics, the baseline",
+        "href": "https://www.jpods.com/metrics"
+      },
+      {
+        "text": "Example MOU",
+        "href": "https://docs.google.com/document/d/e/2PACX-1vTpoWlyibzi77VwskZ3vW2Twnu7VqW4NFdSR5MZMJcJLWo6rDRTxjqPhDzD9dyj2TZR8DRMmEdOEBQA/pub"
+      },
+      {
+        "text": "Example franchise agreement",
+        "href": "https://docs.google.com/document/d/e/2PACX-1vSlNZsIAvl21x1jke2yyKcDpTr1kJ9vWTObo4uJxgtC3qgZEIEwsPBk3Yz56ijGnfBfx_SUGrEu55Go/pub"
+      },
+      {
+        "text": "Example MOU (PDF)",
+        "href": "sources/MOU_MOA_2026-04-28.pdf"
+      },
+      {
+        "text": "Example franchise agreement (PDF)",
+        "href": "sources/5X5Standard_Franchise_MS-2024-04-12.pdf"
+      }
     ],
     "files_note": "These are examples, not mandatory vendor agreements.",
     "international_heading": "Potential international resources",
     "international_text": "Investigate eligibility; no funding or guarantees are assumed.",
     "international": [
-      {"text": "World Bank", "href": "https://www.worldbank.org/"},
-      {"text": "IFC", "href": "https://www.ifc.org/"},
-      {"text": "MIGA", "href": "https://www.miga.org/"},
-      {"text": "UNIDO", "href": "https://www.unido.org/"},
-      {"text": "UNDP", "href": "https://www.undp.org/"},
-      {"text": "Green Climate Fund", "href": "https://www.greenclimate.fund/"}
+      {
+        "text": "World Bank",
+        "href": "https://www.worldbank.org/"
+      },
+      {
+        "text": "IFC",
+        "href": "https://www.ifc.org/"
+      },
+      {
+        "text": "MIGA",
+        "href": "https://www.miga.org/"
+      },
+      {
+        "text": "UNIDO",
+        "href": "https://www.unido.org/"
+      },
+      {
+        "text": "UNDP",
+        "href": "https://www.undp.org/"
+      },
+      {
+        "text": "Green Climate Fund",
+        "href": "https://www.greenclimate.fund/"
+      }
     ]
+  },
+  "questionnaire": {
+    "heading": "Questionnaire",
+    "lead": "Tell us what you already know. We calculate from it, and it becomes one prompt covering all four sectors.",
+    "text": [
+      "You know your country better than any database. Fill in what you have; leave the rest blank. For each figure give the year and where it comes from: a web address or a document.",
+      "This page works in your browser alone. Nothing you type is sent anywhere."
+    ],
+    "facts_text": "Use your own currency. A figure with a source is worth more than a figure without one.",
+    "new_sources_text": "A ministry report, a utility's tariff sheet, a university survey, a port authority bulletin. These are the sources we most need to learn of.",
+    "return_text": "Download your answers as a file. Open it here again to continue. Return the file to the person who sent you the Country Package: the sources you name are added to the list below for the next country.",
+    "sources_text": "Where each figure can be looked up. Your national statistics office comes first. The list grows with every country that returns its answers.",
+    "fund_text": "A small sliver of gross exports, saved every year with the principal never spent. Change the sliver and the return to see the difference.",
+    "prompt_text": "One prompt for the whole country. It carries your figures, your sources and the calculation. Paste it into an AI assistant.",
+    "kind": "country-data",
+    "place": [
+      {
+        "id": "country",
+        "label": "Country",
+        "token": "[country]"
+      },
+      {
+        "id": "city",
+        "label": "City",
+        "token": "[the city under study]"
+      }
+    ],
+    "fund_heading": "A sovereign wealth fund from a sliver"
+  },
+  "brief": {
+    "task": "Write a brief for the government of the COUNTRY in four parts. Use plain words. Each part ends in the outcome named. Begin with a one-page summary: four short paragraphs, one for each part, each with its single most important figure.",
+    "sectors": [
+      "1. ISSUES: what the COUNTRY pays today.\nOutcome: one table for a household in the CITY. Its income, and what it spends in money and in hours of work on mobility, energy, water, sanitation and food. Then: the share of the CITY's jobs a worker can reach in under one hour, door to door; the people killed each year on the roads and by unsafe water and sanitation; and what the COUNTRY imports for transport and energy. Then the gain: how many more of the CITY's jobs a worker could reach in under one hour, door to door, if the baseline network followed the CITY's main traffic flows; the hours and the money a household would get back; and the energy and imported fuel the COUNTRY would free each year for other work.",
+      "2. FINANCING: what private capital needs before it will invest. If there is uncertainty, capital will not invest.\nOutcome: who holds authority over public rights of way; whether non-exclusive access for 5% of gross transport revenues can be granted under the law as it stands; which proven, insurable safety law would apply; what instrument binds the government to the agreed rules; which privately financed projects were built here and what happened to them. End with a list of every uncertainty an investor would see.",
+      "3. WEALTH: what the COUNTRY can keep for those who follow.\nOutcome: one table of the COUNTRY's resources and exports (agricultural, mining, oil and gas, other) with the yearly value of each, raw and after processing. Then check our calculation of the fund that a small sliver of gross exports builds when it is saved every year and the principal is never spent.",
+      "4. EXECUTION: the first thing that can be built.\nOutcome: where the first 10 km of the baseline network would put the most jobs within one hour of the most people; who certifies it; which local firms can build it; and what is measured in the first year: jobs within one hour, fare, energy per passenger-km and injuries."
+    ],
+    "sources": "For every figure give the web address, or name the document and who holds it. Begin with the sources we list; name any better one you find.",
+    "fund_check": "Our calculation for part 3. Check the inputs and the arithmetic:",
+    "baseline": "BASELINE. Everything in this brief rests on the savings from transport. Use a JPods network as the baseline: small on-demand vehicles on a solar-powered guideway above existing rights of way, carrying people and cargo for the middle km, with walking, bicycles and other road vehicles for the last km. Cargo vehicles also deliver water and remove sewage and waste as cassettes. Energy in watt-hours per passenger-km, from US Department of Energy data: bicycles 10, JPods 47, motorcycles 339, commuter rail 548, cars 641, buses 774, taxis 2,613. Energy is the prime resource. As the energy people can afford increases, more labour is needed to apply it and the economy gains momentum; as it decreases, work and employment shrink. So count the energy freed as well as the money. There may be other ways to make these savings. Where you know one, name it and give its figures beside the baseline."
   }
 }

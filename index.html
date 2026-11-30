@@ -20,6 +20,11 @@ a:hover { text-decoration: underline; }
 .hero h1 span { color: #4ade80; }
 .hero .tagline { font-size: 1.15em; font-weight: 300; color: rgba(255,255,255,0.8); max-width: 680px; margin: 0 auto 24px; }
 
+.tabs { display: flex; gap: 0; background: #0a1a0a; border-bottom: 2px solid rgba(74,222,128,0.3); padding: 0 24px; overflow-x: auto; position: sticky; top: 0; z-index: 100; }
+.tab { padding: 12px 18px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.45); background: none; border: none; border-bottom: 3px solid transparent; text-decoration: none; white-space: nowrap; }
+.tab:hover { color: rgba(255,255,255,0.8); text-decoration: none; }
+.tab.active { color: #4ade80; border-bottom-color: #4ade80; }
+
 section { padding: 48px 0; border-bottom: 1px solid #e0e0e0; }
 section:last-of-type { border-bottom: none; }
 section h2 { font-size: 1.7em; font-weight: 400; color: #0a2a1a; margin-bottom: 14px; }
@@ -74,6 +79,14 @@ footer .copyright { font-size: 0.8em; margin-top: 12px; }
     <p class="tagline">One page law. Privately funded transport networks. Every injury subject to jury review. End the highway monopoly. Cut roadkills 60% in 3 years.</p>
   </div>
 </header>
+
+<div class="tabs">
+  <a class="tab active" href="index.html">Summary</a>
+  <a class="tab" href="https://docs.google.com/document/d/1P5DJRAtMyOlqv2o4QPq1Yz7pea7mHSbm/edit?usp=drive_link&ouid=109101058795783942262&rtpof=true&sd=true" target="_blank">MOU</a>
+  <a class="tab" href="https://docs.google.com/document/d/e/2PACX-1vTuQ8liFQuN3btDmA3svQrEXKg2eREOahDTOG1k4v0g4Q97v32F5QXuPL9RZ1ruPSzT4RX1k4p1ao9u/pub" target="_blank">Contract</a>
+  <a class="tab" href="city/index.html">City</a>
+  <a class="tab" href="country/index.html">Country</a>
+</div>
 
 <section>
   <div class="container">

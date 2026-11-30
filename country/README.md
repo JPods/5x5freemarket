@@ -93,3 +93,27 @@ after the package or a note changes; a link to a file that is not there stops th
 | Colours and layout | `style.css` | nothing |
 
 To look at it: `python3 -m http.server 8080` in this folder, then open http://localhost:8080/.
+
+## The questionnaire and the data sources (2026-11-29)
+
+`questionnaire.html` asks a country what it already knows, in the four sectors (Issues, Financing,
+Wealth, Execution), with the year and the source of each figure. From the answers it:
+
+- calculates the fund a small sliver of the country's exports builds when saved every year;
+- writes one prompt for the whole country, carrying the figures, the sources and the calculation;
+- downloads the answers as a file, `country-data-<country>.json`.
+
+The page runs in the browser alone. Nothing typed is sent anywhere.
+
+| To change | Edit |
+|---|---|
+| The questions, the list of data sources, the fund settings (sliver, return, years) | `data-sources.json` |
+| The one country prompt and the words on the page | `brief` and `questionnaire` in `site.json` |
+| How the page behaves | `questionnaire.js` |
+
+The same page serves a US city from `../city/` (`python3 build_site.py` there): it has its own `site.json` and `data-sources.json`, and copies `style.css` and `questionnaire.js` from here.
+
+When a country or a city returns its file: `python3 add_country_data.py <file>`. It adds
+the sources the country named to `data-sources.json`, marked unreviewed, and prints which questions
+were left blank or answered without a source. The country's figures are not copied into this
+folder: the site is public. Then run `python3 build_site.py`.

@@ -1,33 +1,41 @@
-# Safety data
+# Fundable Safety Regulations
 
-Safety is radically different depending on how safety is regulated. We want to be regulated by
-the higher standard, because it is safer and it costs less: injuries and deaths are expensive.
+The intent of this page is to explain why the ASTM F24 regulations provide a fundable and improved
+means of regulating the safety of transport innovations.
 
-Theme parks have a 3,000X better safety record than roads. Injury rate per million of
-[3.7 on thrill rides](http://www.iaapa.org/ride-safety-report) versus
-[11,200 on roads](https://www.statista.com/statistics/191789/injury-rate-per-100000-licensed-drivers-in-the-us-since-1988/).
-Cities should be as safe as theme parks (ASTM-International F24).
+## History: Self-regulation
 
-## The burden of proof
+In 1902, [every US city with over 10,000 people had 1 or more privately funded, self-regulated streetcar networks](https://en.wikipedia.org/wiki/List_of_streetcar_systems_in_the_United_States)
+providing mobility as a service.
 
-The burden of proof of no harm belongs on the source of harm, not on those trying to address the
-harm.
+[Morgantown's PRT](https://library.jpods.com/morgantown/) had a few minor injuries, such as a rock slide, since
+it was opened by President Nixon's daughter, Tricia, in 1972. It is also self-regulated.
 
-This is usufruct capitalism. Usufruct: to use for profit without harm. Jefferson states it in his
-letter to Madison of September 6, 1789, The Earth Belongs to the Living: "the earth belongs in
-usufruct to the living."
+Two problems:
 
-The burden of proof of Climate Change should not be placed on the lived experience of today's
-children in their future. The use of a resource should include the cost to restore that resource
-to like use by Posterity.
+1. Self-regulated is not a fundable regulatory framework.
+2. Since The Federal-Aid Highway Act of 1916, government mercantile highway monopolies have blocked all innovations from Rights of Way access without regard for greater safety ([background details](https://library.jpods.com/climatechangerootcause/)).
 
-"provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty
-to ourselves and our Posterity"
+![Letter from the Mayor of Morgantown to College Park, Maryland](images/morgantown-mayor-letter.jpg)
 
-Our duty is both to survive and to secure the future for Posterity.
+## Pirates and Patriots
 
-This note holds the figures behind steps 2.1.2 and 2.1.3 of the Country Package. In the tables
-below each figure is given with its own base (per ride, per person per year).
+Patriots violate bad laws. Purposefully violating every law that got in their way, scooters, Tesla,
+and Uber radically improved mobility in cities. This is a very poor way to regulate safety. Bad laws have since been changed or
+institutionally ignored based on common law practices.
+
+This works on the existing road network, because the capital asset can be moved if a city enforces
+the laws. It cannot be done when a large capital investment is required to improve the
+infrastructure.
+
+## Safety approach
+
+There are two approaches to safety regulations in the US that have radically different outcomes:
+
+1. ASTM F24 Standards [2.86 injuries per million people; with 8% of those as serious injuries.](https://iaapa-web.s3.us-west-2.amazonaws.com/public/2026-03/2024%20North%20America%20Fixed%20Site%20Amusement%20Ride%20Safety%20Report%20Update%20EPS.pdf?VersionId=8rLplPSx8Z3DYla28EQj7LJJfLBdQ0L2)
+2. Road safety standards [7,120 on roads](https://cdan.dot.gov/tsftables/National%20Statistics.pdf).
+
+Cities can be made as safe as theme parks (ASTM-International F24).
 
 ## Two ways to regulate
 
@@ -38,23 +46,19 @@ below each figure is given with its own base (per ride, per person per year).
 | Insurance | An existing insurance industry, with known costs | |
 | Use | Widely used | |
 
-Specialty regulations are not fundable.
+The widely used, well established, well regulated, known costs of theme park safety regulations
+are fundable.
 
 ## Outcomes
 
 | System | Figure | Period | Source |
 |---|---|---|---|
-| North American fixed-site amusement rides | 0.78 injuries per million rides; 8% of injuries serious; about 1.92 billion guest rides | 2024 | National Safety Council for IAAPA [1] |
-| US road traffic | 712 people injured per 100,000 population | 2024 | NHTSA [2] |
-| US road traffic | 75 people injured per 100 million vehicle miles | 2023 | NHTSA [3] |
+| North American fixed-site amusement rides | 2.86 injuries per million people; 8% of injuries serious; about 1.92 billion guest rides | 2024 | National Safety Council for IAAPA [1] |
+| US road traffic | 7,120 people injured per million population | 2024 | NHTSA [2] |
 | Morgantown PRT | No reported injuries in its first 42 years of service; two minor injuries in a 2016 collision; a rockslide struck a car in 2020 | 1975 to date | [4] [5] |
 | Wuppertal suspended railway | About 25 million passengers a year; one fatal crash (1999) since opening in 1901 | 1901 to date | [6] |
 | Helsinki, about 690,000 people | Zero traffic deaths | 12 months ending July 2025 | [7] |
 | Tulsa County | About 105 traffic deaths a year (estimate, needs county data) | | picture below |
-| US cities of Helsinki's size | About 70 to 120 traffic deaths a year | | not yet sourced |
-
-The IAAPA page gives two rates for 2024: 0.78 injuries per million rides in its ride safety
-section, and 1.27 in its report highlights. It does not explain the difference.
 
 ![Helsinki and Tulsa road safety](images/helsinki-tulsa-road-safety.jpg)
 
@@ -73,7 +77,7 @@ US pedestrian traffic deaths by year:
 
 | Year | Deaths | |
 |---|---|---|
-| 2009 | 4,109 | recent low point |
+| 2009 | 4,109 | |
 | 2016 | about 5,987 | |
 | 2019 | 6,205 | |
 | 2021 | 7,388 | |
@@ -99,32 +103,23 @@ National Safety Council, average cost by injury severity, 2024 [8].
 | No injury observed (O) | $7,700 | $19,000 |
 | Property damage only, per vehicle | $6,600 | |
 
-Economic cost is money spent or not earned. Comprehensive cost adds lost quality of life, which
-is not income lost or an expense paid.
-
-Worked example, using the Tulsa County estimate of 105 deaths a year and counting deaths only:
-
-- Economic: 105 x $2,050,000 = $215 million a year.
-- Comprehensive: 105 x $14,393,000 = $1.51 billion a year.
-
-Injuries add to both.
-
-## A historical example to avoid
+## Cost of bad regulations
 
 US freight railroads average 470 ton-miles per gallon [9] [10], 188 times the efficiency of moving a
 person at 25 mpg on highways (a person is about a tenth of a ton, so 25 mpg is 2.5 ton-miles per
-gallon). Yet Federal policy singled out railroads to be regulated not on performance, and 45% of
+gallon). Yet Federal policy singled out railroads to be regulated not on performance, and 47% of
 railroads were abandoned. About 266,000 miles of railroad were built in the United States from
 1830 to 1952 [12]; approximately 140,000 rail miles are operated today [11]. That is 47% of the
 miles built no longer in use.
 
-## Not yet sourced
+Madison, Federalist #62: "Every new regulation concerning commerce or revenue, or in any manner
+affecting the value of the different species of property, presents a new harvest to those who
+watch the change, and can trace its consequences; a harvest, reared not by themselves, but by the
+toils and cares of the great body of their fellow citizens. This is a state of things in which it
+may be said, with some truth, that laws are made for the few, not for the many."
 
-- The pedestrian death series: the table to cite (the figures were given without a source).
-- 70 to 120 traffic deaths a year in US cities of Helsinki's size.
-- The Tulsa County estimate.
-- The DOT sovereign immunity criteria: the statute or case to cite.
-- A per-trip traffic injury rate, to set beside the per-ride amusement rate.
+Long established ASTM F24 regulations answer the concerns of the framers of the Constitution
+([background details](https://library.jpods.com/climatechangerootcause/)).
 
 ## Sources
 

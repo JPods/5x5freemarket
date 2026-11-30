@@ -133,8 +133,11 @@ def markdown(text, base):
 # ---- pages
 
 def shell(site, page_title, body, main_class=''):
-    nav = [('index.html', 'Home'), ('index.html#projects', 'Projects'), ('index.html#framework', 'Framework')]
-    nav += [(n['page'], n['nav']) for n in site['notes'] if n.get('nav')] + [('resources.html', 'Resources')]
+    if 'nav' in site:   # a site with its own short menu, such as the city page
+        nav = site['nav']
+    else:
+        nav = [('../index.html', 'Home'), ('index.html#projects', 'Projects'), ('index.html#framework', 'Framework')]
+        nav += [(n['page'], n['nav']) for n in site['notes'] if n.get('nav')] + [('questionnaire.html', 'Questionnaire'), ('resources.html', 'Resources')]
     links = ''.join(f'<a href="{h}">{esc(t)}</a>' for h, t in nav)
     cls = f' class="{main_class}"' if main_class else ''
     return f'''<!doctype html>
@@ -207,7 +210,6 @@ def project_page(site, project, cluster, actions):
 <dt>Evidence or decision</dt><dd>{esc(p.get('EVIDENCE/DECISION', ''))}</dd>
 <dt>Completion</dt><dd>{esc(p.get('COMPLETION', ''))}</dd>{ref_row}</dl></li>''')
     svg = must_exist(f"projects/svg/{project['key']}.svg", project['key'])
-    prompt = site['prompt'].format(title=t)
     body = f'''<a href="index.html#group-{number(cluster['key'])}">← {esc(title(cluster))}</a>
 <h1>{esc(t)}</h1>
 <p class="lead">{esc(project['intent'])}</p>
@@ -218,13 +220,62 @@ def project_page(site, project, cluster, actions):
 {chr(10).join(rows)}
 </ol>
 <p>Assign named government and innovator personnel and deadlines in your local project copy.</p></section>
-<section><h2>Verify independently</h2><pre id="prompt">{esc(prompt)}</pre><button onclick="navigator.clipboard.writeText(document.getElementById('prompt').innerText)">Copy AI prompt</button></section>'''
+<section><h2>Verify independently</h2>
+<p>The <a href="questionnaire.html">questionnaire</a> takes what you already know and writes one prompt for the whole country, covering all four sectors.</p></section>'''
     return shell(site, t, body)
 
 
 def note_page(site, note):
     h1, body = markdown(read(note['source']), os.path.dirname(note['source']) + '/')
     return shell(site, h1, body + f'''\n<p><a href="{esc(note['source'])}">This page as Markdown</a></p>''')
+
+
+def questionnaire(site, data):
+    # One page: what the people of a place already know, the prompt built from it, and the list of data sources.
+    # Used for the country and, from city/build_site.py, for a city: every word about the place comes from site and data.
+    # The page works in the browser alone. Nothing is sent anywhere; the answers leave only as a file the person chooses to send.
+    ids = {s['id'] for s in data['sources']}
+    for q in data['questions']:
+        for sid in q['sources']:
+            if sid not in ids:
+                sys.exit(f"build_site: question {q['id']} names source {sid}, which is not in data-sources.json")
+    q = site['questionnaire']
+    topics = []
+    for s in data['sources']:
+        if s['topic'] not in topics:
+            topics.append(s['topic'])
+    with_projects = any(s.get('projects') for s in data['sources'])
+    table = ''
+    for t in topics:
+        rows = ''
+        for s in (s for s in data['sources'] if s['topic'] == t):
+            name = f'''<a href="{esc(s['url'])}">{esc(s['name'])}</a>''' if s['url'] else esc(s['name'])
+            links = '<td>' + ' '.join(f'<a href="{k}.html">{number(k)}</a>' for k in s['projects']) + '</td>' if with_projects else ''
+            rows += f'''<tr><td>{name}</td><td>{esc(s['covers'])}</td>{links}</tr>'''
+        head = '<th>Projects</th>' if with_projects else ''
+        table += f'<h3>{esc(t.capitalize())}</h3><div class="scroll"><table><tr><th>Source</th><th>What it covers</th>{head}</tr>{rows}</table></div>'
+    payload = json.dumps({'open': site['prompt_open'], 'close': site['prompt_close'], 'brief': site['brief'], 'fund': data['fund'], 'place': q['place'], 'kind': q['kind'],
+                          'sources': data['sources'], 'questions': data['questions']}, ensure_ascii=False).replace('</', '<\\/')
+    text = ''.join(f'<p>{esc(p)}</p>' for p in q['text'])
+    place = ''.join(f'''<label>{esc(p['label'])} <input id="{p['id']}"></label>''' for p in q['place'])
+    body = f'''<h1>{esc(q['heading'])}</h1>
+<p class="lead">{esc(q['lead'])}</p>
+{text}
+<section><h2>1. The place</h2>
+<div class="place">{place}<label>Your name and office (optional) <input id="who"></label></div></section>
+<section><h2>2. What you already know</h2><p>{esc(q['facts_text'])}</p><div id="facts"></div></section>
+<section><h2>3. Your own sources: web addresses or documents</h2><p>{esc(q['new_sources_text'])}</p><div id="newsources"></div><button type="button" id="addsource">Add a source</button></section>
+<section><h2>4. {esc(q['fund_heading'])}</h2><p>{esc(q['fund_text'])}</p>
+<div class="place"><label>Sliver saved each year, % <input id="sliver" inputmode="decimal"></label><label>Yearly return, % <input id="return" inputmode="decimal"></label></div>
+<p id="fund"></p></section>
+<section><h2>5. Your prompt</h2><p>{esc(q['prompt_text'])}</p>
+<pre id="prompt"></pre><div class="buttons"><button type="button" id="copy">Copy AI prompt</button></div></section>
+<section><h2>6. Keep and return your answers</h2><p>{esc(q['return_text'])}</p>
+<div class="buttons"><button type="button" id="save">Download my answers</button> <label class="filebutton">Open answers I saved before <input type="file" id="load" accept=".json"></label> <button type="button" id="clear">Clear this form</button></div></section>
+<section id="sources"><h2>Data sources</h2><p>{esc(q['sources_text'])}</p>{table}</section>
+<script>const DATA = {payload};</script>
+<script src="questionnaire.js"></script>'''
+    return shell(site, q['heading'], body)
 
 
 def resources(site):
@@ -237,6 +288,7 @@ def resources(site):
 
 def main():
     site = json.loads(read('site.json'))
+    sources = json.loads(read('data-sources.json'))
     data = json.loads(read('projects/country-package.json'))['data']
     projects, actions = data['project'], data['action']
     root = next(p for p in projects if not p.get('parent'))
@@ -253,6 +305,7 @@ def main():
             pages += 1
     for note in site['notes']:
         write(note['page'], note_page(site, note))
+    write('questionnaire.html', questionnaire(site, sources))
     write('resources.html', resources(site))
     write('index.html', home(site, root, clusters, children, len(actions)))
     print(f'{pages} project pages, {len(actions)} steps')
