@@ -1,140 +1,95 @@
 # Fundable Safety Regulations
 
-The intent of this page is to explain why the ASTM F24 regulations provide a fundable and improved
-means of regulating the safety of transport innovations.
+Every injury should be exposed to a jury. That one rule separates the
+[ASTM F24 standards](https://www.astm.org/membership-participation/technical-committees/committee-f24),
+under which theme park rides are built and run, from the DOT regulations that govern our roads.
+Outcomes from ASTM F24 are about 2,500 times safer.*
 
-## History: Self-regulation
+## The Semmelweis Reflex
 
-In 1902, [every US city with over 10,000 people had 1 or more privately funded, self-regulated streetcar networks](https://en.wikipedia.org/wiki/List_of_streetcar_systems_in_the_United_States)
-providing mobility as a service.
+In 1847 Dr. Ignaz Semmelweis showed that childbed fever deaths fell ten-fold when doctors disinfected
+their hands. His fellow doctors rejected the evidence; some refused to believe a gentleman's hands could
+carry disease. The [Semmelweis Reflex](https://en.wikipedia.org/wiki/Semmelweis_reflex) is the
+rejection of evidence because it contradicts established practice.
 
-[Morgantown's PRT](https://library.jpods.com/morgantown/) had a few minor injuries, such as a rock slide, since
-it was opened by President Nixon's daughter, Tricia, in 1972. It is also self-regulated.
+DOT shows the same reflex. The evidence that people can be moved far more safely has been in plain
+sight for a century. Road deaths are treated as the cost of travel, not as a failure to be corrected.
 
-Two problems:
+## The evidence
 
-1. Self-regulated is not a fundable regulatory framework.
-2. Since The Federal-Aid Highway Act of 1916, government mercantile highway monopolies have blocked all innovations from Rights of Way access without regard for greater safety ([background details](https://library.jpods.com/climatechangerootcause/)).
-
-![Letter from the Mayor of Morgantown to College Park, Maryland](../../country/projects/images/morgantown-mayor-letter.jpg)
-
-## Pirates and Patriots
-
-Patriots violate bad laws. Purposefully violating every law that got in their way, scooters, Tesla,
-and Uber radically improved mobility in cities. This is a very poor way to regulate safety. Bad laws have since been changed or
-institutionally ignored based on common law practices.
-
-This works on the existing road network, because the capital asset can be moved if a city enforces
-the laws. It cannot be done when a large capital investment is required to improve the
-infrastructure.
-
-## Safety approach
-
-There are two approaches to safety regulations in the US that have radically different outcomes:
-
-1. ASTM F24 Standards [2.86 injuries per million people; with 8% of those as serious injuries.](https://iaapa-web.s3.us-west-2.amazonaws.com/public/2026-03/2024%20North%20America%20Fixed%20Site%20Amusement%20Ride%20Safety%20Report%20Update%20EPS.pdf?VersionId=8rLplPSx8Z3DYla28EQj7LJJfLBdQ0L2)
-2. Road safety standards [7,120 on roads](https://cdan.dot.gov/tsftables/National%20Statistics.pdf).
-
-Cities can be made as safe as theme parks (ASTM-International F24).
-
-## Two ways to regulate
-
-| | ASTM F24 amusement ride standards, and like standards | DOT regulations |
-|---|---|---|
-| Liability | No sovereign immunity. Every injury is subject to jury review. | Criteria that, if met, give sovereign immunity for harmful outcomes. |
-| Enforcement | Existing | Existing |
-| Insurance | An existing insurance industry, with known costs | |
-| Use | Widely used | |
-
-The widely used, well established, well regulated, known costs of theme park safety regulations
-are fundable.
-
-## Outcomes
-
-| System | Figure | Period | Source |
+| System | Rule | Outcome | Source |
 |---|---|---|---|
-| North American fixed-site amusement rides | 2.86 injuries per million people; 8% of injuries serious; about 1.92 billion guest rides | 2024 | National Safety Council for IAAPA [1] |
-| US road traffic | 7,120 people injured per million population | 2024 | NHTSA [2] |
-| Morgantown PRT | No reported injuries in its first 42 years of service; two minor injuries in a 2016 collision; a rockslide struck a car in 2020 | 1975 to date | [4] [5] |
-| Wuppertal suspended railway | About 25 million passengers a year; one fatal crash (1999) since opening in 1901 | 1901 to date | [6] |
-| Helsinki, about 690,000 people | Zero traffic deaths | 12 months ending July 2025 | [7] |
-| Tulsa County | About 105 traffic deaths a year (estimate, needs county data) | | picture below |
+| North American theme park rides | ASTM F24: every injury exposed to a jury | 2.86 injuries per million visitors; 8% of them serious; about 1.92 billion rides | 2024, NSC for IAAPA [1] |
+| US roads | DOT: sovereign immunity | 7,120 people injured per million people | 2024, NHTSA [2]; 7,290 in 2023 [7] |
+| Wuppertal suspended railway, Germany | Operator liable; criminal law applies | About 25 million passengers a year; one fatal crash (5 deaths, 1999) since opening in 1901 | [3] |
+| Morgantown PRT, West Virginia | Self-regulated by its operator | No deaths since 1975; no reported injuries in its first 42 years | [4] [5] |
+| Helsinki, about 690,000 people | City answers for its outcomes (Vision Zero) | Zero traffic deaths | 12 months ending July 2025 [6] |
 
-![Helsinki and Tulsa road safety](../../country/projects/images/helsinki-tulsa-road-safety.jpg)
+Helsinki's zero is one 12-month period, not every year. Tulsa, Oklahoma, a city of about 411,000,
+had 77 road deaths in 2023, about 18.7 per 100,000 residents, against a US average of 12.2 that
+year [7] [10].
 
-Helsinki's zero is one 12-month period, not every year. The Tulsa figure is for the county, not
-the city (city population 416,850). The comparison is illustrative.
+*Note on the 2,500: 2.86 injuries per million theme park visitors and 7,120 injuries per million US
+residents is not an apples-to-apples comparison. It is the best data there is for a system that nearly
+never kills and one that kills about 40,000 people a year and injures about 2.4 million (40,901 killed
+and 2,442,581 injured in police-reported crashes in 2023 [7]). The key issue is that ASTM F24 theme
+parks, Wuppertal, Morgantown and Helsinki show killing 40,000 people on roads a year is not necessary
+and the regulators should not grant themselves sovereign immunity.
 
-## What the road figures leave out
+## The difference is accountability
 
-Road injury rates count only the people still on the road. Children do not ride bikes any more
-because it is unsafe; the trips people have given up do not appear in any rate. Helsinki had zero
-road deaths in a year in which US cities of similar size killed about 100.
+| | ASTM F24 | DOT |
+|---|---|---|
+| Who answers for an injury | The owner, operator and insurer | Usually no one: sovereign immunity under state Tort Claims Acts |
+| What compliance means | Evidence of due care. It does not end the case; a jury still decides | A checklist that, once followed, shields officials from the outcome |
+| Limits on recovery | None beyond ordinary law | Short notice deadlines, damage caps, no punitive damages |
+| Who writes the rules | Voluntary consensus standards (F2291 design, F1193 manufacture, F770 operation and inspection), adopted by many states | The same government that claims immunity |
+| Insurance | An existing industry with known costs | Not needed when immunity applies |
+
+When every injury is a fiscal risk, operators design for the worst case, a child doing something
+childish, and keep improving because prevention costs less than a verdict. When compliance brings
+immunity, there is no fiscal consequence and no reason to improve. Year after year, the same death and
+injury rates.
+
+When the Wuppertal railway's one fatal crash came, the supervisors of the night's work were convicted of
+negligent homicide [3]. Accountability reached the people responsible.
+
+## What Helsinki shows
+
+Helsinki did not accept road deaths as normal. It measured outcomes and changed its streets until the
+deaths stopped: 30 km/h on more than half its streets, walkers and cyclists separated from cars,
+crossings redesigned to forgive human error. That is the Semmelweis lesson applied to roads.
+
+A grade-separated network does by design what Helsinki did with speed limits and paint: no vehicle
+ever meets a pedestrian. Under ASTM F24, every injury that remains is still answered for before a jury.
 
 ## The trend is in the wrong direction
 
-US pedestrian traffic deaths by year:
+US pedestrian deaths: 4,109 in 2009; 7,080 in 2024, 72% higher than 2009 [9]. Road injury rates also
+leave out the trips people have given up: children no longer ride bikes because it is unsafe.
 
-| Year | Deaths | |
-|---|---|---|
-| 2009 | 4,109 | |
-| 2016 | about 5,987 | |
-| 2019 | 6,205 | |
-| 2021 | 7,388 | |
-| 2022 | 7,522 | 40-year high |
-| 2023 | 7,367 | |
-| 2024 | 7,080 | down 3.9% from 2023, still 72% higher than 2009 |
+The average comprehensive cost of one death is $14,393,000 [8]. Under ASTM F24, that cost falls on
+whoever could have prevented it.
 
-The policies are in the wrong direction.
+## Why ASTM F24 is fundable
 
-Measure outcomes, not intent. Using ASTM standards every injury is subject to a jury review for
-harm prevention. With DOT, governments enforce sovereign immunity from outcomes.
+Private capital will not build under rules that can change at a regulator's will. ASTM F24 is widely
+used, long established and insured at known costs. Self-regulation, as at
+[Morgantown](https://library.jpods.com/morgantown/), works but is not fundable. Since the Federal-Aid
+Highway Act of 1916, government highway monopolies have kept innovations out of the rights of way
+without regard for greater safety ([background](https://library.jpods.com/climatechangerootcause/)).
 
-## What injuries and deaths cost
-
-National Safety Council, average cost by injury severity, 2024 [8].
-
-| Severity | Economic cost | Comprehensive cost |
-|---|---|---|
-| Death (K) | $2,050,000 | $14,393,000 |
-| Disabling (A) | $174,000 | $1,167,000 |
-| Evident (B) | $45,000 | $253,000 |
-| Possible (C) | $28,000 | $138,000 |
-| No injury observed (O) | $7,700 | $19,000 |
-| Property damage only, per vehicle | $6,600 | |
-
-## Cost of bad regulations
-
-US freight railroads average 470 ton-miles per gallon [9] [10], 188 times the efficiency of moving a
-person at 25 mpg on highways (a person is about a tenth of a ton, so 25 mpg is 2.5 ton-miles per
-gallon). Yet Federal policy singled out railroads to be regulated not on performance, and 47% of
-railroads were abandoned. About 266,000 miles of railroad were built in the United States from
-1830 to 1952 [12]; approximately 140,000 rail miles are operated today [11]. That is 47% of the
-miles built no longer in use.
-
-Madison, Federalist #62: "Every new regulation concerning commerce or revenue, or in any manner
-affecting the value of the different species of property, presents a new harvest to those who
-watch the change, and can trace its consequences; a harvest, reared not by themselves, but by the
-toils and cares of the great body of their fellow citizens. This is a state of things in which it
-may be said, with some truth, that laws are made for the few, not for the many."
-
-Long established ASTM F24 regulations answer the concerns of the framers of the Constitution
-([background details](https://library.jpods.com/climatechangerootcause/)).
+Measure outcomes, not intent. Expose every injury to a jury, and cities can be as safe as theme parks.
 
 ## Sources
 
-1. IAAPA, Safety remains a fundamental priority: https://iaapa.org/news-funworld/safety-remains-fundamental-priority
-2. NHTSA Traffic Safety Facts, publication 813762: https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813762
-3. NHTSA Traffic Safety Facts 2023, publication 813738: https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813738
+1. National Safety Council for IAAPA, 2024 North America Fixed-Site Amusement Ride Safety Report: https://iaapa-web.s3.us-west-2.amazonaws.com/public/2026-03/2024%20North%20America%20Fixed%20Site%20Amusement%20Ride%20Safety%20Report%20Update%20EPS.pdf?VersionId=8rLplPSx8Z3DYla28EQj7LJJfLBdQ0L2
+2. NHTSA, National Statistics: https://cdan.dot.gov/tsftables/National%20Statistics.pdf
+3. 1999 Wuppertal Schwebebahn accident: https://en.wikipedia.org/wiki/1999_Wuppertal_Schwebebahn_accident
 4. Morgantown Personal Rapid Transit: https://en.wikipedia.org/wiki/Morgantown_Personal_Rapid_Transit
-5. WVU PRT car crushed by boulder: https://wvmetronews.com/2020/02/10/wvu-prt-car-crushed-by-boulder-3-injured/
-6. 1999 Wuppertal Schwebebahn accident: https://en.wikipedia.org/wiki/1999_Wuppertal_Schwebebahn_accident
-7. Helsinki records zero road deaths over past year: https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/helsinki-records-zero-road-deaths-over-past-year-2025-08-22_en
+5. WVU PRT car struck by boulder, 2020: https://wvmetronews.com/2020/02/10/wvu-prt-car-crushed-by-boulder-3-injured/
+6. Helsinki records zero road deaths over past year: https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/helsinki-records-zero-road-deaths-over-past-year-2025-08-22_en
+7. NHTSA, Summary of Motor Vehicle Traffic Crashes: 2023 Data, DOT HS 813 762 (Table 2: 729 injured per 100,000 people): https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813762
 8. National Safety Council, Injury Facts, guide to calculating costs: https://injuryfacts.nsc.org/all-injuries/costs/guide-to-calculating-costs/data-details/
-9. Association of American Railroads, The Environmental Benefits of Moving Freight by Rail, July 2019 ("one ton of freight an average of 473 miles per gallon of fuel"): https://www.aar.org/wp-content/uploads/2018/07/AAR-Environmental-Benefits-Movig-Freight-by-Rail.pdf
-10. Warren Buffett on the 470 ton-miles per gallon of railroads (video, not viewed from here): https://vimeo.com/716206361
-11. American Society of Civil Engineers, 2021 Report Card, Rail ("Approximately 140,000 rail miles are operated by" freight railroads): https://infrastructurereportcard.org/wp-content/uploads/2020/12/Rail-2021.pdf
-12. Federal Reserve Bank of St. Louis (FRED), from the National Bureau of Economic Research, Miles of Railroad Built for United States, annual, 1830 to 1952. The yearly figures add to 265,812 miles (254,136 by 1916; 265,567 by 1950): https://fred.stlouisfed.org/series/A02F2AUSA374NNBR
-
-Also given, not readable from here (access denied): https://cdan.dot.gov/tsftables/National%20Statistics.pdf
-and https://www.statista.com/statistics/191789/injury-rate-per-100000-licensed-drivers-in-the-us-since-1988/
+9. NHTSA Traffic Safety Facts 2023, publication 813738: https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813738
+10. Crime by City, Tulsa road danger, from NHTSA Fatality Analysis Reporting System data, 2020 to 2024: https://crimebycity.com/road-danger/oklahoma/tulsa

@@ -4,6 +4,8 @@ The intent of this page is to show how much land each way of moving people takes
 people it moves. The figures for cars are from the United States, where they are best recorded.
 Each calculation is shown so that it can be checked and redone with local figures.
 
+![Capacity of one lane and ground for each person moving, by mode: cars, buses, metro train, motorcycles, bicycles, walking and a JPods guideway](../../country/projects/images/land-use-capacity.svg)
+
 ## Land Use by Mode and Capacity
 
 People and officials confuse the number of seats on a bus or a train with capacity, without
@@ -22,7 +24,7 @@ Policy makers look at mass transit without looking at the need for just-in-time 
 |---|---|---|---|---|---|---|
 | Proximity: walking, 4 abreast | 4.4 km/h (2.7 mph) | the person is the vehicle | 6,336 in the width of a car lane | 2.2 m² (24 sq ft) | none | any time |
 | Bicycle, 2 abreast | 15 km/h (9 mph) | 1 | 3,727 in a lane 2.2 m (7 ft) wide | 8.9 m² (95 sq ft) | about 2 m² (22 sq ft) | any time |
-| Motorcycle | 30 km/h (19 mph) | 1 | 1,599 in a lane 1.6 m (5 ft) wide | 30 m² (323 sq ft) | not counted | any time |
+| Motorcycle, 2 abreast | 30 km/h (19 mph) | 1 | 3,198 | 30 m² (323 sq ft) | not counted | any time |
 | Car | 48 km/h (30 mph) | 1.57 | 2,459 | 63 m² (676 sq ft) | 51 m² (551 sq ft) | any time |
 | Bus in its own lane, one every 5 minutes | 13 km/h (8 mph) | 6.0 | 72 | 578 m² (6,219 sq ft) | a depot | by timetable |
 | Bus in its own lane, one every minute | 13 km/h (8 mph) | 6.0 | 360 | 116 m² (1,244 sq ft) | a depot | by timetable |
