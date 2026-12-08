@@ -277,13 +277,38 @@
   }
   $('addsource').addEventListener('click', () => { state.sources.push({ name: '', url: '', covers: '' }); drawSources(); });
   $('copy').addEventListener('click', () => navigator.clipboard.writeText($('prompt').textContent));
+  // The country as its ISO 3166-1 two-letter code (Bill, 2026-12-08). A code typed as such is kept; a name is matched against
+  // the English names the browser itself holds for every code, so no list is kept here. A name not matched stays as typed.
+  function isoCode(text) {
+    const plain = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase().replace(/^the\s+/, '').replace(/[^a-z]+/g, ' ').trim();
+    const want = plain(text);
+    if (/^[a-z]{2}$/.test(want)) return want;
+    if (!isoCode.names) {
+      isoCode.names = {};
+      const dn = new Intl.DisplayNames(['en'], { type: 'region' }), A = 65;
+      for (let i = 0; i < 26; i++) for (let j = 0; j < 26; j++) {
+        const code = String.fromCharCode(A + i, A + j);
+        let name; try { name = dn.of(code); } catch (e) { continue; }
+        // A retired or reserved code (BU for Burma, DD for East Germany, UK) is skipped: the browser maps it to the current one.
+        if (!name || name === code || new Intl.Locale('und', { region: code }).region !== code) continue;
+        [name, name.replace(/\s*\(.*\)/, '')].map(plain).forEach(n => { if (!(n in isoCode.names)) isoCode.names[n] = code.toLowerCase(); });
+      }
+      Object.assign(isoCode.names, { 'usa': 'us', 'united states of america': 'us', 'uk': 'gb', 'great britain': 'gb', 'england': 'gb',
+        'scotland': 'gb', 'wales': 'gb', 'ivory coast': 'ci', 'democratic republic of the congo': 'cd', 'dr congo': 'cd', 'drc': 'cd',
+        'republic of the congo': 'cg', 'congo': 'cg', 'czech republic': 'cz', 'turkey': 'tr', 'swaziland': 'sz', 'cape verde': 'cv',
+        'burma': 'mm', 'east timor': 'tl', 'north korea': 'kp', 'south korea': 'kr', 'korea': 'kr', 'russia': 'ru', 'vietnam': 'vn',
+        'laos': 'la', 'syria': 'sy', 'iran': 'ir', 'tanzania': 'tz', 'bolivia': 'bo', 'venezuela': 've', 'palestine': 'ps',
+        'macedonia': 'mk', 'holland': 'nl', 'the netherlands': 'nl', 'uae': 'ae', 'hong kong': 'hk', 'macau': 'mo' });
+    }
+    return isoCode.names[want] || text;
+  }
   // Saved and printed files are named country_state_city_yyyy_mm_dd (Bill, 2026-12-08), the same rule as PersonalizeTransit.com.
   // A US state (by code or name) makes the country "us"; any other text in that box is the country.
   function fileName(ext) {
     const p = state.place, slug = t => String(t || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
     const st = Object.entries((DATA.lookup || {}).states || {}).find(([code, s]) => slug(code) === slug(p.state) || slug(s.name) === slug(p.state));
     const d = new Date(), date = [d.getFullYear(), String(d.getMonth() + 1).padStart(2, '0'), String(d.getDate()).padStart(2, '0')].join('_');
-    const parts = (st ? ['us', st[0], p.city] : [p.country || p.state, '', p.city]).map(slug).filter(Boolean);
+    const parts = (st ? ['us', st[0], p.city] : [isoCode(p.country || p.state), '', p.city]).map(slug).filter(Boolean);
     return (parts.length ? parts : [DATA.kind]).concat(date).join('_') + ext;
   }
   $('save').addEventListener('click', () => {
