@@ -14,7 +14,7 @@ Podcar networks have the added environmental benefits of being:
 * Very small construction footprint and fast deployment  
 * \~2,500 times safer than roads  
 * Durable in floods  
-* Some, such as JPods, are solar-powered answering the calls to action by the last 10 Presidents to end foreign oil addiction. See Background below.
+* Some, such as JPods, are solar-powered answering the calls to action by the last 10 Presidents to end foreign oil addiction. See Iraq - Afghanistan - Iran below.
 
 The environmental standard is section 1.5 of the example franchise agreement: [Example franchise agreement (PDF)](../country/sources/5X5Standard_Franchise_MS-2024-04-12.pdf).
 
@@ -46,7 +46,7 @@ A city that balances its transport and manufacturing within its renewable energy
 
 ![Global temperature change beside US vehicle-miles traveled, 1900 to 2021](../../country/projects/images/climate-vehicle-miles.png)
 
-## Background
+## Iraq - Afghanistan - Iran
 
 Generally not included in Environmental Impact Statements, but should be the impacts on National Security.
 
