@@ -237,7 +237,12 @@
    "sources": [
     "personalize",
     "acs"
-   ]
+   ],
+   "guess": {
+    "from": "population",
+    "times": 0.4,
+    "basis": "about 2.5 people to a US household"
+   }
   },
   {
    "id": "vehicles",
@@ -247,7 +252,11 @@
    "sources": [
     "personalize",
     "acs"
-   ]
+   ],
+   "guess": {
+    "value": "1.9",
+    "basis": "the US average"
+   }
   },
   {
    "id": "income",
@@ -257,7 +266,11 @@
    "sources": [
     "acs"
    ],
-   "core": true
+   "core": true,
+   "guess": {
+    "value": "US$ 80,000",
+    "basis": "the US median"
+   }
   },
   {
    "id": "car_cost",
@@ -266,7 +279,11 @@
    "sector": "Issues",
    "sources": [
     "aaa"
-   ]
+   ],
+   "guess": {
+    "value": "12,300",
+    "basis": "AAA's yearly cost of a new car, US average"
+   }
   },
   {
    "id": "commute",
@@ -275,7 +292,11 @@
    "sector": "Issues",
    "sources": [
     "acs"
-   ]
+   ],
+   "guess": {
+    "value": "27",
+    "basis": "the US average"
+   }
   },
   {
    "id": "jobs_30",
@@ -285,7 +306,11 @@
    "sources": [
     "access",
     "onthemap"
-   ]
+   ],
+   "guess": {
+    "value": "by car most; by transit about 1 in 10; on foot about 1 in 100",
+    "basis": "a typical car-centred US city"
+   }
   },
   {
    "id": "deaths",
@@ -296,7 +321,12 @@
     "fars",
     "meshmobility"
    ],
-   "core": true
+   "core": true,
+   "guess": {
+    "from": "population",
+    "times": 0.00012,
+    "basis": "the US rate, about 12 deaths for each 100,000 people"
+   }
   },
   {
    "id": "injured",
@@ -305,7 +335,12 @@
    "sector": "Issues",
    "sources": [
     "nsc"
-   ]
+   ],
+   "guess": {
+    "from": "population",
+    "times": 0.007,
+    "basis": "the US rate, about 7 injured for each 1,000 people"
+   }
   },
   {
    "id": "walk_score",
@@ -314,7 +349,11 @@
    "sector": "Issues",
    "sources": [
     "walkscore"
-   ]
+   ],
+   "guess": {
+    "value": "40",
+    "basis": "a typical car-centred US city"
+   }
   },
   {
    "id": "road_miles",
@@ -324,7 +363,12 @@
    "sources": [
     "fhwa",
     "personalize"
-   ]
+   ],
+   "guess": {
+    "from": "population",
+    "times": 0.005,
+    "basis": "about 5 miles of urban road for each 1,000 people in the US"
+   }
   },
   {
    "id": "street_budget",
@@ -335,7 +379,12 @@
     "budget",
     "acfr"
    ],
-   "core": true
+   "core": true,
+   "guess": {
+    "from": "population",
+    "times": 0.00025,
+    "basis": "about US$ 250 a person, the US local average for roads"
+   }
   },
   {
    "id": "street_backlog",
@@ -344,7 +393,12 @@
    "sector": "Issues",
    "sources": [
     "budget"
-   ]
+   ],
+   "guess": {
+    "from": "population",
+    "times": 0.0012,
+    "basis": "about five years of street spending"
+   }
   },
   {
    "id": "row_authority",
@@ -352,21 +406,33 @@
    "unit": "",
    "sector": "Financing",
    "sources": [],
-   "core": true
+   "core": true,
+   "guess": {
+    "value": "The city for city streets; the state for state highways",
+    "basis": "the usual US arrangement"
+   }
   },
   {
    "id": "franchise_law",
    "text": "Law under which the city grants a franchise over rights of way",
    "unit": "",
    "sector": "Financing",
-   "sources": []
+   "sources": [],
+   "guess": {
+    "value": "The city charter, under the state's municipal franchise law",
+    "basis": "the usual US arrangement"
+   }
   },
   {
    "id": "ride_inspection",
    "text": "State body that inspects amusement rides under ASTM F24",
    "unit": "",
    "sector": "Financing",
-   "sources": []
+   "sources": [],
+   "guess": {
+    "value": "The state's labor or agriculture department",
+    "basis": "where most US states place amusement ride safety"
+   }
   },
   {
    "id": "debt",
@@ -377,7 +443,12 @@
     "acfr",
     "emma"
    ],
-   "core": true
+   "core": true,
+   "guess": {
+    "from": "population",
+    "times": 0.002,
+    "basis": "about US$ 2,000 a person, a rough city share of US local debt"
+   }
   },
   {
    "id": "unfunded",
@@ -387,7 +458,12 @@
    "sources": [
     "acfr",
     "tia"
-   ]
+   ],
+   "guess": {
+    "from": "population",
+    "times": 0.002,
+    "basis": "about US$ 2,000 a person for pensions and retiree health"
+   }
   },
   {
    "id": "rating",
@@ -396,7 +472,11 @@
    "sector": "Financing",
    "sources": [
     "emma"
-   ]
+   ],
+   "guess": {
+    "value": "AA",
+    "basis": "the most common rating of a US city"
+   }
   },
   {
    "id": "sales_tax",
@@ -407,7 +487,12 @@
     "acfr",
     "govfin"
    ],
-   "core": true
+   "core": true,
+   "guess": {
+    "from": "population",
+    "times": 0.0002,
+    "basis": "about US$ 200 a person, a rough city share of US local sales tax"
+   }
   },
   {
    "id": "property_tax",
@@ -419,7 +504,12 @@
     "assessor",
     "govfin"
    ],
-   "core": true
+   "core": true,
+   "guess": {
+    "from": "population",
+    "times": 0.0004,
+    "basis": "about US$ 400 a person, a rough city share of US local property tax (schools and the county take most)"
+   }
   },
   {
    "id": "tax_acre_walkable",
@@ -429,7 +519,11 @@
    "sources": [
     "assessor",
     "urban3"
-   ]
+   ],
+   "guess": {
+    "value": "20,000",
+    "basis": "Urban3 studies: a walkable centre often pays ten times what car-centred land pays"
+   }
   },
   {
    "id": "tax_acre_car",
@@ -439,7 +533,11 @@
    "sources": [
     "assessor",
     "urban3"
-   ]
+   ],
+   "guess": {
+    "value": "2,000",
+    "basis": "Urban3 studies"
+   }
   },
   {
    "id": "parking_land",
@@ -448,7 +546,11 @@
    "sector": "Wealth",
    "sources": [
     "parking"
-   ]
+   ],
+   "guess": {
+    "value": "25",
+    "basis": "US downtowns often give a fifth to a third of their land to parking"
+   }
   },
   {
    "id": "destinations",
@@ -457,7 +559,11 @@
    "sector": "Execution",
    "sources": [
     "onthemap"
-   ]
+   ],
+   "guess": {
+    "value": "Downtown, the largest hospital, the university and the airport",
+    "basis": "the usual largest destinations"
+   }
   },
   {
    "id": "worst_corridor",
@@ -467,7 +573,11 @@
    "sources": [
     "meshmobility",
     "fars"
-   ]
+   ],
+   "guess": {
+    "value": "The busiest wide arterial road",
+    "basis": "where most US traffic deaths happen"
+   }
   },
   {
    "id": "first_network",
@@ -476,7 +586,11 @@
    "sector": "Execution",
    "sources": [
     "meshmobility"
-   ]
+   ],
+   "guess": {
+    "value": "Downtown to the largest hospital and the university",
+    "basis": "the busiest short trips"
+   }
   }
  ]
 }

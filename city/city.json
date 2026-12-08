@@ -70,7 +70,7 @@
     "You know your city better than any database. Fill in what you have; leave the rest blank. For each figure give the year and where it comes from: a web address or a document.",
     "This page works in your browser alone. Nothing you type is sent anywhere, except when you press Fill what is known: the city and its state go to the US Census Bureau, or, outside the US, the city's name goes to Wikidata."
    ],
-   "facts_text": "The key figures come first; the rest are under More details. Fill what is known, above, fills both from the city's name alone. A figure with a source is worth more than a figure without one.",
+   "facts_text": "Enter the city and press Fill what is known: every row then holds a figure, found or guessed, and the fund on the right is estimated at once. Correct any guess you know better. The key figures come first; the rest are under More details.",
    "new_sources_text": "The city budget, the financial report, the assessor's parcel file, a planning study, a crash map. These are the sources we most need to learn of.",
    "fund_heading": "A city sovereign fund from a sliver",
    "fund_text": "A small sliver of the sales and property tax the city already collects, saved every year with the principal never spent. Change the sliver and the return to see the difference.",
@@ -330,7 +330,11 @@
      "mark": "AI draft, check: "
     }
    },
-   "save_text": "Save your form to your computer at any time, and open it here again to carry on. Return the saved file to the person who sent you this page: the sources you name are added to the list below for the next city."
+   "save_text": "Save your form to your computer at any time, and open it here again to carry on. Return the saved file to the person who sent you this page: the sources you name are added to the list below for the next city.",
+   "legend": {
+    "guessed": "Dashed: our guess, or an AI draft. Rough, and better than nothing. Type over it.",
+    "known": "Solid: found in a public source, or typed by you."
+   }
   },
   "resources": {
    "international": []

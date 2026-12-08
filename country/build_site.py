@@ -288,30 +288,37 @@ def questionnaire(site, data):
     text = ''.join(f'<p>{esc(p)}</p>' for p in q['text'])
     lk = q.get('lookup')
     lookup = (f"""<p>{esc(lk['text'])}</p><div class="buttons"><button type="button" id="lookup">{esc(lk['button'])}</button> <button type="button" id="draft">{esc(lk['draft']['button'])}</button></div>
-<p id="lookupstatus" role="status"></p><p>{esc(lk['draft']['text'])}</p>
-<textarea id="draftreply" rows="5" placeholder="{esc(lk['draft']['placeholder'])}"></textarea><div class="buttons"><button type="button" id="draftfill">{esc(lk['draft']['paste_button'])}</button></div>"""
+<p id="lookupstatus" role="status"></p>
+<details class="more" id="draftbox"><summary>{esc(lk['draft']['paste_button'])}</summary><p>{esc(lk['draft']['text'])}</p>
+<textarea id="draftreply" rows="5" placeholder="{esc(lk['draft']['placeholder'])}"></textarea><div class="buttons"><button type="button" id="draftfill">{esc(lk['draft']['paste_button'])}</button></div></details>"""
               if lk else '')
+    # Where any question carries a guess, a key to the two outlines: a dashed box is a guess, a solid box a figure found or typed.
+    legend = (f'''<p class="legend"><span class="guessed">{esc(q['legend']['guessed'])}</span> <span class="known">{esc(q['legend']['known'])}</span></p>'''
+              if any(x.get('guess') for x in data['questions']) else '')
     place = ''.join(f'''<label>{esc(p['label'])} <input id="{p['id']}"></label>''' for p in q['place'])
     body = f'''<h1>{esc(q['heading'])}</h1>
 <p class="lead">{esc(q['lead'])}</p>
 {text}
 <section class="keep"><p>{esc(q['save_text'])}</p>
 <div class="buttons"><button type="button" id="save">Save my form</button> <label class="filebutton">Open a saved form <input type="file" id="load" accept=".json"></label> <button type="button" id="clear">Clear this form</button></div></section>
+<div class="work"><div class="inputs">
 <section><h2>1. The place</h2>
 <div class="place">{place}<label>Your name and office (optional) <input id="who"></label></div>{lookup}</section>
-<section><h2>2. What you already know</h2><p>{esc(q['facts_text'])}</p>
+<section><h2>2. What you already know</h2><p>{esc(q['facts_text'])}</p>{legend}
 <div class="scroll"><table class="grid" id="facts"></table></div>
 <details class="more" id="moredetails"><summary>More details</summary><div class="scroll"><table class="grid" id="factsmore"></table></div></details>
 <details class="more"><summary>Your own sources: web addresses or documents</summary><p>{esc(q['new_sources_text'])}</p><div id="newsources"></div><button type="button" id="addsource">Add a source</button></details></section>
+</div><aside class="result">
 <section><h2>3. {esc(q['fund_heading'])}</h2><p>{esc(q['fund_text'])}</p>
 <div class="place"><label>Sliver saved each year, % <input id="sliver" inputmode="decimal"></label><label>Yearly return, % <input id="return" inputmode="decimal"></label></div>
 <p id="fund"></p></section>
 <section><h2>4. Your prompt</h2><p>{esc(q['prompt_text'])}</p>
 <pre id="prompt"></pre><div class="buttons"><button type="button" id="copy">Copy AI prompt</button></div></section>
+</aside></div>
 <details class="more" id="sources"><summary>The data sources</summary><p>{esc(q['sources_text'])}</p>{table}</details>
 <script>const DATA = {payload};</script>
 <script src="questionnaire.js"></script>'''
-    return shell(site, q['heading'], body)
+    return shell(site, q['heading'], body, 'wide')
 
 
 def resources(site):

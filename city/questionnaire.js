@@ -17,7 +17,24 @@
   }
 
   // A grid, one row a question. The key questions (core in data-sources.json) show; the rest fold under More details.
-  // The lookup and the AI draft fill both, so the fold's summary says how many of its rows are filled.
+  // Every row shows its best figure: what was found or typed, else our guess. Guesses are worked out, never stored, so a
+  // guess built on the population moves when the population does. Bill, 12-08: a guess off by 10x is better than none,
+  // and the outline tells a guess (dashed: ours, or an AI's draft) from a figure found in a public source or typed (solid).
+  const rows = {};
+  const sig2 = n => { const d = Math.max(0, 1 - Math.floor(Math.log10(Math.abs(n) || 1))); return Number(n.toPrecision(2)).toLocaleString('en-US', { maximumFractionDigits: d }); };
+  function guess(q) {
+    const g = q.guess;
+    if (!g) return null;
+    if ('value' in g) return { value: g.value, source: 'Guess: ' + g.basis, kind: 'guess' };
+    const base = num(answer(DATA.questions.find(x => x.id === g.from)).value);
+    return base ? { value: sig2(base * g.times), source: 'Guess: ' + g.basis + ', times the ' + g.from.replace(/_/g, ' '), kind: 'guess' } : null;
+  }
+  function answer(q) {
+    const a = state.answers[q.id];
+    return a && a.value ? Object.assign({ kind: 'yours' }, a) : guess(q) || { value: '', source: '', kind: '' };
+  }
+  const outline = kind => kind === 'guess' || kind === 'draft' ? 'guessed' : kind ? 'known' : '';
+
   function drawFacts() {
     const grid = (box, list) => {
       box.textContent = '';
@@ -25,12 +42,13 @@
       let sector = '';
       list.forEach(q => {
         if (q.sector !== sector) { sector = q.sector; box.append(el('tr', { class: 'sector' }, [el('th', { colspan: '3' }, [sector])])); }
-        const a = state.answers[q.id] || {};
         const input = (field, label) => {
           const i = el('input', { 'aria-label': q.text + ': ' + label, placeholder: field === 'source' && q.sources.length ? sourceById[q.sources[0]].name : '' });
-          i.value = a[field] || '';
           i.addEventListener('input', () => {
-            state.answers[q.id] = Object.assign(state.answers[q.id] || {}, { [field]: i.value });
+            // Typing in a guessed row makes the row theirs: the figure they keep is one they understand.
+            const a = answer(q);
+            state.answers[q.id] = { value: field === 'value' ? i.value : a.value, source: field === 'source' ? i.value : (a.kind === 'guess' ? '' : a.source), kind: 'yours' };
+            if (!state.answers[q.id].value) delete state.answers[q.id];
             changed();
           });
           return i;
@@ -40,20 +58,29 @@
         const look = q.sources.map(id => sourceById[id]).filter(s => s.url);
         if (look.length) ask.append(' ', el('a', { href: look[0].url, target: '_blank', rel: 'noopener', class: 'look',
           title: 'Look it up: ' + q.sources.map(id => sourceById[id].name).join(' · ') }, ['look it up']));
-        box.append(el('tr', {}, [ask, el('td', { class: 'v' }, [input('value', 'Figure')]),
-                                 el('td', { class: 's' }, [input('source', 'Where it comes from')])]));
+        rows[q.id] = { v: input('value', 'Figure'), s: input('source', 'Where it comes from') };
+        box.append(el('tr', {}, [ask, el('td', { class: 'v' }, [rows[q.id].v]), el('td', { class: 's' }, [rows[q.id].s])]));
       });
     };
     const more = DATA.questions.filter(q => !q.core);
     grid($('facts'), DATA.questions.filter(q => q.core));
     grid($('factsmore'), more);
     $('moredetails').hidden = !more.length;
-    countMore();
+    paint();
   }
 
-  function countMore() {
-    const more = DATA.questions.filter(q => !q.core);
-    $('moredetails').querySelector('summary').textContent = 'More details: ' + more.filter(q => (state.answers[q.id] || {}).value).length + ' of ' + more.length + ' filled';
+  // Put each row's best figure in its boxes, and its outline. The box being typed in is left alone.
+  function paint() {
+    DATA.questions.forEach(q => {
+      const a = answer(q), r = rows[q.id];
+      [['v', a.value], ['s', a.source]].forEach(([f, text]) => {
+        if (document.activeElement !== r[f]) r[f].value = text || '';
+        r[f].className = outline(a.kind);
+      });
+    });
+    const more = DATA.questions.filter(q => !q.core).map(answer);
+    const found = more.filter(a => outline(a.kind) === 'known').length, guessed = more.filter(a => outline(a.kind) === 'guessed').length;
+    $('moredetails').querySelector('summary').textContent = 'More details: ' + more.length + ' questions, ' + found + ' found, ' + guessed + ' guessed';
   }
 
   function drawSources() {
@@ -77,33 +104,36 @@
 
   // The fund: the same sum saved at the end of every year, earning r a year, principal never spent.
   function fund() {
-    const base = DATA.fund.inputs.reduce((sum, id) => sum + (num((state.answers[id] || {}).value) || 0), 0);
+    const ins = DATA.fund.inputs.map(id => answer(DATA.questions.find(q => q.id === id)));
+    const base = ins.reduce((sum, a) => sum + (num(a.value) || 0), 0);
     const pct = num(state.sliver), r = num(state.ret) / 100;
     if (!base || !pct) return '';
     const yearly = base * pct / 100;
     const at = n => r ? yearly * (Math.pow(1 + r, n) - 1) / r : yearly * n;
     const lines = DATA.fund.years.map(n => 'After ' + n + ' years: a fund of ' + money(at(n)) + ', earning ' + money(at(n) * r) + ' a year.');
-    return DATA.fund.base_label + ': ' + money(base) + ' a year. A ' + pct + '% sliver is ' + money(yearly) + ' a year. Saved every year, earning ' + num(state.ret) + '% a year, principal never spent.\n' + lines.join('\n');
+    return (ins.some(a => outline(a.kind) === 'guessed') ? 'An estimate: some of these figures are guesses.\n' : '') + DATA.fund.base_label + ': ' + money(base) + ' a year. A ' + pct + '% sliver is ' + money(yearly) + ' a year. Saved every year, earning ' + num(state.ret) + '% a year, principal never spent.\n' + lines.join('\n');
   }
 
   function prompt() {
     let open = DATA.open;
     DATA.place.forEach(p => { open = open.replace(p.token, state.place[p.id] || p.token); });
     const sectors = [...new Set(DATA.questions.map(q => q.sector))];
-    const has = q => (state.answers[q.id] || {}).value;
+    const has = q => outline(answer(q).kind) === 'known', guessed = q => outline(answer(q).kind) === 'guessed';
     const bySector = (keep, line) => sectors.map(s => {
       const rows = DATA.questions.filter(q => q.sector === s && keep(q)).map(line);
       return rows.length ? s.toUpperCase() + '\n' + rows.join('\n') : '';
     }).filter(Boolean);
     const known = bySector(has, q => {
-      const a = state.answers[q.id];
+      const a = answer(q);
       return '- ' + q.text + ': ' + a.value + (q.unit ? ' ' + q.unit : '') + (a.source ? '. Source: ' + a.source : '. No source given');
     });
-    const asked = bySector(q => !has(q), q => '- ' + q.text + (q.unit ? ' (' + q.unit + ')' : ''));
+    const guesses = bySector(guessed, q => { const a = answer(q); return '- ' + q.text + ': ' + a.value + (q.unit ? ' ' + q.unit : '') + '. ' + a.source; });
+    const asked = bySector(q => !has(q) && !guessed(q), q => '- ' + q.text + (q.unit ? ' (' + q.unit + ')' : ''));
     const listed = DATA.sources.map(s => '- ' + s.name + (s.url ? ': ' + s.url : ''));
     const mine = state.sources.filter(s => s.name).map(s => '- ' + s.name + (s.url ? ': ' + s.url : '') + (s.covers ? ' (' + s.covers + ')' : ''));
     const parts = [open];
     if (known.length) parts.push('What we already know. Check each figure, and say where you find a different one:\n\n' + known.join('\n\n'));
+    if (guesses.length) parts.push('Our guesses. Each is rough. Replace each with the real figure and its source:\n\n' + guesses.join('\n\n'));
     if (asked.length) parts.push('What we do not yet know. Find each of these:\n\n' + asked.join('\n\n'));
     parts.push(DATA.brief.task);
     parts.push(DATA.brief.baseline);
@@ -124,7 +154,7 @@
     DATA.place.forEach(p => { state.place[p.id] = $(p.id).value; });
     state.who = $('who').value; state.sliver = $('sliver').value; state.ret = $('return').value;
     localStorage.setItem(KEY, JSON.stringify(state));
-    countMore(); results();
+    paint(); results();
   }
 
   function show() {
@@ -148,10 +178,10 @@
 
   // Fill one answer if it is blank. Returns 'filled', 'kept' or ''. The year has no column of its own (Bill, 12-08:
   // a city's figures barely move from one year to the next at the scale of this decision); it leads the source text.
-  function fillBlank(id, value, year, source) {
+  function fillBlank(id, value, year, source, kind) {
     if (!DATA.questions.some(q => q.id === id) || value === '' || value == null) return '';
     if ((state.answers[id] || {}).value) return 'kept';
-    state.answers[id] = { value: String(value), source: [year, source].filter(Boolean).join(', ') };
+    state.answers[id] = { value: String(value), source: [year, source].filter(Boolean).join(', '), kind: kind || 'found' };
     return 'filled';
   }
 
@@ -236,13 +266,13 @@
     try { answers = JSON.parse(text.slice(start, end + 1)).answers; } catch (e) { answers = null; }
     if (!Array.isArray(answers)) { say('That answer holds no list of figures. Copy the AI\'s whole answer, with the { and }, and paste it again.'); return; }
     const done = { filled: 0, kept: 0 };
-    answers.forEach(a => { const r = fillBlank(a.id, a.value, '', DATA.lookup.draft.mark + ([a.year, a.source].filter(Boolean).join(', ') || 'no source given')); if (r) done[r]++; });
+    answers.forEach(a => { const r = fillBlank(a.id, a.value, '', DATA.lookup.draft.mark + ([a.year, a.source].filter(Boolean).join(', ') || 'no source given'), 'draft'); if (r) done[r]++; });
     drawFacts(); changed();
     say('Filled ' + done.filled + ' figures from the AI\'s draft' + (done.kept ? '; kept ' + done.kept + ' you already had' : '') + '. Each is marked "' + DATA.lookup.draft.mark.trim() + '": check them before you rely on them.');
   }
   if (DATA.lookup) {
     $('lookup').addEventListener('click', lookup);
-    $('draft').addEventListener('click', () => { navigator.clipboard.writeText(draftRequest()); say('The request is copied. Paste it into any AI assistant, then paste its answer below.'); });
+    $('draft').addEventListener('click', () => { navigator.clipboard.writeText(draftRequest()); $('draftbox').open = true; say('The request is copied. Paste it into any AI assistant, then paste its answer below.'); });
     $('draftfill').addEventListener('click', draftFill);
   }
   $('addsource').addEventListener('click', () => { state.sources.push({ name: '', url: '', covers: '' }); drawSources(); });
@@ -261,7 +291,7 @@
       if (b.kind !== DATA.kind) { alert('This is not an answers file from this questionnaire.'); return; }
       state = Object.assign(blank(), { place: b.data.place || {}, who: b.data.who || '', sources: b.data.sources || [],
                                        sliver: String(b.data.sliver_percent), ret: String(b.data.return_percent) });
-      b.data.answers.forEach(a => { state.answers[a.id] = { value: a.value, source: a.source }; });
+      b.data.answers.forEach(a => { state.answers[a.id] = { value: a.value, source: a.source, kind: a.kind || 'yours' }; });
       show(); changed();
     });
   });
