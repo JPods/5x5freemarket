@@ -203,7 +203,7 @@
     "lead": "Tell us what you already know. We calculate from it, and it becomes one prompt covering all four sectors.",
     "text": [
       "You know your country better than any database. Fill in what you have; leave the rest blank. For each figure give the year and where it comes from: a web address or a document.",
-      "This page works in your browser alone. Nothing you type is sent anywhere."
+      "This page works in your browser alone. Nothing you type is sent anywhere, except when you press Best guess: the city's name, and its country's, go to Wikidata."
     ],
     "facts_text": "The key figures come first; the rest are under More details. Use your own currency. A figure with a source is worth more than a figure without one.",
     "new_sources_text": "A ministry report, a utility's tariff sheet, a university survey, a port authority bulletin. These are the sources we most need to learn of.",
@@ -224,7 +224,29 @@
       }
     ],
     "fund_heading": "A sovereign wealth fund from a sliver",
-    "save_text": "Save your form to your computer at any time, and open it here again to carry on. Return the saved file to the person who sent you the Country Package: the sources you name are added to the list below for the next country."
+    "save_text": "Save your form to your computer at any time, and open it here again to carry on. Return the saved file to the person who sent you the Country Package: the sources you name are added to the list below for the next country.",
+    "lookup": {
+      "button": "Best guess",
+      "text": "Enter the country and its largest or capital city, then press Best guess. Wikidata gives both populations; the other rows are for you, or an AI, to fill. Figures you have typed are kept.",
+      "world": {
+        "source": "Wikidata, with the source it cites: https://www.wikidata.org/wiki/{id}",
+        "fill": {
+          "city": "population_city",
+          "country": "population_country"
+        }
+      },
+      "draft": {
+        "button": "Copy a request for an AI to draft the rest",
+        "text": "Paste the request into any AI assistant. Paste its whole answer in the box below and press the button: every blank figure it found is filled, marked as a draft to check.",
+        "paste_button": "Fill the form from the AI's answer",
+        "placeholder": "Paste the AI's answer here",
+        "mark": "AI draft, check: "
+      }
+    },
+    "legend": {
+      "guessed": "Dashed: our guess, or an AI draft. Rough, and better than nothing. Type over it.",
+      "known": "Solid: found in a public source, or typed by you."
+    }
   },
   "brief": {
     "task": "Write a brief for the government of the COUNTRY in four parts. Use plain words. Each part ends in the outcome named. Begin with a one-page summary: four short paragraphs, one for each part, each with its single most important figure.",

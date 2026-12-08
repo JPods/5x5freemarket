@@ -132,6 +132,8 @@ main ol li, main ul li { overflow-wrap:anywhere }
 input, select { font:inherit; padding:7px 9px; border:1px solid #b9c7c2; border-radius:6px; max-width:100% }
 .place { display:flex; flex-wrap:wrap; gap:12px 20px }
 .place label { display:grid; gap:4px; font-size:14px; font-weight:700; color:var(--muted) }
+.place #lookup { align-self:end }
+.hint { font-size:14px; color:var(--muted) }
 .factrow { display:flex; flex-wrap:wrap; gap:8px; margin:6px 0 }
 .factrow .s { flex:1 1 220px }
 table.grid { min-width:640px; font-size:15px }

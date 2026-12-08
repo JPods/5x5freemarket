@@ -205,19 +205,28 @@
       const countryName = e => { const d = country(e); return d && names[d.value.id] ? names[d.value.id].labels.en.value : ''; };
       if (whereText) places = places.filter(e => countryName(e).toLowerCase().includes(whereText) || whereText.includes(countryName(e).toLowerCase()));
       if (!places.length) { say('Wikidata has no population for "' + state.place.city + '"' + (whereText ? ' in ' + state.place.state : '') + '. Let an AI draft the figures.'); return; }
-      const best = places.sort((a, b) => pop(b).n - pop(a).n)[0], p = pop(best);
-      const r = fillBlank('population', Math.round(p.n).toLocaleString('en-US'), p.year, DATA.lookup.world.source.replace('{id}', best.id));
+      const best = places.sort((a, b) => pop(b).n - pop(a).n)[0], p = pop(best), F = DATA.lookup.world.fill, src = id => DATA.lookup.world.source.replace('{id}', id);
+      const done = { filled: [], kept: [] }, note = (r, id) => { if (r) done[r].push(DATA.questions.find(q => q.id === id).text.toLowerCase()); };
+      note(fillBlank(F.city, Math.round(p.n).toLocaleString('en-US'), p.year, src(best.id)), F.city);
+      // The country page also asks the country's population: the same Wikidata answer names the country, so ask for its figure too.
+      const c = country(best);
+      if (F.country && c) {
+        const ce = ((await (await fetch(W + 'action=wbgetentities&props=claims&ids=' + c.value.id)).json()).entities || {})[c.value.id];
+        const cp = ce && pop(ce);
+        if (cp) note(fillBlank(F.country, Math.round(cp.n).toLocaleString('en-US'), cp.year, src(c.value.id)), F.country);
+      }
       drawFacts(); changed();
-      say('Found ' + best.labels.en.value + ', ' + countryName(best) + '. ' + (r === 'filled' ? 'Filled the population' : 'Kept the population you had typed') +
-          '. Outside the US that is all a public source gives for a city; let an AI draft the rest.');
+      say('Found ' + best.labels.en.value + ', ' + countryName(best) + '. ' + (done.filled.length ? 'Filled: ' + done.filled.join(', ') + '. ' : '') +
+          (done.kept.length ? 'Kept what you had typed for: ' + done.kept.join(', ') + '. ' : '') +
+          'That is what a public source gives outside the US; the rest is ' + (DATA.questions.some(q => q.guess) ? 'our guess, ' : '') + 'for you or an AI\'s draft.');
     } catch (e) { say('The Wikidata lookup failed (' + e.message + '). Let an AI draft the figures, or enter them by hand.'); }
   }
 
   async function lookup() {
     const L = DATA.lookup;
     const cityText = (state.place.city || '').trim().toLowerCase();
-    const stateText = (state.place.state || '').trim().toLowerCase();
-    const st = Object.entries(L.states).find(([code, s]) => code.toLowerCase() === stateText || s.name.toLowerCase() === stateText);
+    const stateText = (state.place.state || state.place.country || '').trim().toLowerCase();
+    const st = Object.entries(L.states || {}).find(([code, s]) => code.toLowerCase() === stateText || s.name.toLowerCase() === stateText);
     if (!cityText) { say('Enter the city above first.'); return; }
     if (!st) { lookupWorld(cityText, stateText.replace(/^(the )?(usa|us|united states)$/, '')); return; }
     const vars = [...new Set(Object.values(L.fill).flatMap(f => f.get ? [f.get] : f.ratio))];
@@ -251,12 +260,16 @@
   // An AI drafts what no public source gives. The request asks for the answers in the same shape the page saves,
   // and the reply is read back into the blank figures, each marked as a draft. Nothing is sent from this page.
   function draftRequest() {
-    const where = [state.place.city, state.place.state].filter(Boolean).join(', ') || 'the city';
+    const where = [state.place.city, state.place.state || state.place.country].filter(Boolean).join(', ') || 'the place';
     const blank = DATA.questions.filter(q => !(state.answers[q.id] || {}).value);
+    // Their own sources come first; after each question, the source we would look in (Bill, 2026-12-08).
+    const own = state.sources.filter(s => s.name || s.url);
     return 'Draft figures for ' + where + '. For each question below, give the most recent figure you can find, the year it is for, and the source ' +
       '(the name of the publication and a web address). Use local figures and the local currency, and say which currency. ' +
       'Where you cannot find a figure, estimate it and say in the source how you estimated it; where you cannot estimate it, leave it out.\n\n' +
-      blank.map(q => '- ' + q.id + ': ' + q.text + (q.unit ? ' (' + q.unit + ')' : '')).join('\n') +
+      (own.length ? 'Look first in these sources, which we were given:\n' + own.map(s => '- ' + [s.name, s.url, s.covers].filter(Boolean).join(', ')).join('\n') + '\n\n' : '') +
+      blank.map(q => '- ' + q.id + ': ' + q.text + (q.unit ? ' (' + q.unit + ')' : '') +
+        (q.sources.length ? '. Try: ' + q.sources.map(id => sourceById[id]).map(s => s.name + (s.url ? ' ' + s.url : '')).join('; ') : '')).join('\n') +
       '\n\nAnswer with this JSON and nothing else, one entry for each figure, the id exactly as given above:\n' +
       '{"answers": [{"id": "population", "value": "413,794", "year": "2024", "source": "US Census ACS, https://data.census.gov"}]}';
   }

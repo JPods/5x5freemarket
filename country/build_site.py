@@ -290,8 +290,9 @@ def questionnaire(site, data):
                           'sources': data['sources'], 'questions': data['questions'], 'lookup': q.get('lookup')}, ensure_ascii=False).replace('</', '<\\/')
     text = ''.join(f'<p>{esc(p)}</p>' for p in q['text'])
     lk = q.get('lookup')
-    lookup = (f"""<p>{esc(lk['text'])}</p><div class="buttons"><button type="button" id="lookup">{esc(lk['button'])}</button> <button type="button" id="draft">{esc(lk['draft']['button'])}</button></div>
-<p id="lookupstatus" role="status"></p>
+    # Best guess sits in the place row (Bill, 2026-12-08): type the place, press one button, and every blank row gets a figure.
+    guess_button = f'<button type="button" id="lookup">{esc(lk["button"])}</button>' if lk else ''
+    lookup = (f"""<p class="hint">{esc(lk['text'])}</p><p id="lookupstatus" role="status"></p><div class="buttons"><button type="button" id="draft">{esc(lk['draft']['button'])}</button></div>
 <details class="more" id="draftbox"><summary>{esc(lk['draft']['paste_button'])}</summary><p>{esc(lk['draft']['text'])}</p>
 <textarea id="draftreply" rows="5" placeholder="{esc(lk['draft']['placeholder'])}"></textarea><div class="buttons"><button type="button" id="draftfill">{esc(lk['draft']['paste_button'])}</button></div></details>"""
               if lk else '')
@@ -306,11 +307,11 @@ def questionnaire(site, data):
 <div class="buttons"><button type="button" id="save">Save my form</button> <button type="button" id="print">Print</button> <label class="filebutton">Open a saved form <input type="file" id="load" accept=".json"></label> <button type="button" id="clear">Clear this form</button></div></section>
 <div class="work"><div class="inputs">
 <section><h2>1. The place</h2>
-<div class="place">{place}<label>Your name and office (optional) <input id="who"></label></div>{lookup}</section>
-<section><h2>2. What you already know</h2><p>{esc(q['facts_text'])}</p>{legend}
-<div class="scroll"><table class="grid" id="facts"></table></div>
+<div class="place">{place}<label>Your name and office (optional) <input id="who"></label>{guess_button}</div>{lookup}
 <details class="more" id="moredetails"><summary>More details</summary><div class="scroll"><table class="grid" id="factsmore"></table></div></details>
 <details class="more"><summary>Your own sources: web addresses or documents</summary><p>{esc(q['new_sources_text'])}</p><div id="newsources"></div><button type="button" id="addsource">Add a source</button></details></section>
+<section><h2>2. What you already know</h2><p>{esc(q['facts_text'])}</p>{legend}
+<div class="scroll"><table class="grid" id="facts"></table></div></section>
 </div><aside class="result">
 <section><h2>3. {esc(q['fund_heading'])}</h2><p>{esc(q['fund_text'])}</p>
 <div class="place"><label>Sliver saved each year, % <input id="sliver" inputmode="decimal"></label><label>Yearly return, % <input id="return" inputmode="decimal"></label></div>

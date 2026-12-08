@@ -68,17 +68,17 @@
    "lead": "Tell us what you already know about your city. We calculate from it, and it becomes one prompt covering all four sectors.",
    "text": [
     "You know your city better than any database. Fill in what you have; leave the rest blank. For each figure give the year and where it comes from: a web address or a document.",
-    "This page works in your browser alone. Nothing you type is sent anywhere, except when you press Fill what is known: the city and its state go to the US Census Bureau, or, outside the US, the city's name goes to Wikidata."
+    "This page works in your browser alone. Nothing you type is sent anywhere, except when you press Best guess: the city and its state go to the US Census Bureau, or, outside the US, the city's name goes to Wikidata."
    ],
-   "facts_text": "Enter the city and press Fill what is known: every row then holds a figure, found or guessed, and the fund on the right is estimated at once. Correct any guess you know better. The key figures come first; the rest are under More details.",
+   "facts_text": "Enter the city and press Best guess: every row then holds a figure, found or guessed, and the fund on the right is estimated at once. Correct any guess you know better. The key figures come first; the rest are under More details.",
    "new_sources_text": "The city budget, the financial report, the assessor's parcel file, a planning study, a crash map. These are the sources we most need to learn of.",
    "fund_heading": "A city sovereign fund from a sliver",
    "fund_text": "A small sliver of the sales and property tax the city already collects, saved every year with the principal never spent. Change the sliver and the return to see the difference.",
    "prompt_text": "One prompt for the whole city. It carries your figures, your sources and the calculation. Paste it into an AI assistant.",
    "sources_text": "Where each figure can be looked up. Your own city's budget, financial report and assessor come first.",
    "lookup": {
-    "button": "Fill what is known",
-    "text": "Enter the city, and its state or country, then press the button. A US city is filled from the US Census, the source Personalize Transit uses; a city anywhere else gets its population from Wikidata. Then let an AI draft the rest. Figures you have typed are kept.",
+    "button": "Best guess",
+    "text": "Enter the city, and its state or country, then press Best guess. A US city is filled from the US Census, the source Personalize Transit uses; a city anywhere else gets its population from Wikidata. Every other row then carries our guess, dashed, until you or an AI replace it. Figures you have typed are kept.",
     "url": "https://api.census.gov/data/{year}/acs/acs5?get=NAME,{vars}&for=place:*&in=state:{fips}&key={key}",
     "year": "2024",
     "source": "US Census American Community Survey 2020-2024 (5-year), the source PersonalizeTransit.com uses: https://data.census.gov",
@@ -320,7 +320,10 @@
      }
     },
     "world": {
-     "source": "Wikidata, with the source it cites: https://www.wikidata.org/wiki/{id}"
+     "source": "Wikidata, with the source it cites: https://www.wikidata.org/wiki/{id}",
+     "fill": {
+      "city": "population"
+     }
     },
     "draft": {
      "button": "Copy a request for an AI to draft the rest",
