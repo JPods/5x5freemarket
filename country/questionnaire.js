@@ -77,6 +77,8 @@
         if (document.activeElement !== r[f]) r[f].value = text || '';
         r[f].className = outline(a.kind);
       });
+      // As in a spreadsheet: a figure sits right, words sit left.
+      r.v.classList.toggle('words', /[a-z]{3}/i.test(String(a.value || '').replace(/US\$|per|to one/gi, '')));
     });
     const more = DATA.questions.filter(q => !q.core).map(answer);
     const found = more.filter(a => outline(a.kind) === 'known').length, guessed = more.filter(a => outline(a.kind) === 'guessed').length;
@@ -319,7 +321,14 @@
     $('draftfill').addEventListener('click', draftFill);
   }
   $('addsource').addEventListener('click', () => { state.sources.push({ name: '', url: '', covers: '' }); drawSources(); });
-  $('copy').addEventListener('click', () => navigator.clipboard.writeText($('prompt').textContent));
+  const copied = () => navigator.clipboard.writeText($('prompt').textContent);
+  $('copy').addEventListener('click', () => copied().then(() => { $('runstatus').textContent = 'The prompt and data are copied. Paste them into any AI assistant.'; }));
+  $('save2').addEventListener('click', () => $('save').click());
+  document.querySelectorAll('.runai').forEach(b => b.addEventListener('click', () => {
+    copied().then(() => { $('runstatus').textContent = 'Copied. In the new tab, paste (Ctrl+V, or Cmd+V on a Mac) and send.'; },
+                  () => { $('runstatus').textContent = 'The browser did not let the page copy. Select the prompt above, copy it, and paste it in the new tab.'; });
+    window.open(b.dataset.url, '_blank', 'noopener');
+  }));
   // The country as its ISO 3166-1 two-letter code (Bill, 2026-12-08). A code typed as such is kept; a name is matched against
   // the English names the browser itself holds for every code, so no list is kept here. A name not matched stays as typed.
   function isoCode(text) {

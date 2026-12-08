@@ -141,6 +141,8 @@ table.grid { min-width:640px; font-size:15px }
 .grid tr.sector th { background:#dfe9e5; font-size:13px; text-transform:uppercase; letter-spacing:.04em }
 .grid td:first-child { width:42% }
 .grid td.v { width:18% } .grid td.s { width:40% }
+.grid td.v input, .grid th:nth-child(2) { text-align:right }   /* figures right-justified (Bill, 2026-12-08) */
+.grid td.v input.words { text-align:left }
 .grid input { width:100%; box-sizing:border-box; padding:4px 6px; border-color:#dbe3e0; border-radius:3px }
 .grid input:focus { border-color:#08744e; outline:none; background:#f7fbf9 }
 .grid .unit { color:var(--muted); font-size:13px }

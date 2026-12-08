@@ -262,6 +262,11 @@ def note_page(site, note):
     return shell(site, h1, body + f'''\n<p><a href="{esc(note['source'])}">This page as Markdown</a></p>''')
 
 
+# Run the assessment (Q92, Bill 2026-12-08): copy the prompt and data, open the AI in a new tab. The page holds no AI key
+# and sends nothing; the prompt (about 10,000 characters) is too long to pass reliably in a web address, so it is pasted.
+RUN_AI = [('Claude', 'https://claude.ai/new'), ('ChatGPT', 'https://chatgpt.com/'), ('Gemini', 'https://gemini.google.com/app')]
+
+
 def questionnaire(site, data):
     # One page: what the people of a place already know, the prompt built from it, and the list of data sources.
     # Used for the country and, from city/build_site.py, for a city: every word about the place comes from site and data.
@@ -317,7 +322,11 @@ def questionnaire(site, data):
 <div class="place"><label>Sliver saved each year, % <input id="sliver" inputmode="decimal"></label><label>Yearly return, % <input id="return" inputmode="decimal"></label></div>
 <p id="fund"></p></section>
 <section><h2>4. Your prompt</h2><p>{esc(q['prompt_text'])}</p>
-<pre id="prompt"></pre><div class="buttons"><button type="button" id="copy">Copy AI prompt</button></div></section>
+<pre id="prompt"></pre>
+<div class="buttons"><button type="button" id="copy">Copy AI prompt and data</button> <button type="button" id="save2">Or save</button></div>
+<p class="hint">Run the assessment: each button copies the prompt and data and opens that AI in a new tab. Paste there (Ctrl+V, or Cmd+V on a Mac).</p>
+<div class="buttons">{''.join(f'<button type="button" class="runai" data-url="{esc(u)}">Run in {esc(n)}</button> ' for n, u in RUN_AI)}</div>
+<p id="runstatus" role="status"></p></section>
 </aside></div>
 <details class="more" id="sources"><summary>The data sources</summary><p>{esc(q['sources_text'])}</p>{table}</details>
 <script>const DATA = {payload};</script>
