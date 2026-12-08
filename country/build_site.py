@@ -284,14 +284,21 @@ def questionnaire(site, data):
         head = '<th>Projects</th>' if with_projects else ''
         table += f'<h3>{esc(t.capitalize())}</h3><div class="scroll"><table><tr><th>Source</th><th>What it covers</th>{head}</tr>{rows}</table></div>'
     payload = json.dumps({'open': site['prompt_open'], 'close': site['prompt_close'], 'brief': site['brief'], 'fund': data['fund'], 'place': q['place'], 'kind': q['kind'],
-                          'sources': data['sources'], 'questions': data['questions']}, ensure_ascii=False).replace('</', '<\\/')
+                          'sources': data['sources'], 'questions': data['questions'], 'lookup': q.get('lookup')}, ensure_ascii=False).replace('</', '<\\/')
     text = ''.join(f'<p>{esc(p)}</p>' for p in q['text'])
+    lk = q.get('lookup')
+    lookup = (f"""<p>{esc(lk['text'])}</p><div class="buttons"><button type="button" id="lookup">{esc(lk['button'])}</button> <button type="button" id="draft">{esc(lk['draft']['button'])}</button></div>
+<p id="lookupstatus" role="status"></p><p>{esc(lk['draft']['text'])}</p>
+<textarea id="draftreply" rows="5" placeholder="{esc(lk['draft']['placeholder'])}"></textarea><div class="buttons"><button type="button" id="draftfill">{esc(lk['draft']['paste_button'])}</button></div>"""
+              if lk else '')
     place = ''.join(f'''<label>{esc(p['label'])} <input id="{p['id']}"></label>''' for p in q['place'])
     body = f'''<h1>{esc(q['heading'])}</h1>
 <p class="lead">{esc(q['lead'])}</p>
 {text}
+<section class="keep"><p>{esc(q['save_text'])}</p>
+<div class="buttons"><button type="button" id="save">Save my form</button> <label class="filebutton">Open a saved form <input type="file" id="load" accept=".json"></label> <button type="button" id="clear">Clear this form</button></div></section>
 <section><h2>1. The place</h2>
-<div class="place">{place}<label>Your name and office (optional) <input id="who"></label></div></section>
+<div class="place">{place}<label>Your name and office (optional) <input id="who"></label></div>{lookup}</section>
 <section><h2>2. What you already know</h2><p>{esc(q['facts_text'])}</p><div id="facts"></div></section>
 <section><h2>3. Your own sources: web addresses or documents</h2><p>{esc(q['new_sources_text'])}</p><div id="newsources"></div><button type="button" id="addsource">Add a source</button></section>
 <section><h2>4. {esc(q['fund_heading'])}</h2><p>{esc(q['fund_text'])}</p>
@@ -299,8 +306,6 @@ def questionnaire(site, data):
 <p id="fund"></p></section>
 <section><h2>5. Your prompt</h2><p>{esc(q['prompt_text'])}</p>
 <pre id="prompt"></pre><div class="buttons"><button type="button" id="copy">Copy AI prompt</button></div></section>
-<section><h2>6. Keep and return your answers</h2><p>{esc(q['return_text'])}</p>
-<div class="buttons"><button type="button" id="save">Download my answers</button> <label class="filebutton">Open answers I saved before <input type="file" id="load" accept=".json"></label> <button type="button" id="clear">Clear this form</button></div></section>
 <section id="sources"><h2>Data sources</h2><p>{esc(q['sources_text'])}</p>{table}</section>
 <script>const DATA = {payload};</script>
 <script src="questionnaire.js"></script>'''

@@ -60,7 +60,7 @@
     },
     {
      "id": "state",
-     "label": "State",
+     "label": "State, or country outside the US",
      "token": "[state]"
     }
    ],
@@ -68,15 +68,270 @@
    "lead": "Tell us what you already know about your city. We calculate from it, and it becomes one prompt covering all four sectors.",
    "text": [
     "You know your city better than any database. Fill in what you have; leave the rest blank. For each figure give the year and where it comes from: a web address or a document.",
-    "This page works in your browser alone. Nothing you type is sent anywhere."
+    "This page works in your browser alone. Nothing you type is sent anywhere, except when you press Fill what is known: the city and its state go to the US Census Bureau, or, outside the US, the city's name goes to Wikidata."
    ],
    "facts_text": "A figure with a source is worth more than a figure without one. Personalize Transit will give you the first few in seconds.",
    "new_sources_text": "The city budget, the financial report, the assessor's parcel file, a planning study, a crash map. These are the sources we most need to learn of.",
    "fund_heading": "A city sovereign fund from a sliver",
    "fund_text": "A small sliver of the sales and property tax the city already collects, saved every year with the principal never spent. Change the sliver and the return to see the difference.",
    "prompt_text": "One prompt for the whole city. It carries your figures, your sources and the calculation. Paste it into an AI assistant.",
-   "return_text": "Download your answers as a file. Open it here again to continue. Return the file to the person who sent you this page: the sources you name are added to the list below for the next city.",
-   "sources_text": "Where each figure can be looked up. Your own city's budget, financial report and assessor come first."
+   "sources_text": "Where each figure can be looked up. Your own city's budget, financial report and assessor come first.",
+   "lookup": {
+    "button": "Fill what is known",
+    "text": "Enter the city, and its state or country, then press the button. A US city is filled from the US Census, the source Personalize Transit uses; a city anywhere else gets its population from Wikidata. Then let an AI draft the rest. Figures you have typed are kept.",
+    "url": "https://api.census.gov/data/{year}/acs/acs5?get=NAME,{vars}&for=place:*&in=state:{fips}&key={key}",
+    "year": "2024",
+    "year_label": "2020-2024 average",
+    "source": "US Census American Community Survey 2020-2024 (5-year), the source PersonalizeTransit.com uses: https://data.census.gov",
+    "key": "fca36029e2c32c0d7739b30da6912e4b2e5c1131",
+    "fill": {
+     "population": {
+      "get": "B01003_001E"
+     },
+     "households": {
+      "get": "B11001_001E"
+     },
+     "vehicles": {
+      "ratio": [
+       "B25046_001E",
+       "B11001_001E"
+      ],
+      "digits": 2
+     },
+     "income": {
+      "get": "B19013_001E",
+      "prefix": "US$ "
+     },
+     "commute": {
+      "ratio": [
+       "B08013_001E",
+       "B08303_001E"
+      ],
+      "digits": 1
+     }
+    },
+    "states": {
+     "AL": {
+      "name": "Alabama",
+      "fips": "01"
+     },
+     "AK": {
+      "name": "Alaska",
+      "fips": "02"
+     },
+     "AZ": {
+      "name": "Arizona",
+      "fips": "04"
+     },
+     "AR": {
+      "name": "Arkansas",
+      "fips": "05"
+     },
+     "CA": {
+      "name": "California",
+      "fips": "06"
+     },
+     "CO": {
+      "name": "Colorado",
+      "fips": "08"
+     },
+     "CT": {
+      "name": "Connecticut",
+      "fips": "09"
+     },
+     "DE": {
+      "name": "Delaware",
+      "fips": "10"
+     },
+     "DC": {
+      "name": "District of Columbia",
+      "fips": "11"
+     },
+     "FL": {
+      "name": "Florida",
+      "fips": "12"
+     },
+     "GA": {
+      "name": "Georgia",
+      "fips": "13"
+     },
+     "HI": {
+      "name": "Hawaii",
+      "fips": "15"
+     },
+     "ID": {
+      "name": "Idaho",
+      "fips": "16"
+     },
+     "IL": {
+      "name": "Illinois",
+      "fips": "17"
+     },
+     "IN": {
+      "name": "Indiana",
+      "fips": "18"
+     },
+     "IA": {
+      "name": "Iowa",
+      "fips": "19"
+     },
+     "KS": {
+      "name": "Kansas",
+      "fips": "20"
+     },
+     "KY": {
+      "name": "Kentucky",
+      "fips": "21"
+     },
+     "LA": {
+      "name": "Louisiana",
+      "fips": "22"
+     },
+     "ME": {
+      "name": "Maine",
+      "fips": "23"
+     },
+     "MD": {
+      "name": "Maryland",
+      "fips": "24"
+     },
+     "MA": {
+      "name": "Massachusetts",
+      "fips": "25"
+     },
+     "MI": {
+      "name": "Michigan",
+      "fips": "26"
+     },
+     "MN": {
+      "name": "Minnesota",
+      "fips": "27"
+     },
+     "MS": {
+      "name": "Mississippi",
+      "fips": "28"
+     },
+     "MO": {
+      "name": "Missouri",
+      "fips": "29"
+     },
+     "MT": {
+      "name": "Montana",
+      "fips": "30"
+     },
+     "NE": {
+      "name": "Nebraska",
+      "fips": "31"
+     },
+     "NV": {
+      "name": "Nevada",
+      "fips": "32"
+     },
+     "NH": {
+      "name": "New Hampshire",
+      "fips": "33"
+     },
+     "NJ": {
+      "name": "New Jersey",
+      "fips": "34"
+     },
+     "NM": {
+      "name": "New Mexico",
+      "fips": "35"
+     },
+     "NY": {
+      "name": "New York",
+      "fips": "36"
+     },
+     "NC": {
+      "name": "North Carolina",
+      "fips": "37"
+     },
+     "ND": {
+      "name": "North Dakota",
+      "fips": "38"
+     },
+     "OH": {
+      "name": "Ohio",
+      "fips": "39"
+     },
+     "OK": {
+      "name": "Oklahoma",
+      "fips": "40"
+     },
+     "OR": {
+      "name": "Oregon",
+      "fips": "41"
+     },
+     "PA": {
+      "name": "Pennsylvania",
+      "fips": "42"
+     },
+     "RI": {
+      "name": "Rhode Island",
+      "fips": "44"
+     },
+     "SC": {
+      "name": "South Carolina",
+      "fips": "45"
+     },
+     "SD": {
+      "name": "South Dakota",
+      "fips": "46"
+     },
+     "TN": {
+      "name": "Tennessee",
+      "fips": "47"
+     },
+     "TX": {
+      "name": "Texas",
+      "fips": "48"
+     },
+     "UT": {
+      "name": "Utah",
+      "fips": "49"
+     },
+     "VT": {
+      "name": "Vermont",
+      "fips": "50"
+     },
+     "VA": {
+      "name": "Virginia",
+      "fips": "51"
+     },
+     "WA": {
+      "name": "Washington",
+      "fips": "53"
+     },
+     "WV": {
+      "name": "West Virginia",
+      "fips": "54"
+     },
+     "WI": {
+      "name": "Wisconsin",
+      "fips": "55"
+     },
+     "WY": {
+      "name": "Wyoming",
+      "fips": "56"
+     },
+     "PR": {
+      "name": "Puerto Rico",
+      "fips": "72"
+     }
+    },
+    "world": {
+     "source": "Wikidata, with the source it cites: https://www.wikidata.org/wiki/{id}"
+    },
+    "draft": {
+     "button": "Copy a request for an AI to draft the rest",
+     "text": "Paste the request into any AI assistant. Paste its whole answer in the box below and press the button: every blank figure it found is filled, marked as a draft to check.",
+     "paste_button": "Fill the form from the AI's answer",
+     "placeholder": "Paste the AI's answer here",
+     "mark": "AI draft, check: "
+    }
+   },
+   "save_text": "Save your form to your computer at any time, and open it here again to carry on. Return the saved file to the person who sent you this page: the sources you name are added to the list below for the next city."
   },
   "resources": {
    "international": []

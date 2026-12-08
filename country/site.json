@@ -207,7 +207,6 @@
     ],
     "facts_text": "Use your own currency. A figure with a source is worth more than a figure without one.",
     "new_sources_text": "A ministry report, a utility's tariff sheet, a university survey, a port authority bulletin. These are the sources we most need to learn of.",
-    "return_text": "Download your answers as a file. Open it here again to continue. Return the file to the person who sent you the Country Package: the sources you name are added to the list below for the next country.",
     "sources_text": "Where each figure can be looked up. Your national statistics office comes first. The list grows with every country that returns its answers.",
     "fund_text": "A small sliver of gross exports, saved every year with the principal never spent. Change the sliver and the return to see the difference.",
     "prompt_text": "One prompt for the whole country. It carries your figures, your sources and the calculation. Paste it into an AI assistant.",
@@ -224,7 +223,8 @@
         "token": "[the city under study]"
       }
     ],
-    "fund_heading": "A sovereign wealth fund from a sliver"
+    "fund_heading": "A sovereign wealth fund from a sliver",
+    "save_text": "Save your form to your computer at any time, and open it here again to carry on. Return the saved file to the person who sent you the Country Package: the sources you name are added to the list below for the next country."
   },
   "brief": {
     "task": "Write a brief for the government of the COUNTRY in four parts. Use plain words. Each part ends in the outcome named. Begin with a one-page summary: four short paragraphs, one for each part, each with its single most important figure.",

@@ -137,3 +137,7 @@ input, select { font:inherit; padding:7px 9px; border:1px solid #b9c7c2; border-
 .factrow .v { width:150px } .factrow .y { width:80px } .factrow .s { flex:1 1 220px }
 .filebutton { border:1px solid #08744e; border-radius:6px; padding:8px 14px; color:#075d42; cursor:pointer }
 .filebutton input { display:none }
+
+#draftreply { width:100%; box-sizing:border-box; font:14px/1.5 ui-monospace,Menlo,monospace; padding:10px; border:1px solid #cbd9d3; border-radius:8px }
+.keep { margin:12px 0 4px; padding:12px 16px; background:#eef3f1; border-radius:8px }
+.keep p { margin:0 0 6px }

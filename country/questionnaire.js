@@ -129,7 +129,108 @@
                      answers: answers, sources: state.sources.filter(s => s.name) } };
   }
 
+  // The Census button (city page only). Sends the state's code and the key to the US Census Bureau, nothing else;
+  // the city is matched here, in the browser, against the state's list of places. Fills blanks only.
+  const say = t => { $('lookupstatus').textContent = t; };
+
+  // Fill one answer if it is blank. Returns 'filled', 'kept' or ''.
+  function fillBlank(id, value, year, source) {
+    if (!DATA.questions.some(q => q.id === id) || value === '' || value == null) return '';
+    if ((state.answers[id] || {}).value) return 'kept';
+    state.answers[id] = { value: String(value), year: String(year || ''), source: String(source || '') };
+    return 'filled';
+  }
+
+  // Outside the US: population from Wikidata. The city name goes to Wikidata; nothing else.
+  async function lookupWorld(cityText, whereText) {
+    const W = 'https://www.wikidata.org/w/api.php?format=json&origin=*&';
+    say('Asking Wikidata for ' + state.place.city + '…');
+    try {
+      const found = await (await fetch(W + 'action=wbsearchentities&type=item&language=en&limit=10&search=' + encodeURIComponent(state.place.city))).json();
+      const ids = (found.search || []).map(s => s.id);
+      if (!ids.length) { say('Wikidata has no place named "' + state.place.city + '". Check the spelling, or let an AI draft the figures.'); return; }
+      const ents = Object.values((await (await fetch(W + 'action=wbgetentities&props=claims|labels&languages=en&ids=' + ids.join('|'))).json()).entities || {});
+      const pop = e => (e.claims.P1082 || []).map(c => ({
+        n: parseFloat(c.mainsnak.datavalue && c.mainsnak.datavalue.value.amount),
+        year: ((((c.qualifiers || {}).P585 || [])[0] || {}).datavalue || { value: { time: '' } }).value.time.slice(1, 5),
+        rank: c.rank })).filter(p => isFinite(p.n)).sort((a, b) => (b.rank === 'preferred') - (a.rank === 'preferred') || b.year - a.year)[0];
+      const country = e => (((e.claims.P17 || [])[0] || {}).mainsnak || {}).datavalue;
+      let places = ents.filter(e => pop(e));
+      const countryIds = [...new Set(places.map(country).filter(Boolean).map(d => d.value.id))];
+      const names = countryIds.length ? (await (await fetch(W + 'action=wbgetentities&props=labels&languages=en&ids=' + countryIds.join('|'))).json()).entities : {};
+      const countryName = e => { const d = country(e); return d && names[d.value.id] ? names[d.value.id].labels.en.value : ''; };
+      if (whereText) places = places.filter(e => countryName(e).toLowerCase().includes(whereText) || whereText.includes(countryName(e).toLowerCase()));
+      if (!places.length) { say('Wikidata has no population for "' + state.place.city + '"' + (whereText ? ' in ' + state.place.state : '') + '. Let an AI draft the figures.'); return; }
+      const best = places.sort((a, b) => pop(b).n - pop(a).n)[0], p = pop(best);
+      const r = fillBlank('population', Math.round(p.n).toLocaleString('en-US'), p.year, DATA.lookup.world.source.replace('{id}', best.id));
+      drawFacts(); changed();
+      say('Found ' + best.labels.en.value + ', ' + countryName(best) + '. ' + (r === 'filled' ? 'Filled the population' : 'Kept the population you had typed') +
+          '. Outside the US that is all a public source gives for a city; let an AI draft the rest.');
+    } catch (e) { say('The Wikidata lookup failed (' + e.message + '). Let an AI draft the figures, or enter them by hand.'); }
+  }
+
+  async function lookup() {
+    const L = DATA.lookup;
+    const cityText = (state.place.city || '').trim().toLowerCase();
+    const stateText = (state.place.state || '').trim().toLowerCase();
+    const st = Object.entries(L.states).find(([code, s]) => code.toLowerCase() === stateText || s.name.toLowerCase() === stateText);
+    if (!cityText) { say('Enter the city above first.'); return; }
+    if (!st) { lookupWorld(cityText, stateText.replace(/^(the )?(usa|us|united states)$/, '')); return; }
+    const vars = [...new Set(Object.values(L.fill).flatMap(f => f.get ? [f.get] : f.ratio))];
+    const url = L.url.replace('{year}', L.year).replace('{vars}', vars.join(',')).replace('{fips}', st[1].fips).replace('{key}', L.key);
+    say('Asking the US Census Bureau for the places in ' + st[1].name + '…');
+    let rows;
+    try {
+      const r = await fetch(url);
+      if (!r.ok) throw new Error('the Census Bureau answered ' + r.status);
+      rows = await r.json();
+    } catch (e) { say('The Census lookup failed (' + e.message + '). Enter the figures by hand.'); return; }
+    const head = rows[0], col = name => head.indexOf(name);
+    // "Tulsa city, Oklahoma" → "tulsa"; a city or town is preferred to a census-designated place of the same name.
+    const bare = name => name.toLowerCase().replace(/,.*$/, '').replace(/\s+(city|town|village|borough|municipality|cdp|city and borough|consolidated government.*|metropolitan government.*|unified government.*|urban county)( \(balance\))?$/, '').trim();
+    const rank = row => { const b = bare(row[col('NAME')]); return (b === cityText ? 4 : b.startsWith(cityText) ? 2 : 0) + (/ cdp,/i.test(row[col('NAME')]) ? 0 : 1); };
+    const best = rows.slice(1).filter(r => rank(r) >= 2).sort((a, b) => rank(b) - rank(a) || b[col(vars[0])] - a[col(vars[0])])[0];
+    if (!best) { say('No place named "' + state.place.city + '" in the Census list for ' + st[1].name + '. Check the spelling, or enter the figures by hand.'); return; }
+    const v = name => parseFloat(best[col(name)]);
+    const filled = [], kept = [];
+    Object.entries(L.fill).forEach(([id, f]) => {
+      const n = f.get ? v(f.get) : v(f.ratio[0]) / v(f.ratio[1]);
+      if (!isFinite(n) || n < 0) return;   // the Census marks a missing figure with a large negative number
+      const r = fillBlank(id, (f.prefix || '') + (f.digits ? n.toFixed(f.digits) : Math.round(n).toLocaleString('en-US')), L.year_label, L.source);
+      (r === 'kept' ? kept : filled).push(DATA.questions.find(q => q.id === id).text);
+    });
+    drawFacts(); changed();
+    say('Found ' + best[col('NAME')] + '. Filled: ' + (filled.join(', ') || 'nothing') + '.' + (kept.length ? ' Kept what you had typed for: ' + kept.join(', ') + '.' : '') + ' Check each figure below.');
+  }
+
   DATA.place.map(p => p.id).concat(['who', 'sliver', 'return']).forEach(id => $(id).addEventListener('input', changed));
+  // An AI drafts what no public source gives. The request asks for the answers in the same shape the page saves,
+  // and the reply is read back into the blank figures, each marked as a draft. Nothing is sent from this page.
+  function draftRequest() {
+    const where = [state.place.city, state.place.state].filter(Boolean).join(', ') || 'the city';
+    const blank = DATA.questions.filter(q => !(state.answers[q.id] || {}).value);
+    return 'Draft figures for ' + where + '. For each question below, give the most recent figure you can find, the year it is for, and the source ' +
+      '(the name of the publication and a web address). Use local figures and the local currency, and say which currency. ' +
+      'Where you cannot find a figure, estimate it and say in the source how you estimated it; where you cannot estimate it, leave it out.\n\n' +
+      blank.map(q => '- ' + q.id + ': ' + q.text + (q.unit ? ' (' + q.unit + ')' : '')).join('\n') +
+      '\n\nAnswer with this JSON and nothing else, one entry for each figure, the id exactly as given above:\n' +
+      '{"answers": [{"id": "population", "value": "413,794", "year": "2024", "source": "US Census ACS, https://data.census.gov"}]}';
+  }
+  function draftFill() {
+    const text = $('draftreply').value, start = text.indexOf('{'), end = text.lastIndexOf('}');
+    let answers;
+    try { answers = JSON.parse(text.slice(start, end + 1)).answers; } catch (e) { answers = null; }
+    if (!Array.isArray(answers)) { say('That answer holds no list of figures. Copy the AI\'s whole answer, with the { and }, and paste it again.'); return; }
+    const done = { filled: 0, kept: 0 };
+    answers.forEach(a => { const r = fillBlank(a.id, a.value, a.year, DATA.lookup.draft.mark + (a.source || 'no source given')); if (r) done[r]++; });
+    drawFacts(); changed();
+    say('Filled ' + done.filled + ' figures from the AI\'s draft' + (done.kept ? '; kept ' + done.kept + ' you already had' : '') + '. Each is marked "' + DATA.lookup.draft.mark.trim() + '": check them before you rely on them.');
+  }
+  if (DATA.lookup) {
+    $('lookup').addEventListener('click', lookup);
+    $('draft').addEventListener('click', () => { navigator.clipboard.writeText(draftRequest()); say('The request is copied. Paste it into any AI assistant, then paste its answer below.'); });
+    $('draftfill').addEventListener('click', draftFill);
+  }
   $('addsource').addEventListener('click', () => { state.sources.push({ name: '', url: '', covers: '' }); drawSources(); });
   $('copy').addEventListener('click', () => navigator.clipboard.writeText($('prompt').textContent));
   $('save').addEventListener('click', () => {
