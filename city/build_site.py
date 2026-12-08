@@ -127,7 +127,7 @@ def main():
             lines += [f"- [ ] **{a['action']}**: {country.LEADS[country.lead(parts)]}. Evidence/decision: {parts.get('EVIDENCE/DECISION', '')}", '']
     save('projects/city-actions.md', '\n'.join(lines))
 
-    for name in ('style.css', 'questionnaire.js'):
+    for name in ('style.css', 'questionnaire.js'):   # known.js is written by the shared build from ../sources/known.json
         shutil.copyfile(os.path.join(COUNTRY, name), os.path.join(HERE, name))
     country.build(site, json.loads(load(HERE, 'data-sources.json')), data)
 

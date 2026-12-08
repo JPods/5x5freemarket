@@ -11,6 +11,7 @@ repository does not update the live site; the files are uploaded by hand.
 | `images/` | Pictures for the home page | |
 | `country/` | Country Package | `python3 build_site.py` in `country/`, from `site.json`, `data-sources.json`, `projects/country-package.json` and the Markdown notes in `projects/` |
 | `city/` | City Package | Built from the Country Package plus `city/city.json`. See below |
+| `sources/known.json` | The sources database. For each place (`ng`, `ng/lagos`, `us/ok/tulsa`) and each question, every figure found, newest first, with its year and source. Best guess reads it first. | `python3 sources/fetch_world.py` fills every country from the World Bank. `python3 sources/harvest.py <saved forms>` adds returned forms. The build writes `known.js` into `country/` and `city/` |
 
 Edit the Markdown and JSON sources, not the generated HTML pages. A build writes
 every generated page again.

@@ -321,8 +321,30 @@ def questionnaire(site, data):
 </aside></div>
 <details class="more" id="sources"><summary>The data sources</summary><p>{esc(q['sources_text'])}</p>{table}</details>
 <script>const DATA = {payload};</script>
+<script src="known.js"></script>
 <script src="questionnaire.js"></script>'''
     return shell(site, q['heading'], body, 'wide')
+
+
+def known_js():
+    """Our sources database (../sources/known.json) made small for the page: the first entry for each question,
+    each source written once. Best guess reads it before asking any outside service."""
+    path = os.path.join(HERE, '..', 'sources', 'known.json')
+    db = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {'places': {}}
+    src, index, places = [], {}, {}
+    def at(text):
+        if text not in index:
+            index[text] = len(src)
+            src.append(text)
+        return index[text]
+    for key, place in sorted(db['places'].items()):
+        a = {qid: [e[0]['value'], e[0].get('year', ''), at(e[0]['source']), e[0].get('kind', 'found')]
+             for qid, e in sorted(place.get('answers', {}).items()) if e}
+        places[key] = {'n': place.get('name', key), 'a': a}
+        if place.get('sources'):
+            places[key]['s'] = place['sources']
+    return ('// Made by build_site.py from ../sources/known.json; edit that, never this.\nwindow.KNOWN = '
+            + json.dumps({'src': src, 'places': places}, ensure_ascii=False, separators=(',', ':')) + ';\n')
 
 
 def resources(site):
@@ -359,6 +381,7 @@ def build(site, sources, data):
     for note in site['notes']:
         write(note['page'], note_page(site, note))
     write('questionnaire.html', questionnaire(site, sources))
+    write('known.js', known_js())
     write('resources.html', resources(site))
     write('index.html', home(site, root, clusters, children, len(actions)))
     print(f'{pages} project pages, {len(actions)} steps')

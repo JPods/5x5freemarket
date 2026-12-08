@@ -168,13 +168,35 @@
     const answers = DATA.questions.filter(q => (state.answers[q.id] || {}).value)
       .map(q => Object.assign({ id: q.id, question: q.text, unit: q.unit }, state.answers[q.id]));
     return { version: 1, kind: DATA.kind, dt_exported: new Date().toISOString(),
-             data: { place: state.place, who: state.who, sliver_percent: num(state.sliver), return_percent: num(state.ret), fund: fund(),
+             data: { place: state.place, place_key: placeKeys().pop() || '', who: state.who, sliver_percent: num(state.sliver), return_percent: num(state.ret), fund: fund(),
                      answers: answers, sources: state.sources.filter(s => s.name) } };
   }
 
   // The Census button (city page only). Sends the state's code and the key to the US Census Bureau, nothing else;
   // the city is matched here, in the browser, against the state's list of places. Fills blanks only.
-  const say = t => { $('lookupstatus').textContent = t; };
+  let sayFirst = '';   // what Best guess took from our sources database, said before what the lookup found
+  const say = t => { $('lookupstatus').textContent = [sayFirst, t].filter(Boolean).join(' '); };
+
+  // Our sources database (sources/known.json, put on the page as known.js by the build). Figures found before, for a
+  // country or a city, each with its source: the World Bank for every country, and what returned forms taught us.
+  // Bill, 2026-12-08: "start building a database of sources for all the question values". Fills blanks only.
+  const KNOWN = window.KNOWN || { src: [], places: {} };
+  function placeKeys() {
+    const parts = placeParts();
+    return parts.length ? [...new Set([parts[0], parts.join('/')])] : [];
+  }
+  function knownFill() {
+    const done = { filled: [], kept: [] };
+    placeKeys().slice().reverse().forEach(key => {   // the city's own figures first, then the country's
+      const place = KNOWN.places[key];
+      if (!place) return;
+      Object.entries(place.a || {}).forEach(([id, [value, year, src, kind]]) => {
+        const r = fillBlank(id, value, year, KNOWN.src[src], kind === 'draft' ? 'draft' : 'found');
+        if (r) done[r].push(DATA.questions.find(q => q.id === id).text.toLowerCase());
+      });
+    });
+    return done;
+  }
 
   // Fill one answer if it is blank. Returns 'filled', 'kept' or ''. The year has no column of its own (Bill, 12-08:
   // a city's figures barely move from one year to the next at the scale of this decision); it leads the source text.
@@ -217,7 +239,7 @@
       }
       drawFacts(); changed();
       say('Found ' + best.labels.en.value + ', ' + countryName(best) + '. ' + (done.filled.length ? 'Filled: ' + done.filled.join(', ') + '. ' : '') +
-          (done.kept.length ? 'Kept what you had typed for: ' + done.kept.join(', ') + '. ' : '') +
+          (done.kept.length ? 'Kept the figure already there for: ' + done.kept.join(', ') + '. ' : '') +
           'That is what a public source gives outside the US; the rest is ' + (DATA.questions.some(q => q.guess) ? 'our guess, ' : '') + 'for you or an AI\'s draft.');
     } catch (e) { say('The Wikidata lookup failed (' + e.message + '). Let an AI draft the figures, or enter them by hand.'); }
   }
@@ -227,7 +249,14 @@
     const cityText = (state.place.city || '').trim().toLowerCase();
     const stateText = (state.place.state || state.place.country || '').trim().toLowerCase();
     const st = Object.entries(L.states || {}).find(([code, s]) => code.toLowerCase() === stateText || s.name.toLowerCase() === stateText);
-    if (!cityText) { say('Enter the city above first.'); return; }
+    sayFirst = '';
+    const k = knownFill();
+    if (k.filled.length || k.kept.length) {
+      drawFacts(); changed();
+      sayFirst = 'Our sources database filled ' + k.filled.length + (k.filled.length === 1 ? ' figure' : ' figures') +
+                 (k.kept.length ? ' and kept ' + k.kept.length + ' already there' : '') + '.';
+    }
+    if (!cityText) { say('Enter the city above for its own figures too.'); return; }
     if (!st) { lookupWorld(cityText, stateText.replace(/^(the )?(usa|us|united states)$/, '')); return; }
     const vars = [...new Set(Object.values(L.fill).flatMap(f => f.get ? [f.get] : f.ratio))];
     const url = L.url.replace('{year}', L.year).replace('{vars}', vars.join(',')).replace('{fips}', st[1].fips).replace('{key}', L.key);
@@ -253,7 +282,7 @@
       (r === 'kept' ? kept : filled).push(DATA.questions.find(q => q.id === id).text);
     });
     drawFacts(); changed();
-    say('Found ' + best[col('NAME')] + '. Filled: ' + (filled.join(', ') || 'nothing') + '.' + (kept.length ? ' Kept what you had typed for: ' + kept.join(', ') + '.' : '') + ' Check each figure below.');
+    say('Found ' + best[col('NAME')] + '. Filled: ' + (filled.join(', ') || 'nothing') + '.' + (kept.length ? ' Kept the figure already there for: ' + kept.join(', ') + '.' : '') + ' Check each figure below.');
   }
 
   DATA.place.map(p => p.id).concat(['who', 'sliver', 'return']).forEach(id => $(id).addEventListener('input', changed));
@@ -263,7 +292,8 @@
     const where = [state.place.city, state.place.state || state.place.country].filter(Boolean).join(', ') || 'the place';
     const blank = DATA.questions.filter(q => !(state.answers[q.id] || {}).value);
     // Their own sources come first; after each question, the source we would look in (Bill, 2026-12-08).
-    const own = state.sources.filter(s => s.name || s.url);
+    const have = new Set(state.sources.map(s => s.url || s.name));
+    const own = state.sources.filter(s => s.name || s.url).concat(placeKeys().flatMap(k => (KNOWN.places[k] || {}).s || []).filter(s => !have.has(s.url || s.name)));
     return 'Draft figures for ' + where + '. For each question below, give the most recent figure you can find, the year it is for, and the source ' +
       '(the name of the publication and a web address). Use local figures and the local currency, and say which currency. ' +
       'Where you cannot find a figure, estimate it and say in the source how you estimated it; where you cannot estimate it, leave it out.\n\n' +
@@ -317,11 +347,15 @@
   }
   // Saved and printed files are named country_state_city_yyyy_mm_dd (Bill, 2026-12-08), the same rule as PersonalizeTransit.com.
   // A US state (by code or name) makes the country "us"; any other text in that box is the country.
-  function fileName(ext) {
+  // The place as [country, state, city], each a lowercase slug: the file name and the sources database key use the same rule.
+  function placeParts() {
     const p = state.place, slug = t => String(t || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
     const st = Object.entries((DATA.lookup || {}).states || {}).find(([code, s]) => slug(code) === slug(p.state) || slug(s.name) === slug(p.state));
+    return (st ? ['us', st[0], p.city] : [isoCode(p.country || p.state), '', p.city]).map(slug).filter(Boolean);
+  }
+  function fileName(ext) {
     const d = new Date(), date = [d.getFullYear(), String(d.getMonth() + 1).padStart(2, '0'), String(d.getDate()).padStart(2, '0')].join('_');
-    const parts = (st ? ['us', st[0], p.city] : [isoCode(p.country || p.state), '', p.city]).map(slug).filter(Boolean);
+    const parts = placeParts();
     return (parts.length ? parts : [DATA.kind]).concat(date).join('_') + ext;
   }
   $('save').addEventListener('click', () => {

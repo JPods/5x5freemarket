@@ -480,7 +480,11 @@
     "nso",
     "un-wpp"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "guess": {
+    "value": "30,000,000",
+    "basis": "a mid-sized country; the World Bank figure replaces it"
+   }
   },
   {
    "id": "population_city",
@@ -495,7 +499,12 @@
     "africapolis"
    ],
    "sector": "Issues",
-   "core": true
+   "core": true,
+   "guess": {
+    "from": "population_country",
+    "times": 0.08,
+    "basis": "the largest city often holds about 8% of a country"
+   }
   },
   {
    "id": "currency",
@@ -506,7 +515,11 @@
    ],
    "sources": [],
    "sector": "Issues",
-   "core": true
+   "core": true,
+   "guess": {
+    "value": "name it, and how many to one US$",
+    "basis": "no rate is guessed; the World Bank rate fills it for a known country"
+   }
   },
   {
    "id": "household_income",
@@ -523,7 +536,11 @@
     "wb-pip"
    ],
    "sector": "Issues",
-   "core": true
+   "core": true,
+   "guess": {
+    "value": "US$ 250",
+    "basis": "a typical urban household in a low- or middle-income country, after tax, per month"
+   }
   },
   {
    "id": "daily_wage",
@@ -537,7 +554,11 @@
     "nso",
     "ilostat"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "guess": {
+    "value": "US$ 4",
+    "basis": "unskilled urban labour in a low- or middle-income country"
+   }
   },
   {
    "id": "food_share",
@@ -552,7 +573,11 @@
     "lsms",
     "faostat"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "guess": {
+    "value": "45",
+    "basis": "households in low-income countries spend about 40 to 55% on food"
+   }
   },
   {
    "id": "commute_time",
@@ -565,7 +590,11 @@
     "ssatp",
     "dt4a"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "guess": {
+    "value": "60",
+    "basis": "outer districts of large African and Asian cities, by minibus"
+   }
   },
   {
    "id": "commute_cost",
@@ -578,7 +607,11 @@
    "sources": [
     "ssatp"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "guess": {
+    "value": "US$ 0.75",
+    "basis": "one minibus fare, outer district to centre"
+   }
   },
   {
    "id": "jobs_one_hour",
@@ -590,7 +623,11 @@
    "sources": [
     "ssatp"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "guess": {
+    "value": "30",
+    "basis": "SSATP and World Bank accessibility studies of African cities"
+   }
   },
   {
    "id": "road_deaths",
@@ -606,7 +643,12 @@
     "gbd"
    ],
    "sector": "Issues",
-   "core": true
+   "core": true,
+   "guess": {
+    "from": "population_country",
+    "times": 0.00019,
+    "basis": "about 19 deaths per 100,000 people, the WHO rate for Africa"
+   }
   },
   {
    "id": "petrol_price",
@@ -619,7 +661,11 @@
    "sources": [
     "petrol"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "guess": {
+    "value": "US$ 1.10",
+    "basis": "a world middle price"
+   }
   },
   {
    "id": "electricity_price",
@@ -635,7 +681,11 @@
     "nso"
    ],
    "sector": "Issues",
-   "core": true
+   "core": true,
+   "guess": {
+    "value": "US$ 0.15",
+    "basis": "a world middle household tariff"
+   }
   },
   {
    "id": "electricity_access",
@@ -648,7 +698,11 @@
    "sources": [
     "sdg7"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "guess": {
+    "value": "55",
+    "basis": "about the sub-Saharan average"
+   }
   },
   {
    "id": "outage_hours",
@@ -662,7 +716,11 @@
     "enterprise",
     "afrobarometer"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "guess": {
+    "value": "40",
+    "basis": "firms in low-income countries report about this many hours a month"
+   }
   },
   {
    "id": "solar",
@@ -674,7 +732,11 @@
    "sources": [
     "solar-atlas"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "guess": {
+    "value": "5.5",
+    "basis": "typical sun between the tropics"
+   }
   },
   {
    "id": "piped_water",
@@ -687,7 +749,11 @@
     "jmp",
     "dhs"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "guess": {
+    "value": "35",
+    "basis": "about a third of urban households in sub-Saharan Africa"
+   }
   },
   {
    "id": "water_tariff",
@@ -699,7 +765,11 @@
    "sources": [
     "ibnet"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "guess": {
+    "value": "US$ 0.80",
+    "basis": "a typical utility tariff"
+   }
   },
   {
    "id": "water_vendor",
@@ -711,7 +781,11 @@
    "sources": [
     "lsms"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "guess": {
+    "value": "US$ 5",
+    "basis": "vendors often charge five to ten times the tariff"
+   }
   },
   {
    "id": "sewer",
@@ -724,7 +798,11 @@
     "jmp",
     "dhs"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "guess": {
+    "value": "10",
+    "basis": "few African cities sewer more than one household in ten"
+   }
   },
   {
    "id": "pit_emptying",
@@ -734,7 +812,11 @@
     "CP-1.7"
    ],
    "sources": [],
-   "sector": "Issues"
+   "sector": "Issues",
+   "guess": {
+    "value": "US$ 50",
+    "basis": "one emptying by a vacuum truck"
+   }
   },
   {
    "id": "cholera",
@@ -746,7 +828,12 @@
    "sources": [
     "who-gho"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "guess": {
+    "from": "population_country",
+    "times": 1e-05,
+    "basis": "about 1 case per 100,000 people a year; outbreaks run far higher"
+   }
   },
   {
    "id": "child_diarrhoea",
@@ -760,7 +847,12 @@
     "gbd",
     "who-gho"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "guess": {
+    "from": "population_country",
+    "times": 0.0002,
+    "basis": "about 20 child deaths per 100,000 people, the sub-Saharan rate"
+   }
   },
   {
    "id": "data_price",
@@ -772,7 +864,11 @@
    "sources": [
     "itu"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "guess": {
+    "value": "US$ 2",
+    "basis": "about the African median for one gigabyte"
+   }
   },
   {
    "id": "row_authority",
@@ -785,7 +881,11 @@
    "sources": [
     "faolex"
    ],
-   "sector": "Financing"
+   "sector": "Financing",
+   "guess": {
+    "value": "the national roads agency for trunk roads; the city for local streets",
+    "basis": "the common pattern"
+   }
   },
   {
    "id": "credit_rating",
@@ -798,7 +898,11 @@
    "sources": [
     "imf"
    ],
-   "sector": "Financing"
+   "sector": "Financing",
+   "guess": {
+    "value": "B",
+    "basis": "the most common rating for African sovereigns"
+   }
   },
   {
    "id": "exports_agriculture",
@@ -814,7 +918,12 @@
     "nso"
    ],
    "sector": "Wealth",
-   "core": true
+   "core": true,
+   "guess": {
+    "from": "population_country",
+    "times": 0.0001,
+    "basis": "about US$ 100 a person a year"
+   }
   },
   {
    "id": "exports_mining",
@@ -829,7 +938,12 @@
     "eiti"
    ],
    "sector": "Wealth",
-   "core": true
+   "core": true,
+   "guess": {
+    "from": "population_country",
+    "times": 8e-05,
+    "basis": "about US$ 80 a person a year"
+   }
   },
   {
    "id": "exports_oil_gas",
@@ -844,7 +958,12 @@
     "eiti"
    ],
    "sector": "Wealth",
-   "core": true
+   "core": true,
+   "guess": {
+    "from": "population_country",
+    "times": 0.0001,
+    "basis": "about US$ 100 a person a year; zero for many countries"
+   }
   },
   {
    "id": "exports_other",
@@ -859,7 +978,12 @@
     "wb-data"
    ],
    "sector": "Wealth",
-   "core": true
+   "core": true,
+   "guess": {
+    "from": "population_country",
+    "times": 0.0001,
+    "basis": "about US$ 100 a person a year"
+   }
   },
   {
    "id": "resources_unused",
@@ -871,7 +995,11 @@
    "sources": [
     "nso"
    ],
-   "sector": "Wealth"
+   "sector": "Wealth",
+   "guess": {
+    "value": "sun on every roof; land beside the main roads",
+    "basis": "true almost everywhere"
+   }
   },
   {
    "id": "wealth_fund",
@@ -884,7 +1012,11 @@
     "ifswf",
     "eiti"
    ],
-   "sector": "Wealth"
+   "sector": "Wealth",
+   "guess": {
+    "value": "none known",
+    "basis": "most countries have none"
+   }
   },
   {
    "id": "container_cost",
@@ -898,7 +1030,11 @@
     "lpi",
     "unctad"
    ],
-   "sector": "Execution"
+   "sector": "Execution",
+   "guess": {
+    "value": "US$ 2,000",
+    "basis": "port to an inland city, by road"
+   }
   },
   {
    "id": "port_days",
@@ -911,7 +1047,11 @@
    "sources": [
     "lpi"
    ],
-   "sector": "Execution"
+   "sector": "Execution",
+   "guess": {
+    "value": "15",
+    "basis": "a typical African port dwell time"
+   }
   }
  ],
  "fund": {
