@@ -53,3 +53,5 @@ with the corrected SVG the same day.
 | 3 | `energy-flow-car-bus-rail.svg` | Useful energy 3% of primary energy | A gasoline car's payload share is 4.76% (PER picture): 15% x 4.76% = 0.7%. 3% fits a bus or rail payload share near 20% | "Illustrative" on the picture; one figure for three modes |
 | 4 | `energy-flow-car-bus-rail.svg` | Refining: crude oil into diesel fuel | The picture shows a car, which uses gasoline | wording |
 | 5 | Page text | Cars 1,381 Wh a mile | That is a vehicle-mile (24.4 mpg). The PER picture gives 1,032 Wh a passenger-mile. Both are right; the page names which | wording |
+| 6 | `energy-to-move-a-person.jpg` | JPods: 1-2% losses, 73.37% vehicle, 26.63% person, adding to over 100% | 73.37 and 26.63 are shares of wheel energy. After 1-2% losses they are about 72.3% and 26.2% of the original energy, as the car and EV panels already do. Bicycle the same (16.67 / 83.33) | under 1.5 points |
+| 7 | `energy-to-move-a-person.jpg` | 900 px wide; the "% of wheel energy" notes and footnotes are under 14 px when shown | The standard is 1760 px and 14 px at shown size | hard to read; no larger copy found |

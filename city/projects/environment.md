@@ -24,6 +24,8 @@ Parasitic Energy Ratio (PER) is Moving Mass divided by Payload  Mass times Trip 
 
 ![Parasitic Energy Ratio, economic work and cost for each passenger-mile, by mode: gasoline and electric car, city bus, light rail, commuter rail, JPods and bicycle](../../country/projects/images/parasitic-energy-ratio.svg)
 
+![Energy to move a 200 lb person by gasoline car, electric car, JPods and bicycle: in a car about 1% of the fuel's energy moves the person; in JPods 26.63% of wheel energy moves the person, on a bicycle 83.33%](../../country/projects/images/energy-to-move-a-person.jpg)
+
 ![Energy flow to move one passenger-mile by car, bus and commuter rail: of the primary energy, about 3% moves the passenger; the rest goes to extraction, refining, distribution, engine heat, drivetrain and the vehicle's own mass](../../country/projects/images/energy-flow-car-bus-rail.svg)
 
 ## NASA
