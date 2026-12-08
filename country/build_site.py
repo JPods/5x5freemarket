@@ -125,7 +125,8 @@ def md_list(lines):
 def markdown(text, base):
     """Headings, paragraphs, tables, lists and pictures. `base` is the folder the note is in:
     a picture's path is given from the page, not from the note. Returns (h1 text, html).
-    A line of --- folds what follows: each ## section below it opens when the reader asks,
+    A line of --- folds what follows: each ## section below it opens when the reader asks
+    (a heading ending {open} starts open),
     so the top of the page stays short and the evidence stays on the page."""
     out, h1, blocks = [], '', re.split(r'\n\s*\n', text.strip())
     folded = opened = False
@@ -138,7 +139,9 @@ def markdown(text, base):
             folded = True
             out.append('<hr>')
         elif m and folded and len(m.group(1)) == 2:
-            out.append(('</details>' if opened else '') + f'<details class="fold"><summary>{inline(m.group(2))}</summary>')
+            # A heading ending {open} starts open (Bill, 2026-12-08: the solar budget is shown by default).
+            title, start_open = re.subn(r'\s*\{open\}\s*$', '', m.group(2))
+            out.append(('</details>' if opened else '') + f'<details class="fold"{" open" if start_open else ""}><summary>{inline(title)}</summary>')
             opened = True
         elif m:
             level = len(m.group(1))

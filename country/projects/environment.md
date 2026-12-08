@@ -34,7 +34,7 @@ Parasitic Energy Ratio (PER) is Moving Mass divided by Payload  Mass times Trip 
 
 ![Energy flow to move one passenger-mile by car, bus and commuter rail: of the primary energy, about 3% moves the passenger; the rest goes to extraction, refining, distribution, engine heat, drivetrain and the vehicle's own mass](images/energy-flow-car-bus-rail.svg)
 
-## A solar budget
+## A solar budget {open}
 
 A country that balances its transport and manufacturing within its renewable energy supply does not import its energy and does not spend the resources of those who follow. The package measures the budget before it is committed.
 
