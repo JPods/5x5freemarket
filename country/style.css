@@ -137,8 +137,8 @@ input, select { font:inherit; padding:7px 9px; border:1px solid #b9c7c2; border-
 table.grid { min-width:640px; font-size:15px }
 .grid td, .grid th { padding:3px 6px; vertical-align:middle }
 .grid tr.sector th { background:#dfe9e5; font-size:13px; text-transform:uppercase; letter-spacing:.04em }
-.grid td:first-child { width:38% }
-.grid td.v { width:15% } .grid td.y { width:16% } .grid td.s { width:31% }
+.grid td:first-child { width:42% }
+.grid td.v { width:18% } .grid td.s { width:40% }
 .grid input { width:100%; box-sizing:border-box; padding:4px 6px; border-color:#dbe3e0; border-radius:3px }
 .grid input:focus { border-color:#08744e; outline:none; background:#f7fbf9 }
 .grid .unit { color:var(--muted); font-size:13px }

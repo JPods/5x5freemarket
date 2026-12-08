@@ -21,10 +21,10 @@
   function drawFacts() {
     const grid = (box, list) => {
       box.textContent = '';
-      box.append(el('tr', {}, ['Question', 'Figure', 'Year', 'Where it comes from'].map(h => el('th', {}, [h]))));
+      box.append(el('tr', {}, ['Question', 'Figure', 'Where it comes from, and when'].map(h => el('th', {}, [h]))));
       let sector = '';
       list.forEach(q => {
-        if (q.sector !== sector) { sector = q.sector; box.append(el('tr', { class: 'sector' }, [el('th', { colspan: '4' }, [sector])])); }
+        if (q.sector !== sector) { sector = q.sector; box.append(el('tr', { class: 'sector' }, [el('th', { colspan: '3' }, [sector])])); }
         const a = state.answers[q.id] || {};
         const input = (field, label) => {
           const i = el('input', { 'aria-label': q.text + ': ' + label, placeholder: field === 'source' && q.sources.length ? sourceById[q.sources[0]].name : '' });
@@ -40,7 +40,7 @@
         const look = q.sources.map(id => sourceById[id]).filter(s => s.url);
         if (look.length) ask.append(' ', el('a', { href: look[0].url, target: '_blank', rel: 'noopener', class: 'look',
           title: 'Look it up: ' + q.sources.map(id => sourceById[id].name).join(' · ') }, ['look it up']));
-        box.append(el('tr', {}, [ask, el('td', { class: 'v' }, [input('value', 'Figure')]), el('td', { class: 'y' }, [input('year', 'Year')]),
+        box.append(el('tr', {}, [ask, el('td', { class: 'v' }, [input('value', 'Figure')]),
                                  el('td', { class: 's' }, [input('source', 'Where it comes from')])]));
       });
     };
@@ -97,7 +97,7 @@
     }).filter(Boolean);
     const known = bySector(has, q => {
       const a = state.answers[q.id];
-      return '- ' + q.text + ': ' + a.value + (q.unit ? ' ' + q.unit : '') + (a.year ? ' (' + a.year + ')' : '') + (a.source ? '. Source: ' + a.source : '. No source given');
+      return '- ' + q.text + ': ' + a.value + (q.unit ? ' ' + q.unit : '') + (a.source ? '. Source: ' + a.source : '. No source given');
     });
     const asked = bySector(q => !has(q), q => '- ' + q.text + (q.unit ? ' (' + q.unit + ')' : ''));
     const listed = DATA.sources.map(s => '- ' + s.name + (s.url ? ': ' + s.url : ''));
@@ -146,11 +146,12 @@
   // the city is matched here, in the browser, against the state's list of places. Fills blanks only.
   const say = t => { $('lookupstatus').textContent = t; };
 
-  // Fill one answer if it is blank. Returns 'filled', 'kept' or ''.
+  // Fill one answer if it is blank. Returns 'filled', 'kept' or ''. The year has no column of its own (Bill, 12-08:
+  // a city's figures barely move from one year to the next at the scale of this decision); it leads the source text.
   function fillBlank(id, value, year, source) {
     if (!DATA.questions.some(q => q.id === id) || value === '' || value == null) return '';
     if ((state.answers[id] || {}).value) return 'kept';
-    state.answers[id] = { value: String(value), year: String(year || ''), source: String(source || '') };
+    state.answers[id] = { value: String(value), source: [year, source].filter(Boolean).join(', ') };
     return 'filled';
   }
 
@@ -209,7 +210,7 @@
     Object.entries(L.fill).forEach(([id, f]) => {
       const n = f.get ? v(f.get) : v(f.ratio[0]) / v(f.ratio[1]);
       if (!isFinite(n) || n < 0) return;   // the Census marks a missing figure with a large negative number
-      const r = fillBlank(id, (f.prefix || '') + (f.digits ? n.toFixed(f.digits) : Math.round(n).toLocaleString('en-US')), L.year_label, L.source);
+      const r = fillBlank(id, (f.prefix || '') + (f.digits ? n.toFixed(f.digits) : Math.round(n).toLocaleString('en-US')), '', L.source);
       (r === 'kept' ? kept : filled).push(DATA.questions.find(q => q.id === id).text);
     });
     drawFacts(); changed();
@@ -235,7 +236,7 @@
     try { answers = JSON.parse(text.slice(start, end + 1)).answers; } catch (e) { answers = null; }
     if (!Array.isArray(answers)) { say('That answer holds no list of figures. Copy the AI\'s whole answer, with the { and }, and paste it again.'); return; }
     const done = { filled: 0, kept: 0 };
-    answers.forEach(a => { const r = fillBlank(a.id, a.value, a.year, DATA.lookup.draft.mark + (a.source || 'no source given')); if (r) done[r]++; });
+    answers.forEach(a => { const r = fillBlank(a.id, a.value, '', DATA.lookup.draft.mark + ([a.year, a.source].filter(Boolean).join(', ') || 'no source given')); if (r) done[r]++; });
     drawFacts(); changed();
     say('Filled ' + done.filled + ' figures from the AI\'s draft' + (done.kept ? '; kept ' + done.kept + ' you already had' : '') + '. Each is marked "' + DATA.lookup.draft.mark.trim() + '": check them before you rely on them.');
   }
@@ -260,7 +261,7 @@
       if (b.kind !== DATA.kind) { alert('This is not an answers file from this questionnaire.'); return; }
       state = Object.assign(blank(), { place: b.data.place || {}, who: b.data.who || '', sources: b.data.sources || [],
                                        sliver: String(b.data.sliver_percent), ret: String(b.data.return_percent) });
-      b.data.answers.forEach(a => { state.answers[a.id] = { value: a.value, year: a.year, source: a.source }; });
+      b.data.answers.forEach(a => { state.answers[a.id] = { value: a.value, source: a.source }; });
       show(); changed();
     });
   });

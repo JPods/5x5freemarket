@@ -81,7 +81,6 @@
     "text": "Enter the city, and its state or country, then press the button. A US city is filled from the US Census, the source Personalize Transit uses; a city anywhere else gets its population from Wikidata. Then let an AI draft the rest. Figures you have typed are kept.",
     "url": "https://api.census.gov/data/{year}/acs/acs5?get=NAME,{vars}&for=place:*&in=state:{fips}&key={key}",
     "year": "2024",
-    "year_label": "2020-2024 average",
     "source": "US Census American Community Survey 2020-2024 (5-year), the source PersonalizeTransit.com uses: https://data.census.gov",
     "key": "fca36029e2c32c0d7739b30da6912e4b2e5c1131",
     "fill": {
