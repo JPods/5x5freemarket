@@ -300,7 +300,7 @@ def questionnaire(site, data):
 <p class="lead">{esc(q['lead'])}</p>
 {text}
 <section class="keep"><p>{esc(q['save_text'])}</p>
-<div class="buttons"><button type="button" id="save">Save my form</button> <label class="filebutton">Open a saved form <input type="file" id="load" accept=".json"></label> <button type="button" id="clear">Clear this form</button></div></section>
+<div class="buttons"><button type="button" id="save">Save my form</button> <button type="button" id="print">Print</button> <label class="filebutton">Open a saved form <input type="file" id="load" accept=".json"></label> <button type="button" id="clear">Clear this form</button></div></section>
 <div class="work"><div class="inputs">
 <section><h2>1. The place</h2>
 <div class="place">{place}<label>Your name and office (optional) <input id="who"></label></div>{lookup}</section>

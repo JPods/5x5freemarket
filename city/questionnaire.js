@@ -277,12 +277,24 @@
   }
   $('addsource').addEventListener('click', () => { state.sources.push({ name: '', url: '', covers: '' }); drawSources(); });
   $('copy').addEventListener('click', () => navigator.clipboard.writeText($('prompt').textContent));
+  // Saved and printed files are named country_state_city_yyyy_mm_dd (Bill, 2026-12-08), the same rule as PersonalizeTransit.com.
+  // A US state (by code or name) makes the country "us"; any other text in that box is the country.
+  function fileName(ext) {
+    const p = state.place, slug = t => String(t || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+    const st = Object.entries((DATA.lookup || {}).states || {}).find(([code, s]) => slug(code) === slug(p.state) || slug(s.name) === slug(p.state));
+    const d = new Date(), date = [d.getFullYear(), String(d.getMonth() + 1).padStart(2, '0'), String(d.getDate()).padStart(2, '0')].join('_');
+    const parts = (st ? ['us', st[0], p.city] : [p.country || p.state, '', p.city]).map(slug).filter(Boolean);
+    return (parts.length ? parts : [DATA.kind]).concat(date).join('_') + ext;
+  }
   $('save').addEventListener('click', () => {
-    const where = DATA.place.map(p => state.place[p.id]).filter(Boolean).join('-') || 'answers';
-    const name = DATA.kind + '-' + where.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '.json';
-    const a = el('a', { href: URL.createObjectURL(new Blob([JSON.stringify(bundle(), null, 1)], { type: 'application/json' })), download: name });
+    const a = el('a', { href: URL.createObjectURL(new Blob([JSON.stringify(bundle(), null, 1)], { type: 'application/json' })), download: fileName('.json') });
     a.click();
   });
+  // A browser names a printed PDF from the page title, so the title carries the file name while printing.
+  let titleBeforePrint = '';
+  window.addEventListener('beforeprint', () => { titleBeforePrint = document.title; document.title = fileName(''); $('moredetails').open = true; });
+  window.addEventListener('afterprint', () => { if (titleBeforePrint) document.title = titleBeforePrint; });
+  $('print').addEventListener('click', () => window.print());
   $('load').addEventListener('change', e => {
     const file = e.target.files[0];
     if (!file) return;

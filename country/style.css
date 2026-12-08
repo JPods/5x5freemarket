@@ -167,3 +167,10 @@ aside.result #prompt { max-height:260px; overflow:auto; font-size:13px }
 .legend .guessed { border:1.5px dashed #c27c00; background:#fffaf0; font-style:italic }
 .legend .known { border:1.5px solid #08744e }
 @media (max-width:1100px) { .work { grid-template-columns:1fr } aside.result { position:static; max-height:none } }
+@media print {
+  .work { display:block }
+  aside.result { position:static; max-height:none; overflow:visible; border:0; background:none; padding:0 }
+  aside.result #prompt, pre { max-height:none; overflow:visible }
+  .keep, .buttons, button, #draftbox, details.more:not(#moredetails), .look { display:none }
+  .grid input { border-width:1px }
+}
