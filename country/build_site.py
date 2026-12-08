@@ -86,10 +86,40 @@ def workbook(project):
 # ---- Markdown, the part the notes use
 
 def inline(s):
+    # A Markdown escape (Google Docs writes \~ \$ \# \[ \.) is held aside so its character stays literal.
+    held = []
+    s = re.sub(r'\\([\\`*_{}\[\]()#+\-.!~$|>])', lambda m: held.append(m.group(1)) or f'\x00{len(held) - 1}\x00', s)
     s = esc(s)
+    s = re.sub(r'\*\*(\S(?:.*?\S)?)\*\*', r'<strong>\1</strong>', s)
+    s = re.sub(r'(?<![\w*])\*(\S(?:.*?\S)?)\*(?![\w*])', r'<em>\1</em>', s)
     s = re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>', s)
     s = re.sub(r'(?<!["=>])(https?://[^\s<]+[^\s<.,;)])', r'<a href="\1">\1</a>', s)
-    return s
+    return re.sub(r'\x00(\d+)\x00', lambda m: esc(held[int(m.group(1))]), s)
+
+
+def md_list(lines):
+    """A list, '- ', '* ' or '1. ', with items indented under an item one level down.
+    A line that starts no item continues the item before it."""
+    items = []   # [indent, tag, text]
+    for line in lines:
+        m = re.match(r'( *)([-*] |\d+\. )(.*)', line)
+        if m:
+            items.append([len(m.group(1)), 'ul' if m.group(2)[0] in '-*' else 'ol', m.group(3).strip()])
+        else:
+            items[-1][2] += ' ' + line.strip()
+
+    def level(i, indent):
+        tag, html_, = items[i][1], ''
+        while i < len(items) and items[i][0] >= indent:
+            if items[i][0] > indent:
+                sub, i = level(i, items[i][0])
+                html_ = html_[:-5] + sub + '</li>'
+                continue
+            html_ += f'<li>{inline(items[i][2])}</li>'
+            i += 1
+        return f'<{tag}>{html_}</{tag}>', i
+
+    return level(0, items[0][0])[0]
 
 
 def markdown(text, base):
@@ -114,16 +144,8 @@ def markdown(text, base):
             head, body = rows[0], rows[2:]
             out.append('<div class="scroll"><table><thead><tr>' + ''.join(f'<th>{inline(c)}</th>' for c in head) + '</tr></thead><tbody>'
                        + ''.join('<tr>' + ''.join(f'<td>{inline(c)}</td>' for c in r) + '</tr>' for r in body) + '</tbody></table></div>')
-        elif re.match(r'- ', first) or re.match(r'\d+\. ', first):
-            tag = 'ul' if first.startswith('- ') else 'ol'
-            items = []
-            for line in lines:
-                m2 = re.match(r'(?:- |\d+\. )(.*)', line)
-                if m2:
-                    items.append(m2.group(1))
-                else:
-                    items[-1] += ' ' + line.strip()
-            out.append(f'<{tag}>' + ''.join(f'<li>{inline(i)}</li>' for i in items) + f'</{tag}>')
+        elif re.match(r'[-*] |\d+\. ', first):
+            out.append(md_list(lines))
         else:
             out.append('<p>' + inline(' '.join(l.strip() for l in lines)) + '</p>')
     return h1, '\n'.join(out)

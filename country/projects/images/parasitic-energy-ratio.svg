@@ -1,0 +1,882 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 1800 1200" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;">
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M900,1.5L900,598.5C900,599.328 899.328,600 898.5,600L1.5,600C0.672,600 0,599.328 0,598.5L0,1.5C0,0.672 0.672,0 1.5,0L898.5,0C899.328,0 900,0.672 900,1.5Z" style="fill:rgb(255,254,242);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M900,1.5L900,44.5C900,45.328 899.328,46 898.5,46L1.5,46C0.672,46 0,45.328 0,44.5L0,1.5C0,0.672 0.672,0 1.5,0L898.5,0C899.328,0 900,0.672 900,1.5Z" style="fill:rgb(7,54,108);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,900,48)">
+        <text x="-372.138px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:23px;fill:white;">Parasitic Energy Ratio (PER), Economic W<tspan x="91.399px 105.448px " y="0px 0px ">or</tspan>k and Real-W<tspan x="258.407px 272.457px " y="0px 0px ">or</tspan>ld Costs</text>
+    </g>
+    <g transform="matrix(2,0,0,2,900,82)">
+        <g transform="matrix(14,0,0,14,-224.52,0)">
+        </g>
+        <g transform="matrix(14,0,0,14,-220.63,0)">
+        </g>
+        <text x="-329.595px" y="0px" style="font-family:'Helvetica';font-size:14px;fill:white;">T<tspan x="-321.556px -316.894px " y="0px 0px ">ra</tspan>nsportation ef<tspan x="-224.52px " y="0px ">ﬁ</tspan>ciency depends on how many people are on board — not how many seats are available.</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M127,50.5L127,269.5C127,270.328 126.328,271 125.5,271L6.5,271C5.672,271 5,270.328 5,269.5L5,50.5C5,49.672 5.672,49 6.5,49L125.5,49C126.328,49 127,49.672 127,50.5Z" style="fill:rgb(255,240,236);stroke:rgb(228,228,217);stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(2,0,0,2,132,130)">
+        <text x="-52.679px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:12px;fill:rgb(161,29,25);">Gasoline Car (ICE)</text>
+    </g>
+    <g transform="matrix(1.76119,0,0,2,14,140)">
+        <use xlink:href="#_Image1" x="0" y="0" width="134px" height="60px"/>
+    </g>
+    <g transform="matrix(2,0,0,2,18,280)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.6px;fill:rgb(20,35,75);">4,000 lb vehicle + 200 lb person</text>
+    </g>
+    <g transform="matrix(2,0,0,2,18,298)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">= 4,200 lb (1,905 kg)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,18,336)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.57px;fill:rgb(20,35,75);">A<tspan x="4.267px 7.552px " y="0px 0px ">ve</tspan>rage occupants / riders</text>
+    </g>
+    <g transform="matrix(2,0,0,2,244,336)">
+        <text x="-13.901px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(161,29,25);">1.0</text>
+    </g>
+    <g transform="matrix(2,0,0,2,18,384)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Payload share (EWR)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,244,384)">
+        <text x="-28.354px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(161,29,25);">4.76%</text>
+    </g>
+    <g transform="matrix(2,0,0,2,18,410)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Mass ratio (PMR)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,244,410)">
+        <text x="-19.463px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(161,29,25);">21.0</text>
+    </g>
+    <g transform="matrix(2,0,0,2,18,436)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Start-Stops</text>
+    </g>
+    <g transform="matrix(2,0,0,2,244,436)">
+        <text x="-11.123px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(161,29,25);">10</text>
+    </g>
+    <g transform="matrix(2,0,0,2,18,462)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Energy ratio (PER)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,244,462)">
+        <text x="-16.685px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(161,29,25);">210</text>
+    </g>
+    <g transform="matrix(2,0,0,2,20,514)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:16px;fill:rgb(161,29,25);">$0.52</text>
+    </g>
+    <g transform="matrix(2,0,0,2,106,506)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7px;fill:rgb(20,35,75);">per passenger-mile</text>
+    </g>
+    <g transform="matrix(2,0,0,2,106,526)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.5px;fill:rgb(20,35,75);">(AAA, 2024)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M255,50.5L255,269.5C255,270.328 254.328,271 253.5,271L134.5,271C133.672,271 133,270.328 133,269.5L133,50.5C133,49.672 133.672,49 134.5,49L253.5,49C254.328,49 255,49.672 255,50.5Z" style="fill:rgb(240,245,255);stroke:rgb(228,228,217);stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(2,0,0,2,388,130)">
+        <text x="-47.019px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:12px;fill:rgb(18,60,176);">Electric Car (EV)</text>
+    </g>
+    <g transform="matrix(1.888,0,0,2,270,140)">
+        <use xlink:href="#_Image2" x="0" y="0" width="125px" height="60px"/>
+    </g>
+    <g transform="matrix(2,0,0,2,274,280)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.6px;fill:rgb(20,35,75);">4,000 lb vehicle + 200 lb person</text>
+    </g>
+    <g transform="matrix(2,0,0,2,274,298)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">= 4,200 lb (1,905 kg)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,274,336)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.57px;fill:rgb(20,35,75);">A<tspan x="4.267px 7.552px " y="0px 0px ">ve</tspan>rage occupants / riders</text>
+    </g>
+    <g transform="matrix(2,0,0,2,500,336)">
+        <text x="-13.901px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(18,60,176);">1.1</text>
+    </g>
+    <g transform="matrix(2,0,0,2,274,384)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Payload share (EWR)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,500,384)">
+        <text x="-28.354px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(18,60,176);">4.76%</text>
+    </g>
+    <g transform="matrix(2,0,0,2,274,410)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Mass ratio (PMR)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,500,410)">
+        <text x="-19.463px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(18,60,176);">21.0</text>
+    </g>
+    <g transform="matrix(2,0,0,2,274,436)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Start-Stops</text>
+    </g>
+    <g transform="matrix(2,0,0,2,500,436)">
+        <text x="-11.123px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(18,60,176);">10</text>
+    </g>
+    <g transform="matrix(2,0,0,2,274,462)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Energy ratio (PER)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,500,462)">
+        <text x="-16.685px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(18,60,176);">210</text>
+    </g>
+    <g transform="matrix(2,0,0,2,276,514)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:16px;fill:rgb(18,60,176);">$0.52</text>
+    </g>
+    <g transform="matrix(2,0,0,2,362,506)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7px;fill:rgb(20,35,75);">per passenger-mile</text>
+    </g>
+    <g transform="matrix(2,0,0,2,362,526)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.5px;fill:rgb(20,35,75);">(AAA<tspan x="14.815px 16.621px " y="0px 0px "> e</tspan>st., 2024)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M383,50.5L383,269.5C383,270.328 382.328,271 381.5,271L262.5,271C261.672,271 261,270.328 261,269.5L261,50.5C261,49.672 261.672,49 262.5,49L381.5,49C382.328,49 383,49.672 383,50.5Z" style="fill:rgb(255,243,227);stroke:rgb(228,228,217);stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(2,0,0,2,644,130)">
+        <text x="-49.008px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:12px;fill:rgb(198,90,20);">City Bus (typical)</text>
+    </g>
+    <g transform="matrix(1.85827,0,0,2,526,140)">
+        <use xlink:href="#_Image3" x="0" y="0" width="127px" height="60px"/>
+    </g>
+    <g transform="matrix(2,0,0,2,530,280)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.6px;fill:rgb(20,35,75);">30,000 lb vehicle + 200 lb person</text>
+    </g>
+    <g transform="matrix(2,0,0,2,530,298)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">= 30,200 lb (13,700 kg)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,530,336)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.57px;fill:rgb(20,35,75);">A<tspan x="4.267px 7.552px " y="0px 0px ">ve</tspan>rage occupants / riders</text>
+    </g>
+    <g transform="matrix(2,0,0,2,756,336)">
+        <text x="-19.463px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(198,90,20);">10.8</text>
+    </g>
+    <g transform="matrix(2,0,0,2,530,384)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Payload share (EWR)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,756,384)">
+        <text x="-28.354px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(198,90,20);">6.67%</text>
+    </g>
+    <g transform="matrix(2,0,0,2,530,410)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Mass ratio (PMR)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,756,410)">
+        <text x="-19.463px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(198,90,20);">14.0</text>
+    </g>
+    <g transform="matrix(2,0,0,2,530,436)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Start-Stops</text>
+    </g>
+    <g transform="matrix(2,0,0,2,756,436)">
+        <text x="-11.123px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(198,90,20);">10</text>
+    </g>
+    <g transform="matrix(2,0,0,2,530,462)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Energy ratio (PER)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,756,462)">
+        <text x="-16.685px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(198,90,20);">140</text>
+    </g>
+    <g transform="matrix(2,0,0,2,532,514)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:16px;fill:rgb(198,90,20);">$3.03</text>
+    </g>
+    <g transform="matrix(2,0,0,2,618,506)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7px;fill:rgb(20,35,75);">per passenger-mile</text>
+    </g>
+    <g transform="matrix(2,0,0,2,618,526)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.5px;fill:rgb(20,35,75);">(MBT<tspan x="15.406px 19.386px 21.192px " y="0px 0px 0px ">A 2</tspan>024, FT<tspan x="46.725px 50.705px 52.511px " y="0px 0px 0px ">A d</tspan>ata)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M511,50.5L511,269.5C511,270.328 510.328,271 509.5,271L390.5,271C389.672,271 389,270.328 389,269.5L389,50.5C389,49.672 389.672,49 390.5,49L509.5,49C510.328,49 511,49.672 511,50.5Z" style="fill:rgb(244,239,255);stroke:rgb(228,228,217);stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(2,0,0,2,900,130)">
+        <text x="-52.002px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:12px;fill:rgb(114,36,165);">Light Rail (typical)</text>
+    </g>
+    <g transform="matrix(1.85827,0,0,2,782,140)">
+        <use xlink:href="#_Image4" x="0" y="0" width="127px" height="60px"/>
+    </g>
+    <g transform="matrix(2,0,0,2,786,280)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.6px;fill:rgb(20,35,75);">100,000 lb vehicle + 200 lb person</text>
+    </g>
+    <g transform="matrix(2,0,0,2,786,298)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">= 100,200 lb (45,500 kg)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,786,336)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.57px;fill:rgb(20,35,75);">A<tspan x="4.267px 7.552px " y="0px 0px ">ve</tspan>rage occupants / riders</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1012,336)">
+        <text x="-19.463px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(114,36,165);">21.7</text>
+    </g>
+    <g transform="matrix(2,0,0,2,786,384)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Payload share (EWR)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1012,384)">
+        <text x="-28.354px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(114,36,165);">4.33%</text>
+    </g>
+    <g transform="matrix(2,0,0,2,786,410)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Mass ratio (PMR)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1012,410)">
+        <text x="-19.463px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(114,36,165);">23.1</text>
+    </g>
+    <g transform="matrix(2,0,0,2,786,436)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Start-Stops</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1012,436)">
+        <text x="-11.123px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(114,36,165);">10</text>
+    </g>
+    <g transform="matrix(2,0,0,2,786,462)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Energy ratio (PER)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1012,462)">
+        <text x="-16.685px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(114,36,165);">231</text>
+    </g>
+    <g transform="matrix(2,0,0,2,788,514)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:16px;fill:rgb(114,36,165);">$2.90</text>
+    </g>
+    <g transform="matrix(2,0,0,2,874,506)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7px;fill:rgb(20,35,75);">per passenger-mile</text>
+    </g>
+    <g transform="matrix(2,0,0,2,874,526)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.5px;fill:rgb(20,35,75);">(MBT<tspan x="15.406px 19.386px 21.192px " y="0px 0px 0px ">A 2</tspan>024, FT<tspan x="46.725px 50.705px 52.511px " y="0px 0px 0px ">A d</tspan>ata)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M639,50.5L639,269.5C639,270.328 638.328,271 637.5,271L518.5,271C517.672,271 517,270.328 517,269.5L517,50.5C517,49.672 517.672,49 518.5,49L637.5,49C638.328,49 639,49.672 639,50.5Z" style="fill:rgb(237,245,255);stroke:rgb(228,228,217);stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1156,130)">
+        <text x="-57.019px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10.16px;fill:rgb(22,59,155);">Commuter Rail (typical)</text>
+    </g>
+    <g transform="matrix(1.98319,0,0,2,1038,140)">
+        <use xlink:href="#_Image5" x="0" y="0" width="119px" height="60px"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1042,280)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.6px;fill:rgb(20,35,75);">400,000 lb vehicle + 200 lb person</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1042,298)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">= 400,200 lb (181,500 kg)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1042,336)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.57px;fill:rgb(20,35,75);">A<tspan x="4.267px 7.552px " y="0px 0px ">ve</tspan>rage occupants / riders</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1268,336)">
+        <text x="-19.463px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(22,59,155);">33.8</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1042,384)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Payload share (EWR)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1268,384)">
+        <text x="-28.354px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(22,59,155);">1.69%</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1042,410)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Mass ratio (PMR)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1268,410)">
+        <text x="-19.463px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(22,59,155);">59.1</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1042,436)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Start-Stops</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1268,436)">
+        <text x="-5.562px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(22,59,155);">4</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1042,462)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Energy ratio (PER)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1268,462)">
+        <text x="-16.685px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(22,59,155);">236</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1044,514)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:16px;fill:rgb(22,59,155);">$0.91</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1130,506)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7px;fill:rgb(20,35,75);">per passenger-mile</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1130,526)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.5px;fill:rgb(20,35,75);">(MBT<tspan x="15.406px 19.386px 21.192px " y="0px 0px 0px ">A 2</tspan>024, FT<tspan x="46.725px 50.705px 52.511px " y="0px 0px 0px ">A d</tspan>ata)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M767,50.5L767,269.5C767,270.328 766.328,271 765.5,271L646.5,271C645.672,271 645,270.328 645,269.5L645,50.5C645,49.672 645.672,49 646.5,49L765.5,49C766.328,49 767,49.672 767,50.5Z" style="fill:rgb(234,249,255);stroke:rgb(228,228,217);stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1412,130)">
+        <text x="-56.998px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8.62px;fill:rgb(6,61,115);">JPods (Solar-Powered PRT)</text>
+    </g>
+    <g transform="matrix(1.98319,0,0,2,1294,140)">
+        <use xlink:href="#_Image6" x="0" y="0" width="119px" height="60px"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1298,280)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.6px;fill:rgb(20,35,75);">551 lb vehicle (250 kg) + 200 lb person</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1298,298)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">= 751 lb (341 kg)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1298,336)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.57px;fill:rgb(20,35,75);">A<tspan x="4.267px 7.552px " y="0px 0px ">ve</tspan>rage occupants / riders</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1524,336)">
+        <text x="-13.901px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(6,61,115);">1.0</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1298,384)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Payload share (EWR)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1524,384)">
+        <text x="-33.916px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(6,61,115);">26.63%</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1298,410)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Mass ratio (PMR)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1524,410)">
+        <text x="-19.463px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(6,61,115);">3.76</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1298,436)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Start-Stops</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1524,436)">
+        <text x="-5.562px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(6,61,115);">1</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1298,462)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Energy ratio (PER)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1524,462)">
+        <text x="-19.463px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(6,61,115);">3.76</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1300,514)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:16px;fill:rgb(6,61,115);">$0.03</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1386,506)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7px;fill:rgb(20,35,75);">per passenger-mile</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1386,526)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.5px;fill:rgb(20,35,75);">(JPods projected)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M895,50.5L895,269.5C895,270.328 894.328,271 893.5,271L774.5,271C773.672,271 773,270.328 773,269.5L773,50.5C773,49.672 773.672,49 774.5,49L893.5,49C894.328,49 895,49.672 895,50.5Z" style="fill:rgb(238,251,236);stroke:rgb(228,228,217);stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1668,130)">
+        <text x="-17.512px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(22,90,36);">Bicycle</text>
+    </g>
+    <g transform="matrix(1.45703,0,0,1.45703,1570.84,147.329)">
+        <use xlink:href="#_Image7" x="0" y="0" width="129px" height="73px"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1554,280)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.6px;fill:rgb(20,35,75);">40 lb bicycle + 200 lb person</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1554,298)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">= 240 lb (109 kg)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1554,336)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.57px;fill:rgb(20,35,75);">A<tspan x="4.267px 7.552px " y="0px 0px ">ve</tspan>rage occupants / riders</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1780,336)">
+        <text x="-13.901px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(22,90,36);">1.0</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1554,384)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Payload share (EWR)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1780,384)">
+        <text x="-33.916px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(22,90,36);">83.33%</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1554,410)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Mass ratio (PMR)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1780,410)">
+        <text x="-19.463px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(22,90,36);">1.20</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1554,436)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Start-Stops</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1780,436)">
+        <text x="-11.123px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(22,90,36);">10</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1554,462)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.2px;fill:rgb(20,35,75);">Energy ratio (PER)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1780,462)">
+        <text x="-11.123px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:10px;fill:rgb(22,90,36);">12</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1556,514)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:16px;fill:rgb(22,90,36);">$0.01</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1642,506)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7px;fill:rgb(20,35,75);">per passenger-mile</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1642,526)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:6.5px;fill:rgb(20,35,75);">(est. operating cost)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M383,276.5L383,413.5C383,414.328 382.328,415 381.5,415L6.5,415C5.672,415 5,414.328 5,413.5L5,276.5C5,275.672 5.672,275 6.5,275L381.5,275C382.328,275 383,275.672 383,276.5Z" style="fill:rgb(255,254,245);stroke:rgb(228,223,170);stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(2,0,0,2,26,580)">
+        <g transform="matrix(13,0,0,13,44.0781,0)">
+        </g>
+        <g transform="matrix(13,0,0,13,48.4072,0)">
+        </g>
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:13px;fill:rgb(16,41,87);">Key Deﬁnitions</text>
+    </g>
+    <g transform="matrix(2,0,0,2,24,620)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Economic W<tspan x="47.863px 52.75px " y="0px 0px ">or</tspan>k Ratio (EWR)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,374,606)">
+        <text x="-25.123px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">Payload Mass</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M125,307L250,307" style="fill:none;fill-rule:nonzero;stroke:rgb(84,112,140);stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(2,0,0,2,374,634)">
+        <text x="-33.123px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">T<tspan x="-29.123px -24.674px " y="0px 0px ">ot</tspan>al Moving Mass</text>
+    </g>
+    <g transform="matrix(2,0,0,2,520,604)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.5px;fill:rgb(20,35,75);">Share of energy used to move</text>
+    </g>
+    <g transform="matrix(2,0,0,2,520,622)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.5px;fill:rgb(20,35,75);">the person (add value).</text>
+    </g>
+    <g transform="matrix(2,0,0,2,520,640)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.5px;fill:rgb(20,35,75);">Higher is better<tspan x="50.446px " y="0px ">.</tspan></text>
+    </g>
+    <g transform="matrix(2,0,0,2,24,692)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Parasitic Mass Ratio (PMR)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,374,678)">
+        <text x="-33.123px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">T<tspan x="-29.123px -24.674px " y="0px 0px ">ot</tspan>al Moving Mass</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M125,343L250,343" style="fill:none;fill-rule:nonzero;stroke:rgb(84,112,140);stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(2,0,0,2,374,706)">
+        <text x="-25.123px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">Payload Mass</text>
+    </g>
+    <g transform="matrix(2,0,0,2,520,676)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.5px;fill:rgb(20,35,75);">How many times more mass is</text>
+    </g>
+    <g transform="matrix(2,0,0,2,520,694)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.5px;fill:rgb(20,35,75);">moved than the payload.</text>
+    </g>
+    <g transform="matrix(2,0,0,2,520,712)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.5px;fill:rgb(20,35,75);">Lower is better<tspan x="48.779px " y="0px ">.</tspan></text>
+    </g>
+    <g transform="matrix(2,0,0,2,24,764)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Parasitic Energy Ratio (PER)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,374,750)">
+        <text x="-61.623px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">Accelerations × <tspan x="-4.623px -0.623px 3.826px " y="0px 0px 0px ">Tot</tspan>al Moving Mass</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M125,379L250,379" style="fill:none;fill-rule:nonzero;stroke:rgb(84,112,140);stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(2,0,0,2,374,778)">
+        <text x="-25.123px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">Payload Mass</text>
+    </g>
+    <g transform="matrix(2,0,0,2,520,748)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.5px;fill:rgb(20,35,75);">Relative energy burden from</text>
+    </g>
+    <g transform="matrix(2,0,0,2,520,766)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.5px;fill:rgb(20,35,75);">moving mass and repeated</text>
+    </g>
+    <g transform="matrix(2,0,0,2,520,784)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.5px;fill:rgb(20,35,75);">accelerations. Lower is</text>
+    </g>
+    <g transform="matrix(2,0,0,2,520,802)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:7.5px;fill:rgb(20,35,75);">better<tspan x="18.768px " y="0px ">.</tspan></text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M655,276.5L655,413.5C655,414.328 654.328,415 653.5,415L388.5,415C387.672,415 387,414.328 387,413.5L387,276.5C387,275.672 387.672,275 388.5,275L653.5,275C654.328,275 655,275.672 655,276.5Z" style="fill:rgb(255,254,245);stroke:rgb(228,223,170);stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(2,0,0,2,790,580)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:13px;fill:rgb(16,41,87);">Costs per Passenger-Mile</text>
+    </g>
+    <g transform="matrix(2,0,0,2,790,604)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">Based on 2024–2025 data (actual ridership, not seats)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,916,639.4)">
+        <text x="-32.449px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">City Bus</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M603.111,311.5L603.111,317.507C603.111,318.335 602.439,319.007 601.611,319.007L463.5,319.007C462.672,319.007 462,318.335 462,317.507L462,311.5C462,310.672 462.672,310 463.5,310L601.611,310C602.439,310 603.111,310.672 603.111,311.5Z" style="fill:rgb(238,76,49);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1214.22,638.014)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">$3.03</text>
+    </g>
+    <g transform="matrix(2,0,0,2,916,667.114)">
+        <text x="-36.441px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Light Rail</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M597.057,325.357L597.057,331.364C597.057,332.192 596.385,332.864 595.557,332.864L463.5,332.864C462.672,332.864 462,332.192 462,331.364L462,325.357C462,324.529 462.672,323.857 463.5,323.857L595.557,323.857C596.385,323.857 597.057,324.529 597.057,325.357Z" style="fill:rgb(248,138,41);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1202.11,665.729)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">$2.90</text>
+    </g>
+    <g transform="matrix(2,0,0,2,916,694.829)">
+        <text x="-56.898px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Commuter Rail</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M504.38,339.214L504.38,345.221C504.38,346.049 503.708,346.721 502.88,346.721L463.5,346.721C462.672,346.721 462,346.049 462,345.221L462,339.214C462,338.386 462.672,337.714 463.5,337.714L502.88,337.714C503.708,337.714 504.38,338.386 504.38,339.214Z" style="fill:rgb(148,78,224);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1016.76,693.443)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">$0.91</text>
+    </g>
+    <g transform="matrix(2,0,0,2,916,722.543)">
+        <text x="-34.227px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Car (ICE)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M486.217,353.071L486.217,359.079C486.217,359.906 485.545,360.579 484.717,360.579L463.5,360.579C462.672,360.579 462,359.906 462,359.079L462,353.071C462,352.244 462.672,351.571 463.5,351.571L484.717,351.571C485.545,351.571 486.217,352.244 486.217,353.071Z" style="fill:rgb(170,170,170);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,980.434,721.157)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">$0.52</text>
+    </g>
+    <g transform="matrix(2,0,0,2,916,750.257)">
+        <text x="-31.563px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Car (EV)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M486.217,366.929L486.217,372.936C486.217,373.764 485.545,374.436 484.717,374.436L463.5,374.436C462.672,374.436 462,373.764 462,372.936L462,366.929C462,366.101 462.672,365.429 463.5,365.429L484.717,365.429C485.545,365.429 486.217,366.101 486.217,366.929Z" style="fill:rgb(170,170,170);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,980.434,748.871)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">$0.52</text>
+    </g>
+    <g transform="matrix(2,0,0,2,916,777.971)">
+        <text x="-47.559px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">JPods (PRT)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M463.397,379.635L463.397,387.944C463.397,388.136 463.241,388.293 463.048,388.293L462.349,388.293C462.157,388.293 462,388.136 462,387.944L462,379.635C462,379.442 462.157,379.286 462.349,379.286L463.048,379.286C463.241,379.286 463.397,379.442 463.397,379.635Z" style="fill:rgb(18,107,48);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,934.794,776.586)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">$0.03</text>
+    </g>
+    <g transform="matrix(2,0,0,2,916,805.686)">
+        <text x="-28.02px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Bicycle</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M462.466,393.259L462.466,402.034C462.466,402.098 462.414,402.15 462.349,402.15L462.116,402.15C462.052,402.15 462,402.098 462,402.034L462,393.259C462,393.195 462.052,393.143 462.116,393.143L462.349,393.143C462.414,393.143 462.466,393.195 462.466,393.259Z" style="fill:rgb(96,164,75);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,932.931,804.3)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">$0.01</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M895,276.5L895,413.5C895,414.328 894.328,415 893.5,415L660.5,415C659.672,415 659,414.328 659,413.5L659,276.5C659,275.672 659.672,275 660.5,275L893.5,275C894.328,275 895,275.672 895,276.5Z" style="fill:rgb(255,254,245);stroke:rgb(228,223,170);stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1334,580)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:13px;fill:rgb(16,41,87);">Occupancy Matters</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1334,604)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">A<tspan x="5.195px 9.195px " y="0px 0px ">ve</tspan>rage vs. seat capacity (U.S. transit, 2024)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1332,638)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">City Bus</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M736.202,311.551L736.202,317.449C736.202,317.753 735.956,318 735.652,318L734.551,318C734.247,318 734,317.753 734,317.449L734,311.551C734,311.247 734.247,311 734.551,311L735.652,311C735.956,311 736.202,311.247 736.202,311.551Z" style="fill:rgb(40,121,184);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M741.953,322.5L741.953,326.5C741.953,327.328 741.281,328 740.453,328L735.5,328C734.672,328 734,327.328 734,326.5L734,322.5C734,321.672 734.672,321 735.5,321L740.453,321C741.281,321 741.953,321.672 741.953,322.5Z" style="fill:rgb(166,189,212);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1478.4,634)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">10.8</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1489.91,656)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">39</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1778,632)">
+        <text x="-30.23px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(179,38,34);">28% full</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1332,698)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Light Rail</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M738.425,342.106L738.425,346.894C738.425,347.504 737.929,348 737.319,348L735.106,348C734.496,348 734,347.504 734,346.894L734,342.106C734,341.496 734.496,341 735.106,341L737.319,341C737.929,341 738.425,341.496 738.425,342.106Z" style="fill:rgb(40,121,184);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M767.238,352.5L767.238,356.5C767.238,357.328 766.566,358 765.738,358L735.5,358C734.672,358 734,357.328 734,356.5L734,352.5C734,351.672 734.672,351 735.5,351L765.738,351C766.566,351 767.238,351.672 767.238,352.5Z" style="fill:rgb(166,189,212);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1482.85,694)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">21.7</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1540.48,716)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">163</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1778,692)">
+        <text x="-30.23px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(179,38,34);">13% full</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1332,758)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Commuter Rail</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M740.892,372.5L740.892,376.5C740.892,377.328 740.22,378 739.392,378L735.5,378C734.672,378 734,377.328 734,376.5L734,372.5C734,371.672 734.672,371 735.5,371L739.392,371C740.22,371 740.892,371.672 740.892,372.5Z" style="fill:rgb(40,121,184);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M859,382.5L859,386.5C859,387.328 858.328,388 857.5,388L735.5,388C734.672,388 734,387.328 734,386.5L734,382.5C734,381.672 734.672,381 735.5,381L857.5,381C858.328,381 859,381.672 859,382.5Z" style="fill:rgb(166,189,212);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1487.78,754)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">33.8</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1724,776)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">613</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1778,752)">
+        <text x="-25.781px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(179,38,34);">6% full</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M307,419.5L307,559.5C307,560.328 306.328,561 305.5,561L6.5,561C5.672,561 5,560.328 5,559.5L5,419.5C5,418.672 5.672,418 6.5,418L305.5,418C306.328,418 307,418.672 307,419.5Z" style="fill:rgb(255,254,245);stroke:rgb(228,223,170);stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(2,0,0,2,26,866)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:13px;fill:rgb(16,41,87);">Parasitic Energy Ratio (PER)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,26,890)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">Lower is Better</text>
+    </g>
+    <g transform="matrix(2,0,0,2,152,926)">
+        <text x="-34.227px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Car (ICE)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M217.9,454.5L217.9,460.786C217.9,461.614 217.228,462.286 216.4,462.286L81.5,462.286C80.672,462.286 80,461.614 80,460.786L80,454.5C80,453.672 80.672,453 81.5,453L216.4,453C217.228,453 217.9,453.672 217.9,454.5Z" style="fill:rgb(231,76,60);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,443.8,924.571)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">210</text>
+    </g>
+    <g transform="matrix(2,0,0,2,152,954.571)">
+        <text x="-31.563px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Car (EV)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M217.9,468.786L217.9,475.071C217.9,475.899 217.228,476.571 216.4,476.571L81.5,476.571C80.672,476.571 80,475.899 80,475.071L80,468.786C80,467.958 80.672,467.286 81.5,467.286L216.4,467.286C217.228,467.286 217.9,467.958 217.9,468.786Z" style="fill:rgb(37,130,223);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,443.8,953.143)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">210</text>
+    </g>
+    <g transform="matrix(2,0,0,2,152,983.143)">
+        <text x="-32.449px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">City Bus</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M171.933,483.071L171.933,489.357C171.933,490.185 171.261,490.857 170.433,490.857L81.5,490.857C80.672,490.857 80,490.185 80,489.357L80,483.071C80,482.244 80.672,481.571 81.5,481.571L170.433,481.571C171.261,481.571 171.933,482.244 171.933,483.071Z" style="fill:rgb(243,156,39);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,351.867,981.714)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">140</text>
+    </g>
+    <g transform="matrix(2,0,0,2,152,1011.71)">
+        <text x="-36.441px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Light Rail</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M231.69,497.357L231.69,503.643C231.69,504.471 231.018,505.143 230.19,505.143L81.5,505.143C80.672,505.143 80,504.471 80,503.643L80,497.357C80,496.529 80.672,495.857 81.5,495.857L230.19,495.857C231.018,495.857 231.69,496.529 231.69,497.357Z" style="fill:rgb(154,80,212);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,471.38,1010.29)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">231</text>
+    </g>
+    <g transform="matrix(2,0,0,2,152,1040.29)">
+        <text x="-56.898px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Commuter Rail</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M234.973,511.643L234.973,517.929C234.973,518.756 234.301,519.429 233.473,519.429L81.5,519.429C80.672,519.429 80,518.756 80,517.929L80,511.643C80,510.815 80.672,510.143 81.5,510.143L233.473,510.143C234.301,510.143 234.973,510.815 234.973,511.643Z" style="fill:rgb(170,170,170);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,477.947,1038.86)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">236</text>
+    </g>
+    <g transform="matrix(2,0,0,2,152,1068.86)">
+        <text x="-28.02px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Bicycle</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M87.88,525.929L87.88,532.214C87.88,533.042 87.208,533.714 86.38,533.714L81.5,533.714C80.672,533.714 80,533.042 80,532.214L80,525.929C80,525.101 80.672,524.429 81.5,524.429L86.38,524.429C87.208,524.429 87.88,525.101 87.88,525.929Z" style="fill:rgb(38,150,77);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,183.76,1067.43)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">12</text>
+    </g>
+    <g transform="matrix(2,0,0,2,152,1097.43)">
+        <text x="-47.559px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">JPods (PRT)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M82.469,539.332L82.469,547.383C82.469,547.723 82.192,548 81.852,548L80.617,548C80.277,548 80,547.723 80,547.383L80,539.332C80,538.991 80.277,538.714 80.617,538.714L81.852,538.714C82.192,538.714 82.469,538.991 82.469,539.332Z" style="fill:rgb(21,69,176);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,172.938,1096)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">3.76</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M593,419.5L593,559.5C593,560.328 592.328,561 591.5,561L312.5,561C311.672,561 311,560.328 311,559.5L311,419.5C311,418.672 311.672,418 312.5,418L591.5,418C592.328,418 593,418.672 593,419.5Z" style="fill:rgb(255,254,245);stroke:rgb(228,223,170);stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(2,0,0,2,638,866)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:13px;fill:rgb(16,41,87);">Energy Intensity — Lower is Better</text>
+    </g>
+    <g transform="matrix(2,0,0,2,638,890)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">W<tspan x="7.258px 11.707px " y="0px 0px ">at</tspan>t-hours per passenger-mile (Wh/pm)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,764,923.5)">
+        <text x="-65.648px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Bus (city<tspan x="-32.453px -30.23px " y="0px 0px ">, </tspan>typical)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M532.91,454.5L532.91,459.625C532.91,460.453 532.238,461.125 531.41,461.125L387.5,461.125C386.672,461.125 386,460.453 386,459.625L386,454.5C386,453.672 386.672,453 387.5,453L531.41,453C532.238,453 532.91,453.672 532.91,454.5Z" style="fill:rgb(170,170,170);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1073.82,922.25)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">1245</text>
+    </g>
+    <g transform="matrix(2,0,0,2,764,948.5)">
+        <text x="-34.227px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Car (ICE)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M507.776,467L507.776,472.125C507.776,472.953 507.104,473.625 506.276,473.625L387.5,473.625C386.672,473.625 386,472.953 386,472.125L386,467C386,466.172 386.672,465.5 387.5,465.5L506.276,465.5C507.104,465.5 507.776,466.172 507.776,467Z" style="fill:rgb(231,76,60);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1023.55,947.25)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">1032</text>
+    </g>
+    <g transform="matrix(2,0,0,2,764,973.5)">
+        <text x="-31.563px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Car (EV)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M421.4,479.5L421.4,484.625C421.4,485.453 420.728,486.125 419.9,486.125L387.5,486.125C386.672,486.125 386,485.453 386,484.625L386,479.5C386,478.672 386.672,478 387.5,478L419.9,478C420.728,478 421.4,478.672 421.4,479.5Z" style="fill:rgb(37,130,223);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,850.8,972.25)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">300</text>
+    </g>
+    <g transform="matrix(2,0,0,2,764,998.5)">
+        <text x="-56.898px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Commuter Rail</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M489.958,492L489.958,497.125C489.958,497.953 489.286,498.625 488.458,498.625L387.5,498.625C386.672,498.625 386,497.953 386,497.125L386,492C386,491.172 386.672,490.5 387.5,490.5L488.458,490.5C489.286,490.5 489.958,491.172 489.958,492Z" style="fill:rgb(170,170,170);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,987.916,997.25)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">881</text>
+    </g>
+    <g transform="matrix(2,0,0,2,764,1023.5)">
+        <text x="-42.234px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Motorcycle</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M450.31,504.5L450.31,509.625C450.31,510.453 449.638,511.125 448.81,511.125L387.5,511.125C386.672,511.125 386,510.453 386,509.625L386,504.5C386,503.672 386.672,503 387.5,503L448.81,503C449.638,503 450.31,503.672 450.31,504.5Z" style="fill:rgb(170,170,170);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,908.62,1022.25)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">545</text>
+    </g>
+    <g transform="matrix(2,0,0,2,764,1048.5)">
+        <text x="-30.375px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">W<tspan x="-23.117px -18.668px " y="0px 0px ">al</tspan>king</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M399.688,517L399.688,522.125C399.688,522.953 399.016,523.625 398.188,523.625L387.5,523.625C386.672,523.625 386,522.953 386,522.125L386,517C386,516.172 386.672,515.5 387.5,515.5L398.188,515.5C399.016,515.5 399.688,516.172 399.688,517Z" style="fill:rgb(170,170,170);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,807.376,1047.25)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">1<tspan x="4.012px 8.461px " y="0px 0px ">16</tspan></text>
+    </g>
+    <g transform="matrix(2,0,0,2,764,1073.5)">
+        <text x="-47.559px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">JPods (PRT)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M395.204,529.5L395.204,534.625C395.204,535.453 394.532,536.125 393.704,536.125L387.5,536.125C386.672,536.125 386,535.453 386,534.625L386,529.5C386,528.672 386.672,528 387.5,528L393.704,528C394.532,528 395.204,528.672 395.204,529.5Z" style="fill:rgb(21,69,176);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,798.408,1072.25)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">78</text>
+    </g>
+    <g transform="matrix(2,0,0,2,764,1098.5)">
+        <text x="-28.02px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Bicycle</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M387.77,540.943L387.77,548.182C387.77,548.427 387.572,548.625 387.328,548.625L386.443,548.625C386.198,548.625 386,548.427 386,548.182L386,540.943C386,540.698 386.198,540.5 386.443,540.5L387.328,540.5C387.572,540.5 387.77,540.698 387.77,540.943Z" style="fill:rgb(38,150,77);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,783.54,1097.25)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">15</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M895,419.5L895,559.5C895,560.328 894.328,561 893.5,561L598.5,561C597.672,561 597,560.328 597,559.5L597,419.5C597,418.672 597.672,418 598.5,418L893.5,418C894.328,418 895,418.672 895,419.5Z" style="fill:rgb(255,254,245);stroke:rgb(228,223,170);stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1210,866)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:13px;fill:rgb(16,41,87);">Economic W<tspan x="77.778px 85.719px " y="0px 0px ">or</tspan>k vs. Parasitic W<tspan x="193.159px 201.1px " y="0px 0px ">or</tspan>k</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1210,890)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:rgb(20,35,75);">Share of energy used to move the person vs. the vehicle</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1338,926)">
+        <text x="-34.227px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Car (ICE)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M684.08,456.5L684.08,464.5C684.08,465.328 683.408,466 682.58,466L675.5,466C674.672,466 674,465.328 674,464.5L674,456.5C674,455.672 674.672,455 675.5,455L682.58,455C683.408,455 684.08,455.672 684.08,456.5Z" style="fill:rgb(48,150,76);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M884,456.5L884,464.5C884,465.328 883.328,466 882.5,466L685.58,466C684.752,466 684.08,465.328 684.08,464.5L684.08,456.5C684.08,455.672 684.752,455 685.58,455L882.5,455C883.328,455 884,455.672 884,456.5Z" style="fill:rgb(239,112,45);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1374.16,926)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:7px;fill:white;">4.8% / 95.2%</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1338,954)">
+        <text x="-31.563px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Car (EV)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M684.08,470.5L684.08,478.5C684.08,479.328 683.408,480 682.58,480L675.5,480C674.672,480 674,479.328 674,478.5L674,470.5C674,469.672 674.672,469 675.5,469L682.58,469C683.408,469 684.08,469.672 684.08,470.5Z" style="fill:rgb(48,150,76);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M884,470.5L884,478.5C884,479.328 883.328,480 882.5,480L685.58,480C684.752,480 684.08,479.328 684.08,478.5L684.08,470.5C684.08,469.672 684.752,469 685.58,469L882.5,469C883.328,469 884,469.672 884,470.5Z" style="fill:rgb(239,112,45);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1374.16,954)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:7px;fill:white;">4.8% / 95.2%</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1338,982)">
+        <text x="-32.449px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">City Bus</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M688.07,484.5L688.07,492.5C688.07,493.328 687.398,494 686.57,494L675.5,494C674.672,494 674,493.328 674,492.5L674,484.5C674,483.672 674.672,483 675.5,483L686.57,483C687.398,483 688.07,483.672 688.07,484.5Z" style="fill:rgb(48,150,76);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M884,484.5L884,492.5C884,493.328 883.328,494 882.5,494L689.57,494C688.742,494 688.07,493.328 688.07,492.5L688.07,484.5C688.07,483.672 688.742,483 689.57,483L882.5,483C883.328,483 884,483.672 884,484.5Z" style="fill:rgb(239,112,45);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1382.14,982)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:7px;fill:white;">6.7% / 93.3%</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1338,1010)">
+        <text x="-36.441px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Light Rail</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M683.03,498.5L683.03,506.5C683.03,507.328 682.358,508 681.53,508L675.5,508C674.672,508 674,507.328 674,506.5L674,498.5C674,497.672 674.672,497 675.5,497L681.53,497C682.358,497 683.03,497.672 683.03,498.5Z" style="fill:rgb(48,150,76);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M884,498.5L884,506.5C884,507.328 883.328,508 882.5,508L684.53,508C683.702,508 683.03,507.328 683.03,506.5L683.03,498.5C683.03,497.672 683.702,497 684.53,497L882.5,497C883.328,497 884,497.672 884,498.5Z" style="fill:rgb(239,112,45);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1372.06,1010)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:7px;fill:white;">4.3% / 95.7%</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1338,1038)">
+        <text x="-56.898px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Commuter Rail</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M677.57,511.892L677.57,521.108C677.57,521.6 677.17,522 676.678,522L674.893,522C674.4,522 674,521.6 674,521.108L674,511.892C674,511.4 674.4,511 674.893,511L676.678,511C677.17,511 677.57,511.4 677.57,511.892Z" style="fill:rgb(48,150,76);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M884,512.5L884,520.5C884,521.328 883.328,522 882.5,522L679.07,522C678.242,522 677.57,521.328 677.57,520.5L677.57,512.5C677.57,511.672 678.242,511 679.07,511L882.5,511C883.328,511 884,511.672 884,512.5Z" style="fill:rgb(239,112,45);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1361.14,1038)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:7px;fill:white;">1.7% / 98.3%</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1338,1066)">
+        <text x="-47.559px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">JPods (PRT)</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M729.86,526.5L729.86,534.5C729.86,535.328 729.188,536 728.36,536L675.5,536C674.672,536 674,535.328 674,534.5L674,526.5C674,525.672 674.672,525 675.5,525L728.36,525C729.188,525 729.86,525.672 729.86,526.5Z" style="fill:rgb(48,150,76);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M884,526.5L884,534.5C884,535.328 883.328,536 882.5,536L731.36,536C730.532,536 729.86,535.328 729.86,534.5L729.86,526.5C729.86,525.672 730.532,525 731.36,525L882.5,525C883.328,525 884,525.672 884,526.5Z" style="fill:rgb(239,112,45);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1465.72,1066)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:7px;fill:white;">26.6% / 73.4%</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1338,1094)">
+        <text x="-28.02px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:8px;fill:rgb(20,35,75);">Bicycle</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M849.56,540.5L849.56,548.5C849.56,549.328 848.888,550 848.06,550L675.5,550C674.672,550 674,549.328 674,548.5L674,540.5C674,539.672 674.672,539 675.5,539L848.06,539C848.888,539 849.56,539.672 849.56,540.5Z" style="fill:rgb(48,150,76);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M884,540.5L884,548.5C884,549.328 883.328,550 882.5,550L851.06,550C850.232,550 849.56,549.328 849.56,548.5L849.56,540.5C849.56,539.672 850.232,539 851.06,539L882.5,539C883.328,539 884,539.672 884,540.5Z" style="fill:rgb(239,112,45);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,1480,1094)">
+        <text x="0px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:7px;fill:white;">83.6% / 16.4%</text>
+    </g>
+    <g transform="matrix(2,0,0,2,0,0)">
+        <path d="M900,565.5L900,598.5C900,599.328 899.328,600 898.5,600L1.5,600C0.672,600 0,599.328 0,598.5L0,565.5C0,564.672 0.672,564 1.5,564L898.5,564C899.328,564 900,564.672 900,565.5Z" style="fill:rgb(7,54,108);"/>
+    </g>
+    <g transform="matrix(2,0,0,2,20,1156)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:white;">The same destination. V<tspan x="85.832px 90.281px " y="0px 0px ">er</tspan>y dif<tspan x="107.477px 109.699px " y="0px 0px ">fe</tspan>rent amounts of machinery<tspan x="208.27px " y="0px ">.</tspan></text>
+    </g>
+    <g transform="matrix(2,0,0,2,20,1180)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8px;fill:white;">T<tspan x="4.594px 7.258px " y="0px 0px ">ra</tspan>nsit must be evaluated using actual ridership, not seat capacity<tspan x="233.465px " y="0px ">.</tspan></text>
+    </g>
+    <g transform="matrix(2,0,0,2,900,1170)">
+        <text x="-158.408px" y="0px" style="font-family:'Helvetica-Bold', 'Helvetica';font-weight:700;font-size:17px;fill:rgb(255,223,84);">Learn more at www<tspan x="-2.212px 2.511px " y="0px 0px ">.J</tspan>Pods.com/metrics</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1780,1156)">
+        <text x="-215.833px" y="0px" style="font-family:'Helvetica';font-size:6.5px;fill:white;">Sources: FT<tspan x="-180.915px -176.935px -175.129px " y="0px 0px 0px ">A N</tspan>ational <tspan x="-149.589px -145.856px -143.692px " y="0px 0px 0px ">Tra</tspan>nsit Database (2024), MBT<tspan x="-62.883px -58.903px -57.097px " y="0px 0px 0px ">A (</tspan>2024), <tspan x="-35.052px -30.716px -26.381px -22.401px -20.595px " y="0px 0px 0px 0px 0px ">AAA (</tspan>2024).</text>
+    </g>
+    <g transform="matrix(2,0,0,2,1780,1178)">
+        <text x="-237.015px" y="0px" style="font-family:'Helvetica';font-size:6.5px;fill:white;">See www<tspan x="-209.917px -208.111px " y="0px 0px ">.J</tspan>Pods.com/metrics for detailed data, calculations, and additional modes.</text>
+    </g>
+    <defs>
+        <image id="_Image1" width="134px" height="60px" xlink:href="data:image/jpeg;base64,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"/>
+        <image id="_Image2" width="125px" height="60px" xlink:href="data:image/jpeg;base64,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"/>
+        <image id="_Image3" width="127px" height="60px" xlink:href="data:image/jpeg;base64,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"/>
+        <image id="_Image4" width="127px" height="60px" xlink:href="data:image/jpeg;base64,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"/>
+        <image id="_Image5" width="119px" height="60px" xlink:href="data:image/jpeg;base64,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"/>
+        <image id="_Image6" width="119px" height="60px" xlink:href="data:image/jpeg;base64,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"/>
+        <image id="_Image7" width="129px" height="73px" xlink:href="data:image/png;base64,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"/>
+    </defs>
+</svg>

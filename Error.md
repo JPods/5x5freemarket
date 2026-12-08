@@ -43,3 +43,13 @@ with the corrected SVG the same day.
 | # | What the picture says | What the page calculates | Size |
 |---|---|---|---|
 | 1 | Table words are under 14 px when shown in the page column | The standard is 14 px at shown size | hard to read; the page's own table below carries the same figures |
+
+## Environment page pictures (`country/projects/images/`), added 2026-12-07
+
+| # | Picture | What it says | What the calculation gives | Size |
+|---|---|---|---|---|
+| 1 | `jpods-solar-energy-flow.jpg` | Useful passenger 13.34%, vehicle mass 23.37% of captured energy | Split by mass (200 lb of 751 lb, 26.6%), transport's 37.5% gives about 10.0% and 27.5%. The picture's own box below uses the mass split (20.8 and 57.2 Wh a mile) | the two parts of one picture disagree |
+| 2 | `jpods-solar-energy-flow.jpg` | Energy self-reliance ratio 2.40x | 2.40 is energy after delivery losses (5.86 MWh) over demand (2.44); captured over demand is 2.67 | which ratio is meant should be stated |
+| 3 | `energy-flow-car-bus-rail.svg` | Useful energy 3% of primary energy | A gasoline car's payload share is 4.76% (PER picture): 15% x 4.76% = 0.7%. 3% fits a bus or rail payload share near 20% | "Illustrative" on the picture; one figure for three modes |
+| 4 | `energy-flow-car-bus-rail.svg` | Refining: crude oil into diesel fuel | The picture shows a car, which uses gasoline | wording |
+| 5 | Page text | Cars 1,381 Wh a mile | That is a vehicle-mile (24.4 mpg). The PER picture gives 1,032 Wh a passenger-mile. Both are right; the page names which | wording |
