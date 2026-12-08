@@ -16,6 +16,12 @@ Podcar networks have the added environmental benefits of being:
 * Durable in floods  
 * Some, such as JPods, are solar-powered answering the calls to action by the last 10 Presidents to end foreign oil addiction. See Background below.
 
+The environmental standard is section 1.5 of the example franchise agreement: [Example franchise agreement (PDF)](../country/sources/5X5Standard_Franchise_MS-2024-04-12.pdf).
+
+---
+
+The data behind the standard. Open any section.
+
 ## Parasitic Energy Ratio
 
 An approximate, but easy to calculate environmental metric is Parasitic Energy Ratio.
@@ -27,6 +33,12 @@ Parasitic Energy Ratio (PER) is Moving Mass divided by Payload  Mass times Trip 
 ![Energy to move a 200 lb person by gasoline car, electric car, JPods and bicycle: in a car about 1% of the fuel's energy moves the person; in JPods 26.63% of wheel energy moves the person, on a bicycle 83.33%](../../country/projects/images/energy-to-move-a-person.jpg)
 
 ![Energy flow to move one passenger-mile by car, bus and commuter rail: of the primary energy, about 3% moves the passenger; the rest goes to extraction, refining, distribution, engine heat, drivetrain and the vehicle's own mass](../../country/projects/images/energy-flow-car-bus-rail.svg)
+
+## A solar budget
+
+A city that balances its transport and manufacturing within its renewable energy supply does not import its energy and does not spend the resources of those who follow. The package measures the budget before it is committed.
+
+![JPods solar energy capture and use for one route mile a day in Tulsa, illustrative: 6.51 MWh captured, 2.44 MWh for transport, 3.42 MWh surplus for storage, data centers and microgrids](../../country/projects/images/jpods-solar-energy-flow.jpg)
 
 ## NASA
 
@@ -88,12 +100,6 @@ Climate Change is highly correlated with vehicle miles travel as noted by NASA. 
 
 The burden of proof of no harm belongs on the source of harm, not on those trying to address the harm. The same rule governs safety: see [Safety data](safety.html).
 
-## A solar budget
-
-A city that balances its transport and manufacturing within its renewable energy supply does not import its energy and does not spend the resources of those who follow. The package measures the budget before it is committed.
-
-![JPods solar energy capture and use for one route mile a day in Tulsa, illustrative: 6.51 MWh captured, 2.44 MWh for transport, 3.42 MWh surplus for storage, data centers and microgrids](../../country/projects/images/jpods-solar-energy-flow.jpg)
-
 ## Restore what is used
 
 After any work that opens a Public Way, the innovator restores it to as good a condition as formerly existed. A removal and restoration bond stands behind that duty for the life of the network: see [Rights of Way](rights-of-way.html) and [Reciprocal financial accountability](bonds.html).
@@ -110,7 +116,3 @@ After any work that opens a Public Way, the innovator restores it to as good a c
 | [2.1.2](CY-2.1.html#CY-2.1.2) | Define the fivefold efficiency and safety acceptance criteria |
 | [4.2.3](CY-4.2.html#CY-4.2.3) | Verify restoration of the rights of way and compliance |
 | [4.2.4](CY-4.2.html#CY-4.2.4) | Demonstrate operating performance: revenue, reliability, energy and safety records |
-
-## Source
-
-The environmental standard is section 1.5 of the example franchise agreement: [Example franchise agreement (PDF)](../country/sources/5X5Standard_Franchise_MS-2024-04-12.pdf).

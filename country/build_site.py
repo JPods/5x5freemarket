@@ -124,14 +124,23 @@ def md_list(lines):
 
 def markdown(text, base):
     """Headings, paragraphs, tables, lists and pictures. `base` is the folder the note is in:
-    a picture's path is given from the page, not from the note. Returns (h1 text, html)."""
+    a picture's path is given from the page, not from the note. Returns (h1 text, html).
+    A line of --- folds what follows: each ## section below it opens when the reader asks,
+    so the top of the page stays short and the evidence stays on the page."""
     out, h1, blocks = [], '', re.split(r'\n\s*\n', text.strip())
+    folded = opened = False
     for block in blocks:
         lines = block.split('\n')
         first = lines[0]
         m = re.match(r'(#+) (.*)', first)
         img = re.match(r'!\[([^\]]*)\]\(([^)]+)\)$', block.strip())
-        if m:
+        if re.fullmatch(r'\s*([-*_])(\s*\1){2,}\s*', block):
+            folded = True
+            out.append('<hr>')
+        elif m and folded and len(m.group(1)) == 2:
+            out.append(('</details>' if opened else '') + f'<details class="fold"><summary>{inline(m.group(2))}</summary>')
+            opened = True
+        elif m:
             level = len(m.group(1))
             if level == 1:
                 h1 = m.group(2)
@@ -148,6 +157,8 @@ def markdown(text, base):
             out.append(md_list(lines))
         else:
             out.append('<p>' + inline(' '.join(l.strip() for l in lines)) + '</p>')
+    if opened:
+        out.append('</details>')
     return h1, '\n'.join(out)
 
 
