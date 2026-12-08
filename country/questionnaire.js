@@ -16,31 +16,44 @@
     return e;
   }
 
+  // A grid, one row a question. The key questions (core in data-sources.json) show; the rest fold under More details.
+  // The lookup and the AI draft fill both, so the fold's summary says how many of its rows are filled.
   function drawFacts() {
-    const box = $('facts');
-    box.textContent = '';
-    let sector = '';
-    DATA.questions.forEach(q => {
-      if (q.sector !== sector) { sector = q.sector; box.append(el('h3', {}, [sector])); }
-      const a = state.answers[q.id] || {};
-      const input = (field, label, cls) => {
-        const i = el('input', { 'aria-label': q.text + ': ' + label, placeholder: label, class: cls });
-        i.value = a[field] || '';
-        i.addEventListener('input', () => {
-          state.answers[q.id] = Object.assign(state.answers[q.id] || {}, { [field]: i.value });
-          changed();
-        });
-        return i;
-      };
-      const hints = q.sources.map(id => sourceById[id]).map(s => s.url ? el('a', { href: s.url, target: '_blank', rel: 'noopener' }, [s.name]) : s.name);
-      const hint = el('small', {}, hints.length ? ['Look it up: '] : []);
-      hints.forEach((h, n) => { if (n) hint.append(' · '); hint.append(h); });
-      box.append(el('div', { class: 'fact' }, [
-        el('strong', {}, [q.text + (q.unit ? ' (' + q.unit + ')' : '')]),
-        el('div', { class: 'factrow' }, [input('value', 'Figure', 'v'), input('year', 'Year', 'y'), input('source', 'Where it comes from: name or web address', 's')]),
-        hint
-      ]));
-    });
+    const grid = (box, list) => {
+      box.textContent = '';
+      box.append(el('tr', {}, ['Question', 'Figure', 'Year', 'Where it comes from'].map(h => el('th', {}, [h]))));
+      let sector = '';
+      list.forEach(q => {
+        if (q.sector !== sector) { sector = q.sector; box.append(el('tr', { class: 'sector' }, [el('th', { colspan: '4' }, [sector])])); }
+        const a = state.answers[q.id] || {};
+        const input = (field, label) => {
+          const i = el('input', { 'aria-label': q.text + ': ' + label, placeholder: field === 'source' && q.sources.length ? sourceById[q.sources[0]].name : '' });
+          i.value = a[field] || '';
+          i.addEventListener('input', () => {
+            state.answers[q.id] = Object.assign(state.answers[q.id] || {}, { [field]: i.value });
+            changed();
+          });
+          return i;
+        };
+        const ask = el('td', {}, [q.text]);
+        if (q.unit) ask.append(' ', el('span', { class: 'unit' }, [q.unit]));
+        const look = q.sources.map(id => sourceById[id]).filter(s => s.url);
+        if (look.length) ask.append(' ', el('a', { href: look[0].url, target: '_blank', rel: 'noopener', class: 'look',
+          title: 'Look it up: ' + q.sources.map(id => sourceById[id].name).join(' · ') }, ['look it up']));
+        box.append(el('tr', {}, [ask, el('td', { class: 'v' }, [input('value', 'Figure')]), el('td', { class: 'y' }, [input('year', 'Year')]),
+                                 el('td', { class: 's' }, [input('source', 'Where it comes from')])]));
+      });
+    };
+    const more = DATA.questions.filter(q => !q.core);
+    grid($('facts'), DATA.questions.filter(q => q.core));
+    grid($('factsmore'), more);
+    $('moredetails').hidden = !more.length;
+    countMore();
+  }
+
+  function countMore() {
+    const more = DATA.questions.filter(q => !q.core);
+    $('moredetails').querySelector('summary').textContent = 'More details: ' + more.filter(q => (state.answers[q.id] || {}).value).length + ' of ' + more.length + ' filled';
   }
 
   function drawSources() {
@@ -111,7 +124,7 @@
     DATA.place.forEach(p => { state.place[p.id] = $(p.id).value; });
     state.who = $('who').value; state.sliver = $('sliver').value; state.ret = $('return').value;
     localStorage.setItem(KEY, JSON.stringify(state));
-    results();
+    countMore(); results();
   }
 
   function show() {

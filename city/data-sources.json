@@ -226,7 +226,8 @@
    "sources": [
     "personalize",
     "acs"
-   ]
+   ],
+   "core": true
   },
   {
    "id": "households",
@@ -255,7 +256,8 @@
    "sector": "Issues",
    "sources": [
     "acs"
-   ]
+   ],
+   "core": true
   },
   {
    "id": "car_cost",
@@ -293,7 +295,8 @@
    "sources": [
     "fars",
     "meshmobility"
-   ]
+   ],
+   "core": true
   },
   {
    "id": "injured",
@@ -331,7 +334,8 @@
    "sources": [
     "budget",
     "acfr"
-   ]
+   ],
+   "core": true
   },
   {
    "id": "street_backlog",
@@ -347,7 +351,8 @@
    "text": "Who controls the public rights of way: city, county or state",
    "unit": "",
    "sector": "Financing",
-   "sources": []
+   "sources": [],
+   "core": true
   },
   {
    "id": "franchise_law",
@@ -371,7 +376,8 @@
    "sources": [
     "acfr",
     "emma"
-   ]
+   ],
+   "core": true
   },
   {
    "id": "unfunded",
@@ -400,7 +406,8 @@
    "sources": [
     "acfr",
     "govfin"
-   ]
+   ],
+   "core": true
   },
   {
    "id": "property_tax",
@@ -411,7 +418,8 @@
     "acfr",
     "assessor",
     "govfin"
-   ]
+   ],
+   "core": true
   },
   {
    "id": "tax_acre_walkable",

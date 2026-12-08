@@ -132,9 +132,21 @@ main ol li, main ul li { overflow-wrap:anywhere }
 input, select { font:inherit; padding:7px 9px; border:1px solid #b9c7c2; border-radius:6px; max-width:100% }
 .place { display:flex; flex-wrap:wrap; gap:12px 20px }
 .place label { display:grid; gap:4px; font-size:14px; font-weight:700; color:var(--muted) }
-.fact { border-top:1px solid var(--rule); padding:12px 0 }
 .factrow { display:flex; flex-wrap:wrap; gap:8px; margin:6px 0 }
-.factrow .v { width:150px } .factrow .y { width:80px } .factrow .s { flex:1 1 220px }
+.factrow .s { flex:1 1 220px }
+table.grid { min-width:640px; font-size:15px }
+.grid td, .grid th { padding:3px 6px; vertical-align:middle }
+.grid tr.sector th { background:#dfe9e5; font-size:13px; text-transform:uppercase; letter-spacing:.04em }
+.grid td:first-child { width:38% }
+.grid td.v { width:15% } .grid td.y { width:16% } .grid td.s { width:31% }
+.grid input { width:100%; box-sizing:border-box; padding:4px 6px; border-color:#dbe3e0; border-radius:3px }
+.grid input:focus { border-color:#08744e; outline:none; background:#f7fbf9 }
+.grid .unit { color:var(--muted); font-size:13px }
+.grid .unit::before { content:"(" } .grid .unit::after { content:")" }
+.grid .look { font-size:13px; white-space:nowrap }
+details.more { margin:10px 0; border:1px solid #dbe3e0; border-radius:8px; padding:8px 12px }
+details.more > summary { cursor:pointer; font-weight:700; color:#075d42 }
+details.more[open] > summary { margin-bottom:8px }
 .filebutton { border:1px solid #08744e; border-radius:6px; padding:8px 14px; color:#075d42; cursor:pointer }
 .filebutton input { display:none }
 

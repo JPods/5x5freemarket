@@ -299,14 +299,16 @@ def questionnaire(site, data):
 <div class="buttons"><button type="button" id="save">Save my form</button> <label class="filebutton">Open a saved form <input type="file" id="load" accept=".json"></label> <button type="button" id="clear">Clear this form</button></div></section>
 <section><h2>1. The place</h2>
 <div class="place">{place}<label>Your name and office (optional) <input id="who"></label></div>{lookup}</section>
-<section><h2>2. What you already know</h2><p>{esc(q['facts_text'])}</p><div id="facts"></div></section>
-<section><h2>3. Your own sources: web addresses or documents</h2><p>{esc(q['new_sources_text'])}</p><div id="newsources"></div><button type="button" id="addsource">Add a source</button></section>
-<section><h2>4. {esc(q['fund_heading'])}</h2><p>{esc(q['fund_text'])}</p>
+<section><h2>2. What you already know</h2><p>{esc(q['facts_text'])}</p>
+<div class="scroll"><table class="grid" id="facts"></table></div>
+<details class="more" id="moredetails"><summary>More details</summary><div class="scroll"><table class="grid" id="factsmore"></table></div></details>
+<details class="more"><summary>Your own sources: web addresses or documents</summary><p>{esc(q['new_sources_text'])}</p><div id="newsources"></div><button type="button" id="addsource">Add a source</button></details></section>
+<section><h2>3. {esc(q['fund_heading'])}</h2><p>{esc(q['fund_text'])}</p>
 <div class="place"><label>Sliver saved each year, % <input id="sliver" inputmode="decimal"></label><label>Yearly return, % <input id="return" inputmode="decimal"></label></div>
 <p id="fund"></p></section>
-<section><h2>5. Your prompt</h2><p>{esc(q['prompt_text'])}</p>
+<section><h2>4. Your prompt</h2><p>{esc(q['prompt_text'])}</p>
 <pre id="prompt"></pre><div class="buttons"><button type="button" id="copy">Copy AI prompt</button></div></section>
-<section id="sources"><h2>Data sources</h2><p>{esc(q['sources_text'])}</p>{table}</section>
+<details class="more" id="sources"><summary>The data sources</summary><p>{esc(q['sources_text'])}</p>{table}</details>
 <script>const DATA = {payload};</script>
 <script src="questionnaire.js"></script>'''
     return shell(site, q['heading'], body)

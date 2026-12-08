@@ -494,7 +494,8 @@
     "nso",
     "africapolis"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "core": true
   },
   {
    "id": "currency",
@@ -504,7 +505,8 @@
     "CP-1.1"
    ],
    "sources": [],
-   "sector": "Issues"
+   "sector": "Issues",
+   "core": true
   },
   {
    "id": "household_income",
@@ -520,7 +522,8 @@
     "lsms",
     "wb-pip"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "core": true
   },
   {
    "id": "daily_wage",
@@ -602,7 +605,8 @@
     "who-roads",
     "gbd"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "core": true
   },
   {
    "id": "petrol_price",
@@ -630,7 +634,8 @@
     "petrol",
     "nso"
    ],
-   "sector": "Issues"
+   "sector": "Issues",
+   "core": true
   },
   {
    "id": "electricity_access",
@@ -808,7 +813,8 @@
     "faostat",
     "nso"
    ],
-   "sector": "Wealth"
+   "sector": "Wealth",
+   "core": true
   },
   {
    "id": "exports_mining",
@@ -822,7 +828,8 @@
     "comtrade",
     "eiti"
    ],
-   "sector": "Wealth"
+   "sector": "Wealth",
+   "core": true
   },
   {
    "id": "exports_oil_gas",
@@ -836,7 +843,8 @@
     "comtrade",
     "eiti"
    ],
-   "sector": "Wealth"
+   "sector": "Wealth",
+   "core": true
   },
   {
    "id": "exports_other",
@@ -850,7 +858,8 @@
     "comtrade",
     "wb-data"
    ],
-   "sector": "Wealth"
+   "sector": "Wealth",
+   "core": true
   },
   {
    "id": "resources_unused",
