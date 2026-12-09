@@ -1,0 +1,53 @@
+{
+  "title": "Tulsa County: the land and what it earns or loses",
+  "place": "us/ok/tulsa",
+  "year": 2025,
+  "source": "Bill James, RoadCostsTaxesGraphLosses_Tulsa.xlsx, July 2025, after the Urban3 / Strong Towns value-per-acre pattern",
+  "kind": "estimate",
+  "note": "Acres: Bill James 2025; undeveloped is the land in farms (USDA 2022), taken out of car-centric. Taxes and costs per acre are estimates, to be replaced by the assessor's and the budgets' figures.",
+  "rows": [
+    {
+      "name": "Walkable commercial",
+      "walk_score": 75,
+      "acres": 2500,
+      "tax_per_acre": 175500,
+      "cost_per_acre": 15000,
+      "color": "#1a9850"
+    },
+    {
+      "name": "Walkable recreational",
+      "walk_score": 60,
+      "acres": 10500,
+      "tax_per_acre": 150,
+      "cost_per_acre": 3500,
+      "color": "#e0a100"
+    },
+    {
+      "name": "Car-centric",
+      "walk_score": 35,
+      "acres": 255012,
+      "tax_per_acre": 4000,
+      "cost_per_acre": 6500,
+      "color": "#d73027"
+    },
+    {
+      "name": "Undeveloped",
+      "walk_score": null,
+      "acres": 96788,
+      "acres_source": "USDA Census of Agriculture 2022, Tulsa County: land in farms",
+      "tax_per_acre": 15,
+      "cost_per_acre": 40,
+      "color": "#b8ad8a",
+      "kind": "estimate"
+    }
+  ],
+  "compare": {
+    "label": "Walkable urban places in the 35 largest US metros",
+    "land_pct": 1.2,
+    "gdp_pct": 19.1,
+    "source": "Smart Growth America and George Washington University, Foot Traffic Ahead 2023; World Economic Forum, March 2023",
+    "url": "https://www.weforum.org/stories/2023/03/why-walkable-urban-areas-are-america-s-efficient-economic-engines/",
+    "kind": "measured"
+  },
+  "place_name": "Tulsa County"
+}
