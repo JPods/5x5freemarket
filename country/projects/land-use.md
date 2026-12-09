@@ -211,9 +211,10 @@ taxes, but cost about $638 million a year more than they pay. Each acre is a sma
 year, but there are 255,012 of them. The farms, 27% of the land [19], pay little and cost little. Net tax
 is the property and sales tax an acre pays less what it costs to serve: streets, pipes, police, fire.
 
-These figures are a guess. The people paid to decide how land is used and taxed should keep them,
-and do not. A guess is at least an attempt; if it is wrong, the pushback is the reason to publish
-better figures.
+These are the figures we think every government should report to its citizens: what each acre pays
+in taxes and what it costs to serve. Most do not. This report can only guess at them from the best
+sources it can find; a city's own data should replace them. A guess is at least an attempt; if it is
+wrong, the pushback is the reason to publish better figures.
 
 It is the national pattern. Walkable places are 1.2% of the land of the 35 largest metropolitan
 areas of the United States and make 19.1% of the nation's GDP [15]. Their rents and prices are 35
