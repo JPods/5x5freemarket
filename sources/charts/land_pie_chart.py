@@ -12,10 +12,10 @@ with acres x net per acre under it. Estimates are dashed.
 import json, math, sys
 from xml.sax.saxutils import escape
 
-W, H = 1200, 660
-CX, CY, R = 225, 340, 190
-PULL = 40                       # how far the walkable slices stand out of the pie
-LEAD_X = 525                    # where the leaders meet the rows
+W, H = 1200, 560
+CX, CY, R = 185, 290, 133   # R cut 30% to print on one page (Bill 12-09)
+PULL = 28                       # how far the walkable slices stand out of the pie
+LEAD_X = 400                    # where the leaders meet the rows
 ZERO_X, NEG_W, POS_W = 965, 225, 150
 
 
@@ -69,12 +69,12 @@ def main(src, dst):
         anchors.append(pt(la, R + 4, dx, dy))
     # rows on the right, ordered top to bottom by where their leaders leave the pie
     order = sorted(range(len(rows)), key=lambda i: anchors[i][1])
-    top = 140
-    gap = 92
+    top = 130
+    gap = 78
     s.append(f'<text x="{ZERO_X}" y="{top - 52}" class="h" text-anchor="middle">Taxes less cost to serve, a year</text>')
     s.append(f'<text x="{ZERO_X - 10}" y="{top - 32}" class="s" text-anchor="end">◀ loss</text>')
     s.append(f'<text x="{ZERO_X + 10}" y="{top - 32}" class="s">gain ▶</text>')
-    s.append(f'<text x="{CX}" y="{top - 52}" class="h" text-anchor="middle">The land: {tot:,} acres</text>')
+    s.append(f'<text x="{CX}" y="{CY - R - 18}" class="h" text-anchor="middle">The land: {tot:,} acres</text>')
     s.insert(3, f'<text x="20" y="40" class="t">{escape(d["title"])}</text>')
     s.insert(4, f'<text x="20" y="64" class="s">{escape(d["source"])}</text>')
     for k, i in enumerate(order):
