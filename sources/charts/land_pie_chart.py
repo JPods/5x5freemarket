@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Draw the land pie with the money grafted out to the right (readme 126: geometry from the data).
 
-    python3 land_pie_chart.py tulsa-land-pie.json out.svg
+    python3 land_pie_chart.py tulsa-land-tax.json out.svg
 
 Bill, 2026-12-09: "a right facing PacMan sideway facing pie chart of walkable, recreational, car-centric,
 undeveloped, with the income/losses grafted out to the right." The pie is the land, 360 degrees = all the

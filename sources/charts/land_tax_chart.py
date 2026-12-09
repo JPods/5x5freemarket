@@ -88,7 +88,7 @@ def main(src, dst):
     for i, r in enumerate(rows):
         s.append(f'<rect x="{NAME_X}" y="{y + 5}" width="16" height="16" fill="{r["color"]}"/>')
         s.append(f'<text x="{NAME_X + 24}" y="{y + 19}" class="n">{escape(r["name"])}</text>')
-        s.append(f'<text x="{NAME_X + 24}" y="{y + 40}" class="s">Walk Score {r["walk_score"]} · {acres[i]:,} acres</text>')
+        s.append(f'<text x="{NAME_X + 24}" y="{y + 40}" class="s">{f'Walk Score {r["walk_score"]} · ' if r.get('walk_score') else ''}{acres[i]:,} acres</text>')
         s += share_bar(SHARE_X[0], y, land_pct[i], r['color'], '', f'{land_pct[i]:.1f}%')
         s += share_bar(SHARE_X[1], y, tax_pct[i], r['color'], est, f'{tax_pct[i]:.1f}%')
         s += net_bar(y, net[i], f'{acres[i]:,} acres × {money(net[i] // acres[i])} an acre')

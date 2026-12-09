@@ -1,10 +1,10 @@
 {
-  "title": "Tulsa County: land and the taxes it pays",
+  "title": "Tulsa County: the land and what it earns or loses",
   "place": "us/ok/tulsa",
   "year": 2025,
   "source": "Bill James, RoadCostsTaxesGraphLosses_Tulsa.xlsx, July 2025, after the Urban3 / Strong Towns value-per-acre pattern",
   "kind": "estimate",
-  "note": "Acres are the split of Tulsa County by kind of place. Taxes and service costs per acre are estimates; a city's own assessor and budget should replace them.",
+  "note": "Acres: Bill James 2025; undeveloped is the land in farms (USDA 2022), taken out of car-centric. Taxes and costs per acre are estimates, to be replaced by the assessor's and the budgets' figures.",
   "rows": [
     {
       "name": "Walkable commercial",
@@ -25,10 +25,20 @@
     {
       "name": "Car-centric",
       "walk_score": 35,
-      "acres": 351800,
+      "acres": 255012,
       "tax_per_acre": 4000,
       "cost_per_acre": 6500,
       "color": "#d73027"
+    },
+    {
+      "name": "Undeveloped",
+      "walk_score": null,
+      "acres": 96788,
+      "acres_source": "USDA Census of Agriculture 2022, Tulsa County: land in farms",
+      "tax_per_acre": 15,
+      "cost_per_acre": 40,
+      "color": "#b8ad8a",
+      "kind": "estimate"
     }
   ],
   "compare": {

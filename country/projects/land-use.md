@@ -203,18 +203,17 @@ Many cities have not yet given this land to cars. The choice is still open. The
 
 ### Tulsa: the land and the taxes it pays
 
-![Tulsa County: 0.7% of the land pays 24% of the taxes; the car-centric 96% loses $880 million a year. One row for each kind of place: share of the land, share of the taxes, taxes less cost to serve](images/tulsa-land-tax.svg)
+![Tulsa County: a pie of the land, with each kind of place's taxes less its cost to serve, a year, drawn out to the right. Walkable commercial, 0.7% of the land, gains $401 million; car-centric, 69.9%, loses $638 million; undeveloped, 26.5%, loses $2 million; the county loses $274 million](images/tulsa-land-pie.svg)
 
-Walkable commercial areas are 0.7% of Tulsa County, Oklahoma, and pay 24% of its taxes: about $401
-million a year more than they cost to serve. Car-centric areas are 96% of the land, pay 76% of the
-taxes and take 97% of the cost: about $880 million a year more than they pay. Each acre is a small
-loss, $2,500 a year, but there are 351,800 of them. Net tax is the property and sales tax an acre
-pays less what it costs to serve: streets, pipes, police, fire.
+Walkable commercial areas are 0.7% of Tulsa County, Oklahoma, and pay 30% of its taxes: about $401
+million a year more than they cost to serve. Car-centric areas are 70% of the land and pay 70% of the
+taxes, but cost about $638 million a year more than they pay. Each acre is a small loss, $2,500 a
+year, but there are 255,012 of them. The farms, 27% of the land [19], pay little and cost little. Net tax
+is the property and sales tax an acre pays less what it costs to serve: streets, pipes, police, fire.
 
-Strong Towns shows how a city can do this arithmetic itself: divide each parcel's value and tax by its
-acres [16], and set the cost of keeping the streets and pipes against the taxes that pay for them
-[17, 18]. In Lafayette, Louisiana, the streets and pipes would cost $32 billion to replace; all the
-property they serve is worth $16 billion [17].
+These figures are a guess. The people paid to decide how land is used and taxed should keep them,
+and do not. A guess is at least an attempt; if it is wrong, the pushback is the reason to publish
+better figures.
 
 It is the national pattern. Walkable places are 1.2% of the land of the 35 largest metropolitan
 areas of the United States and make 19.1% of the nation's GDP [15]. Their rents and prices are 35
@@ -224,11 +223,12 @@ to 45% higher, because there are so few of them: zoning makes most of them illeg
 |---|---|---|---|---|---|---|---|
 | Walkable commercial | 75 | 2,500 | 0.7% | $175,500 | $15,000 | +$160,500 | +$401 million |
 | Walkable recreational | 60 | 10,500 | 2.9% | $150 | $3,500 | −$3,350 | −$35 million |
-| Car-centric | 35 | 351,800 | 96.4% | $4,000 | $6,500 | −$2,500 | −$880 million |
-| All | | 364,800 | | | | | −$513 million |
+| Car-centric | 35 | 255,012 | 69.9% | $4,000 | $6,500 | −$2,500 | −$638 million |
+| Undeveloped (farms) | | 96,788 | 26.5% | $15 | $40 | −$25 | −$2 million |
+| All | | 364,800 | | | | | −$274 million |
 
 The taxes and costs per acre are estimates, not the assessor's figures [14]. The chart is drawn from
-`sources/charts/tulsa-land-tax.json` by `sources/charts/land_tax_chart.py`: a place's own figures in
+`sources/charts/tulsa-land-tax.json` by `sources/charts/land_pie_chart.py`: a place's own figures in
 the same form draw its own chart.
 
 ## To check
@@ -243,7 +243,7 @@ the same form draw its own chart.
 - The list of car speeds in 50 cities is from the JPods library page Faster, which says its source was moved. The source and the year are to be found again.
 - The motorcycle is counted at 30 km/h and the car at 48 km/h. In a city of motorcycles the speeds are to be measured locally.
 - The Boston and New York figures are taken from the two pictures, which list their sources. They have not been checked against those sources.
-- The Tulsa taxes and costs per acre are estimates made in 2025 after the pattern Urban3 and Strong Towns find in American cities. The Tulsa County assessor's parcel values and the county and city budgets are to replace them. The split of the county's acres by kind of place is also to be checked.
+- The Tulsa taxes and costs per acre are estimates made in 2025 after the pattern Urban3 and Strong Towns find in American cities. The Tulsa County assessor's parcel values and the county and city budgets are to replace them. The split of the county's acres by kind of place is also to be checked. Undeveloped is the land in farms, 96,788 acres (USDA Census of Agriculture 2022), taken out of car-centric (Bill, Q107); its $15 tax and $40 cost an acre are guesses. The City of Tulsa's own value-per-acre study of 2017 is to be read for measured figures: https://www.cityoftulsa.org/media/7024/tulsavalueperacre-06-07-2017.pdf
 - The pictures of Siena, Atlanta, Milwaukee and the car and bicycle parking were made by others. Their makers, where shown, are named on the pictures.
 
 ## Sources
@@ -266,3 +266,4 @@ the same form draw its own chart.
 16. Daniel Herriges, Value Per Acre Analysis: A How-To for Beginners, Strong Towns, October 19, 2018: https://www.strongtowns.org/journal/2018/10/19/value-per-acre-analysis-a-how-to-for-beginners
 17. Charles Marohn, The Real Reason Your City Has No Money, Strong Towns, January 2017: https://www.strongtowns.org/journal/2017/1/9/the-real-reason-your-city-has-no-money
 18. Nathan Hawryluk, How to #DoTheMath for Non-Math Majors, Strong Towns, February 2021: https://www.strongtowns.org/journal/2021/2/20/how-to-dothemath-for-non-math-majors
+19. USDA, Census of Agriculture 2022, Tulsa County profile: https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Oklahoma/cp40143.pdf
