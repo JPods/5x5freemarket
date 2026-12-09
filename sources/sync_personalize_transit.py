@@ -7,7 +7,9 @@ Bill, 2026-12-08 (Q93): "should use the same data". Both sites ask the US Census
 the same figures and rounding. Personalize Transit is the source for what the Census does not give:
   - STATE_ROAD_FACTOR (road miles per person, FHWA, by state) and STATE_WALK (Walk Score, by state) go into
     city/city.json lookup.states, where Best guess uses them for road miles and Walk Score;
-  - ESTIMATE_NOTE, how the figures are to be read, goes into both questionnaires.
+  - ESTIMATE_NOTE, how the figures are to be read, goes into both questionnaires;
+  - the Canadian city table (const DB) goes into sources/known.json under ca/<province>/<city>, so Best guess
+    fills a Canadian city with the figures Personalize Transit shows.
 Change them in Personalize Transit, then run this and rebuild both sites. Python standard library only.
 """
 import json, os, re, sys
@@ -50,8 +52,32 @@ def main():
     with open(p, 'w', encoding='utf-8') as f:
         json.dump(site, f, indent=2, ensure_ascii=False)
         f.write('\n')
+    canada(src)
     missing = sorted(set(q['lookup']['states']) - set(road))
     print(f'{len(road)} road factors, {len(walk)} walk scores, the note copied.' + (f' No factor for: {", ".join(missing)}' if missing else ''))
+
+
+def canada(src):
+    import datetime
+    body = re.search(r'const DB=\{(.*?)\n\};', src, re.S).group(1)
+    body = re.sub(r'/\*.*?\*/', '', body, flags=re.S)   # the US entries are commented out
+    rows = re.findall(r'"([^"]+),([a-z]{2})":\s*\{pop:(\d+),hh:\s*(\d+),\s*carsHH:([\d.]+),roadMiles:\s*(\d+),\s*walkScore:(\d+)', body)
+    path = os.path.join(HERE, 'known.json')
+    db = json.load(open(path, encoding='utf-8'))
+    now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    src_text = 'PersonalizeTransit.com, its table of Canadian cities'
+    slug = lambda t: re.sub(r'[^a-z0-9]+', '-', t.lower()).strip('-')
+    for city, prov, pop, hh, cars, road, walk in rows:
+        place = db['places'].setdefault(f'ca/{prov}/{slug(city)}', {'name': f'{city.title()}, {prov.upper()}', 'answers': {}})
+        for qid, value in (('population', f'{int(pop):,}'), ('households', f'{int(hh):,}'), ('vehicles', cars),
+                           ('road_miles', f'{int(road):,}'), ('walk_score', walk)):
+            entries = [e for e in place['answers'].get(qid, []) if e.get('by') != 'personalize-transit']
+            place['answers'][qid] = [{'value': value, 'year': '', 'source': src_text, 'kind': 'found', 'by': 'personalize-transit', 'dt_added': now}] + entries
+    db['dt_updated'] = now
+    with open(path, 'w', encoding='utf-8') as f:
+        json.dump(db, f, indent=1, ensure_ascii=False, sort_keys=True)
+        f.write('\n')
+    print(f'{len(rows)} Canadian cities into known.json')
 
 
 if __name__ == '__main__':

@@ -189,7 +189,12 @@
   }
   function knownFill() {
     const done = { filled: [], kept: [] };
-    placeKeys().slice().reverse().forEach(key => {   // the city's own figures first, then the country's
+    const parts = placeParts(), keys = placeKeys();
+    if (parts.length === 2 && !KNOWN.places[keys[1]]) {   // "Canada, Mississauga": the city under any of the country's states
+      const k = Object.keys(KNOWN.places).find(k => k.startsWith(parts[0] + '/') && k.endsWith('/' + parts[1]) && k.split('/').length === 3);
+      if (k) keys[1] = k;
+    }
+    keys.slice().reverse().forEach(key => {   // the city's own figures first, then the country's
       const place = KNOWN.places[key];
       if (!place) return;
       Object.entries(place.a || {}).forEach(([id, [value, year, src, kind]]) => {
@@ -259,7 +264,7 @@
                  (k.kept.length ? ' and kept ' + k.kept.length + ' already there' : '') + '.';
     }
     if (!cityText) { say('Enter the city above for its own figures too.'); return; }
-    if (!st) { lookupWorld(cityText, stateText.replace(/^(the )?(usa|us|united states)$/, '')); return; }
+    if (!st) { lookupWorld(cityText, placeParts()[0] === 'ca' ? 'canada' : stateText.replace(/^(the )?(usa|us|united states)$/, '')); return; }
     const vars = [...new Set(Object.values(L.fill).flatMap(f => f.get ? [f.get] : f.ratio))];
     const url = L.url.replace('{year}', L.year).replace('{vars}', vars.join(',')).replace('{fips}', st[1].fips).replace('{key}', L.key);
     say('Asking the US Census Bureau for the places in ' + st[1].name + '…');
@@ -361,10 +366,15 @@
   // Saved and printed files are named country_state_city_yyyy_mm_dd (Bill, 2026-12-08), the same rule as PersonalizeTransit.com.
   // A US state (by code or name) makes the country "us"; any other text in that box is the country.
   // The place as [country, state, city], each a lowercase slug: the file name and the sources database key use the same rule.
+  const CA_PROV = { ab: 'Alberta', bc: 'British Columbia', mb: 'Manitoba', nb: 'New Brunswick', nl: 'Newfoundland and Labrador',
+    ns: 'Nova Scotia', nt: 'Northwest Territories', nu: 'Nunavut', on: 'Ontario', pe: 'Prince Edward Island', qc: 'Quebec',
+    sk: 'Saskatchewan', yt: 'Yukon' };
   function placeParts() {
     const p = state.place, slug = t => String(t || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
     const st = Object.entries((DATA.lookup || {}).states || {}).find(([code, s]) => slug(code) === slug(p.state) || slug(s.name) === slug(p.state));
-    return (st ? ['us', st[0], p.city] : [isoCode(p.country || p.state), '', p.city]).map(slug).filter(Boolean);
+    // A Canadian province (by code or name) makes the country "ca", as on PersonalizeTransit.com.
+    const prov = Object.entries(CA_PROV).find(([code, name]) => slug(code) === slug(p.state) || slug(name) === slug(p.state));
+    return (st ? ['us', st[0], p.city] : prov ? ['ca', prov[0], p.city] : [isoCode(p.country || p.state), '', p.city]).map(slug).filter(Boolean);
   }
   function fileName(ext) {
     const d = new Date(), date = [d.getFullYear(), String(d.getMonth() + 1).padStart(2, '0'), String(d.getDate()).padStart(2, '0')].join('_');

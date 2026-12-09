@@ -1,6 +1,6 @@
 {
  "about": "The sources database: for each place (ng, ng/lagos, us/ok/tulsa) and question, every figure we have found, newest first, each with its year and source. fetch_world.py fills countries from the World Bank; harvest.py adds returned forms. build_site.py puts the first entry of each on the page as known.js. Bill, 2026-12-08.",
- "dt_updated": "2026-12-08T22:58:59Z",
+ "dt_updated": "2026-12-09T03:02:53Z",
  "places": {
   "ad": {
    "answers": {
@@ -3001,6 +3001,996 @@
     ]
    },
    "name": "Canada"
+  },
+  "ca/ab/calgary": {
+   "answers": {
+    "households": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "518,000",
+      "year": ""
+     }
+    ],
+    "population": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1,336,000",
+      "year": ""
+     }
+    ],
+    "road_miles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "2,230",
+      "year": ""
+     }
+    ],
+    "vehicles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1.7",
+      "year": ""
+     }
+    ],
+    "walk_score": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "48",
+      "year": ""
+     }
+    ]
+   },
+   "name": "Calgary, AB"
+  },
+  "ca/ab/edmonton": {
+   "answers": {
+    "households": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "390,000",
+      "year": ""
+     }
+    ],
+    "population": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1,010,000",
+      "year": ""
+     }
+    ],
+    "road_miles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1,685",
+      "year": ""
+     }
+    ],
+    "vehicles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1.7",
+      "year": ""
+     }
+    ],
+    "walk_score": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "47",
+      "year": ""
+     }
+    ]
+   },
+   "name": "Edmonton, AB"
+  },
+  "ca/bc/burnaby": {
+   "answers": {
+    "households": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "100,000",
+      "year": ""
+     }
+    ],
+    "population": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "249,000",
+      "year": ""
+     }
+    ],
+    "road_miles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "415",
+      "year": ""
+     }
+    ],
+    "vehicles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1.3",
+      "year": ""
+     }
+    ],
+    "walk_score": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "66",
+      "year": ""
+     }
+    ]
+   },
+   "name": "Burnaby, BC"
+  },
+  "ca/bc/kelowna": {
+   "answers": {
+    "households": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "62,000",
+      "year": ""
+     }
+    ],
+    "population": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "144,000",
+      "year": ""
+     }
+    ],
+    "road_miles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "240",
+      "year": ""
+     }
+    ],
+    "vehicles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1.7",
+      "year": ""
+     }
+    ],
+    "walk_score": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "40",
+      "year": ""
+     }
+    ]
+   },
+   "name": "Kelowna, BC"
+  },
+  "ca/bc/richmond": {
+   "answers": {
+    "households": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "73,000",
+      "year": ""
+     }
+    ],
+    "population": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "209,000",
+      "year": ""
+     }
+    ],
+    "road_miles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "348",
+      "year": ""
+     }
+    ],
+    "vehicles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1.4",
+      "year": ""
+     }
+    ],
+    "walk_score": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "62",
+      "year": ""
+     }
+    ]
+   },
+   "name": "Richmond, BC"
+  },
+  "ca/bc/surrey": {
+   "answers": {
+    "households": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "185,000",
+      "year": ""
+     }
+    ],
+    "population": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "568,000",
+      "year": ""
+     }
+    ],
+    "road_miles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "948",
+      "year": ""
+     }
+    ],
+    "vehicles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1.5",
+      "year": ""
+     }
+    ],
+    "walk_score": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "52",
+      "year": ""
+     }
+    ]
+   },
+   "name": "Surrey, BC"
+  },
+  "ca/bc/vancouver": {
+   "answers": {
+    "households": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "280,000",
+      "year": ""
+     }
+    ],
+    "population": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "662,000",
+      "year": ""
+     }
+    ],
+    "road_miles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1,105",
+      "year": ""
+     }
+    ],
+    "vehicles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1.1",
+      "year": ""
+     }
+    ],
+    "walk_score": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "78",
+      "year": ""
+     }
+    ]
+   },
+   "name": "Vancouver, BC"
+  },
+  "ca/mb/winnipeg": {
+   "answers": {
+    "households": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "290,000",
+      "year": ""
+     }
+    ],
+    "population": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "749,000",
+      "year": ""
+     }
+    ],
+    "road_miles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1,250",
+      "year": ""
+     }
+    ],
+    "vehicles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1.6",
+      "year": ""
+     }
+    ],
+    "walk_score": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "52",
+      "year": ""
+     }
+    ]
+   },
+   "name": "Winnipeg, MB"
+  },
+  "ca/ns/halifax": {
+   "answers": {
+    "households": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "183,000",
+      "year": ""
+     }
+    ],
+    "population": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "439,000",
+      "year": ""
+     }
+    ],
+    "road_miles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "733",
+      "year": ""
+     }
+    ],
+    "vehicles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1.4",
+      "year": ""
+     }
+    ],
+    "walk_score": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "51",
+      "year": ""
+     }
+    ]
+   },
+   "name": "Halifax, NS"
+  },
+  "ca/on/brampton": {
+   "answers": {
+    "households": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "193,000",
+      "year": ""
+     }
+    ],
+    "population": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "657,000",
+      "year": ""
+     }
+    ],
+    "road_miles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1,100",
+      "year": ""
+     }
+    ],
+    "vehicles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1.7",
+      "year": ""
+     }
+    ],
+    "walk_score": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "40",
+      "year": ""
+     }
+    ]
+   },
+   "name": "Brampton, ON"
+  },
+  "ca/on/hamilton": {
+   "answers": {
+    "households": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "220,000",
+      "year": ""
+     }
+    ],
+    "population": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "569,000",
+      "year": ""
+     }
+    ],
+    "road_miles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "950",
+      "year": ""
+     }
+    ],
+    "vehicles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1.5",
+      "year": ""
+     }
+    ],
+    "walk_score": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "54",
+      "year": ""
+     }
+    ]
+   },
+   "name": "Hamilton, ON"
+  },
+  "ca/on/kitchener": {
+   "answers": {
+    "households": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "100,000",
+      "year": ""
+     }
+    ],
+    "population": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "256,000",
+      "year": ""
+     }
+    ],
+    "road_miles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "430",
+      "year": ""
+     }
+    ],
+    "vehicles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1.5",
+      "year": ""
+     }
+    ],
+    "walk_score": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "55",
+      "year": ""
+     }
+    ]
+   },
+   "name": "Kitchener, ON"
+  },
+  "ca/on/london": {
+   "answers": {
+    "households": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "173,000",
+      "year": ""
+     }
+    ],
+    "population": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "422,000",
+      "year": ""
+     }
+    ],
+    "road_miles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "700",
+      "year": ""
+     }
+    ],
+    "vehicles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1.5",
+      "year": ""
+     }
+    ],
+    "walk_score": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "53",
+      "year": ""
+     }
+    ]
+   },
+   "name": "London, ON"
+  },
+  "ca/on/mississauga": {
+   "answers": {
+    "households": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "244,575",
+      "year": ""
+     }
+    ],
+    "population": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "747,000",
+      "year": ""
+     }
+    ],
+    "road_miles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1,240",
+      "year": ""
+     }
+    ],
+    "vehicles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1.5",
+      "year": ""
+     }
+    ],
+    "walk_score": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "49",
+      "year": ""
+     }
+    ]
+   },
+   "name": "Mississauga, ON"
+  },
+  "ca/on/ottawa": {
+   "answers": {
+    "households": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "400,000",
+      "year": ""
+     }
+    ],
+    "population": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1,017,000",
+      "year": ""
+     }
+    ],
+    "road_miles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1,700",
+      "year": ""
+     }
+    ],
+    "vehicles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1.4",
+      "year": ""
+     }
+    ],
+    "walk_score": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "60",
+      "year": ""
+     }
+    ]
+   },
+   "name": "Ottawa, ON"
+  },
+  "ca/on/windsor": {
+   "answers": {
+    "households": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "90,000",
+      "year": ""
+     }
+    ],
+    "population": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "224,000",
+      "year": ""
+     }
+    ],
+    "road_miles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "375",
+      "year": ""
+     }
+    ],
+    "vehicles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1.6",
+      "year": ""
+     }
+    ],
+    "walk_score": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "52",
+      "year": ""
+     }
+    ]
+   },
+   "name": "Windsor, ON"
+  },
+  "ca/sk/regina": {
+   "answers": {
+    "households": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "87,000",
+      "year": ""
+     }
+    ],
+    "population": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "215,000",
+      "year": ""
+     }
+    ],
+    "road_miles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "360",
+      "year": ""
+     }
+    ],
+    "vehicles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1.7",
+      "year": ""
+     }
+    ],
+    "walk_score": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "42",
+      "year": ""
+     }
+    ]
+   },
+   "name": "Regina, SK"
+  },
+  "ca/sk/saskatoon": {
+   "answers": {
+    "households": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "125,000",
+      "year": ""
+     }
+    ],
+    "population": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "317,000",
+      "year": ""
+     }
+    ],
+    "road_miles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "530",
+      "year": ""
+     }
+    ],
+    "vehicles": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "1.7",
+      "year": ""
+     }
+    ],
+    "walk_score": [
+     {
+      "by": "personalize-transit",
+      "dt_added": "2026-12-09T03:02:53Z",
+      "kind": "found",
+      "source": "PersonalizeTransit.com, its table of Canadian cities",
+      "value": "44",
+      "year": ""
+     }
+    ]
+   },
+   "name": "Saskatoon, SK"
   },
   "cd": {
    "answers": {
