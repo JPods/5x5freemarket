@@ -205,10 +205,15 @@ A city in the United States has already given this land to cars. It can be taken
 
 ![Tulsa County by kind of place: acres, net tax per acre and net tax a year for walkable commercial, walkable recreational and car-centric areas](../../country/projects/images/tulsa-land-tax.svg)
 
-Walkable commercial areas are 0.7% of Tulsa County, Oklahoma, and pay about $401 million a year more
-than they cost to serve. Car-centric areas are 96% of the land and cost about $880 million a year
-more than they pay. Each acre is a small loss, $2,500 a year, but there are 351,800 of them. Net tax
-is the property and sales tax an acre pays less what it costs to serve: streets, pipes, police, fire.
+Walkable commercial areas are 0.7% of Tulsa County, Oklahoma, and pay 24% of its taxes: about $401
+million a year more than they cost to serve. Car-centric areas are 96% of the land, pay 76% of the
+taxes and take 97% of the cost: about $880 million a year more than they pay. Each acre is a small
+loss, $2,500 a year, but there are 351,800 of them. Net tax is the property and sales tax an acre
+pays less what it costs to serve: streets, pipes, police, fire.
+
+It is the national pattern. Walkable places are 1.2% of the land of the 35 largest metropolitan
+areas of the United States and make 19.1% of the nation's GDP [15]. Their rents and prices are 35
+to 45% higher, because there are so few of them: zoning makes most of them illegal to build.
 
 | Kind of place | Walk Score | Acres | Share of the land | Tax per acre | Cost to serve per acre | Net per acre | Net a year |
 |---|---|---|---|---|---|---|---|
@@ -252,3 +257,4 @@ the same form draw its own chart.
 12. US Department of Energy, Fact of the Week 1333, average occupants per trip, 2022: https://www.energy.gov/cmei/vehicles/articles/fotw-1333-march-11-2024-2022-average-number-occupants-trip-household
 13. TomTom Traffic Index: https://www.tomtom.com/traffic-index/
 14. Bill James, Tulsa land use and tax revenue, 2025, after Urban3 value-per-acre studies: https://www.urbanthree.com
+15. Smart Growth America and George Washington University, Foot Traffic Ahead 2023, as reported by the World Economic Forum, March 2023: https://www.weforum.org/stories/2023/03/why-walkable-urban-areas-are-america-s-efficient-economic-engines/

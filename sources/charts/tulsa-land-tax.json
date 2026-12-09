@@ -6,8 +6,37 @@
   "kind": "estimate",
   "note": "Acres are the split of Tulsa County by kind of place. Taxes and service costs per acre are estimates; a city's own assessor and budget should replace them.",
   "rows": [
-    {"name": "Walkable commercial", "walk_score": 75, "acres": 2500,   "tax_per_acre": 175500, "cost_per_acre": 15000, "color": "#1a9850"},
-    {"name": "Walkable recreational", "walk_score": 60, "acres": 10500, "tax_per_acre": 150,    "cost_per_acre": 3500,  "color": "#e0a100"},
-    {"name": "Car-centric",          "walk_score": 35, "acres": 351800, "tax_per_acre": 4000,   "cost_per_acre": 6500,  "color": "#d73027"}
-  ]
+    {
+      "name": "Walkable commercial",
+      "walk_score": 75,
+      "acres": 2500,
+      "tax_per_acre": 175500,
+      "cost_per_acre": 15000,
+      "color": "#1a9850"
+    },
+    {
+      "name": "Walkable recreational",
+      "walk_score": 60,
+      "acres": 10500,
+      "tax_per_acre": 150,
+      "cost_per_acre": 3500,
+      "color": "#e0a100"
+    },
+    {
+      "name": "Car-centric",
+      "walk_score": 35,
+      "acres": 351800,
+      "tax_per_acre": 4000,
+      "cost_per_acre": 6500,
+      "color": "#d73027"
+    }
+  ],
+  "compare": {
+    "label": "Walkable urban places in the 35 largest US metros",
+    "land_pct": 1.2,
+    "gdp_pct": 19.1,
+    "source": "Smart Growth America and George Washington University, Foot Traffic Ahead 2023; World Economic Forum, March 2023",
+    "url": "https://www.weforum.org/stories/2023/03/why-walkable-urban-areas-are-america-s-efficient-economic-engines/",
+    "kind": "measured"
+  }
 }
