@@ -13,9 +13,9 @@ import json, math, sys
 from xml.sax.saxutils import escape
 
 W, H = 1200, 560
-CX, CY, R = 185, 290, 133   # R cut 30% to print on one page (Bill 12-09)
-PULL = 28                       # how far the walkable slices stand out of the pie
-LEAD_X = 400                    # where the leaders meet the rows
+CX, CY, R = 150, 290, 93    # R cut 30% twice to print on one page (Bill 12-09)
+PULL = 20                       # how far the walkable slices stand out of the pie
+LEAD_X = 330                    # where the leaders meet the rows
 ZERO_X, NEG_W, POS_W = 965, 225, 150
 
 
