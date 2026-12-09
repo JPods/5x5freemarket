@@ -246,7 +246,8 @@
     "legend": {
       "guessed": "Dashed: our guess, or an AI draft. Rough, and better than nothing. Type over it.",
       "known": "Solid: found in a public source, or typed by you."
-    }
+    },
+    "estimate_note": "A wild guess at a mature network, based on government data. Actual networks will start in niches and deploy out based on market realities."
   },
   "brief": {
     "task": "Write a brief for the government of the COUNTRY in four parts. Use plain words. Each part ends in the outcome named. Begin with a one-page summary: four short paragraphs, one for each part, each with its single most important figure.",

@@ -33,8 +33,8 @@ def harvest(db, path, now):
         entries = place.setdefault('answers', {}).setdefault(a['id'], [])
         if any(e['value'] == a['value'] and e['source'] == a.get('source', '') for e in entries):
             continue
-        # A figure the person typed or a lookup found is kept as found; an AI draft stays a draft.
-        kind = 'draft' if a.get('kind') == 'draft' else 'found'
+        # A figure the person typed or a lookup found is kept as found; an AI draft or an estimate stays one.
+        kind = a.get('kind') if a.get('kind') in ('draft', 'guess') else 'found'
         entries.insert(0, {'value': a['value'], 'year': '', 'source': a.get('source', '') or 'given by ' + by[5:], 'kind': kind,
                            'by': by, 'dt_added': now, 'dt_form': form.get('dt_exported', '')})
         added += 1

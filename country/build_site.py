@@ -292,7 +292,7 @@ def questionnaire(site, data):
         head = '<th>Projects</th>' if with_projects else ''
         table += f'<h3>{esc(t.capitalize())}</h3><div class="scroll"><table><tr><th>Source</th><th>What it covers</th>{head}</tr>{rows}</table></div>'
     payload = json.dumps({'open': site['prompt_open'], 'close': site['prompt_close'], 'brief': site['brief'], 'fund': data['fund'], 'place': q['place'], 'kind': q['kind'],
-                          'sources': data['sources'], 'questions': data['questions'], 'lookup': q.get('lookup')}, ensure_ascii=False).replace('</', '<\\/')
+                          'sources': data['sources'], 'questions': data['questions'], 'lookup': q.get('lookup'), 'note': q['estimate_note']}, ensure_ascii=False).replace('</', '<\\/')
     text = ''.join(f'<p>{esc(p)}</p>' for p in q['text'])
     lk = q.get('lookup')
     # Best guess sits in the place row (Bill, 2026-12-08): type the place, press one button, and every blank row gets a figure.
@@ -320,7 +320,7 @@ def questionnaire(site, data):
 </div><aside class="result">
 <section><h2>3. {esc(q['fund_heading'])}</h2><p>{esc(q['fund_text'])}</p>
 <div class="place"><label>Sliver saved each year, % <input id="sliver" inputmode="decimal"></label><label>Yearly return, % <input id="return" inputmode="decimal"></label></div>
-<p id="fund"></p></section>
+<p id="fund"></p><p class="hint"><b>Note:</b> {esc(q['estimate_note'])}</p></section>
 <section><h2>4. Your prompt</h2><p>{esc(q['prompt_text'])}</p>
 <pre id="prompt"></pre>
 <div class="buttons"><button type="button" id="copy">Copy AI prompt and data</button> <button type="button" id="save2">Or save</button></div>

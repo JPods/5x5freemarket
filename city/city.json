@@ -112,207 +112,309 @@
     "states": {
      "AL": {
       "name": "Alabama",
-      "fips": "01"
+      "fips": "01",
+      "road_factor": 0.0042,
+      "walk": 36
      },
      "AK": {
       "name": "Alaska",
-      "fips": "02"
+      "fips": "02",
+      "road_factor": 0.0052,
+      "walk": 28
      },
      "AZ": {
       "name": "Arizona",
-      "fips": "04"
+      "fips": "04",
+      "road_factor": 0.0037,
+      "walk": 38
      },
      "AR": {
       "name": "Arkansas",
-      "fips": "05"
+      "fips": "05",
+      "road_factor": 0.0055,
+      "walk": 31
      },
      "CA": {
       "name": "California",
-      "fips": "06"
+      "fips": "06",
+      "road_factor": 0.0023,
+      "walk": 50
      },
      "CO": {
       "name": "Colorado",
-      "fips": "08"
+      "fips": "08",
+      "road_factor": 0.0032,
+      "walk": 44
      },
      "CT": {
       "name": "Connecticut",
-      "fips": "09"
+      "fips": "09",
+      "road_factor": 0.002,
+      "walk": 58
      },
      "DE": {
       "name": "Delaware",
-      "fips": "10"
+      "fips": "10",
+      "road_factor": 0.0026,
+      "walk": 48
      },
      "DC": {
       "name": "District of Columbia",
-      "fips": "11"
+      "fips": "11",
+      "road_factor": 0.0014,
+      "walk": 77
      },
      "FL": {
       "name": "Florida",
-      "fips": "12"
+      "fips": "12",
+      "road_factor": 0.0031,
+      "walk": 43
      },
      "GA": {
       "name": "Georgia",
-      "fips": "13"
+      "fips": "13",
+      "road_factor": 0.0035,
+      "walk": 40
      },
      "HI": {
       "name": "Hawaii",
-      "fips": "15"
+      "fips": "15",
+      "road_factor": 0.0025,
+      "walk": 60
      },
      "ID": {
       "name": "Idaho",
-      "fips": "16"
+      "fips": "16",
+      "road_factor": 0.0048,
+      "walk": 30
      },
      "IL": {
       "name": "Illinois",
-      "fips": "17"
+      "fips": "17",
+      "road_factor": 0.0034,
+      "walk": 52
      },
      "IN": {
       "name": "Indiana",
-      "fips": "18"
+      "fips": "18",
+      "road_factor": 0.004,
+      "walk": 38
      },
      "IA": {
       "name": "Iowa",
-      "fips": "19"
+      "fips": "19",
+      "road_factor": 0.0055,
+      "walk": 30
      },
      "KS": {
       "name": "Kansas",
-      "fips": "20"
+      "fips": "20",
+      "road_factor": 0.0065,
+      "walk": 31
      },
      "KY": {
       "name": "Kentucky",
-      "fips": "21"
+      "fips": "21",
+      "road_factor": 0.0043,
+      "walk": 35
      },
      "LA": {
       "name": "Louisiana",
-      "fips": "22"
+      "fips": "22",
+      "road_factor": 0.0038,
+      "walk": 37
      },
      "ME": {
       "name": "Maine",
-      "fips": "23"
+      "fips": "23",
+      "road_factor": 0.0046,
+      "walk": 42
      },
      "MD": {
       "name": "Maryland",
-      "fips": "24"
+      "fips": "24",
+      "road_factor": 0.0022,
+      "walk": 50
      },
      "MA": {
       "name": "Massachusetts",
-      "fips": "25"
+      "fips": "25",
+      "road_factor": 0.0022,
+      "walk": 62
      },
      "MI": {
       "name": "Michigan",
-      "fips": "26"
+      "fips": "26",
+      "road_factor": 0.0038,
+      "walk": 45
      },
      "MN": {
       "name": "Minnesota",
-      "fips": "27"
+      "fips": "27",
+      "road_factor": 0.0038,
+      "walk": 47
      },
      "MS": {
       "name": "Mississippi",
-      "fips": "28"
+      "fips": "28",
+      "road_factor": 0.0049,
+      "walk": 31
      },
      "MO": {
       "name": "Missouri",
-      "fips": "29"
+      "fips": "29",
+      "road_factor": 0.0045,
+      "walk": 42
      },
      "MT": {
       "name": "Montana",
-      "fips": "30"
+      "fips": "30",
+      "road_factor": 0.0078,
+      "walk": 27
      },
      "NE": {
       "name": "Nebraska",
-      "fips": "31"
+      "fips": "31",
+      "road_factor": 0.0065,
+      "walk": 31
      },
      "NV": {
       "name": "Nevada",
-      "fips": "32"
+      "fips": "32",
+      "road_factor": 0.0036,
+      "walk": 33
      },
      "NH": {
       "name": "New Hampshire",
-      "fips": "33"
+      "fips": "33",
+      "road_factor": 0.0034,
+      "walk": 43
      },
      "NJ": {
       "name": "New Jersey",
-      "fips": "34"
+      "fips": "34",
+      "road_factor": 0.0018,
+      "walk": 56
      },
      "NM": {
       "name": "New Mexico",
-      "fips": "35"
+      "fips": "35",
+      "road_factor": 0.0052,
+      "walk": 32
      },
      "NY": {
       "name": "New York",
-      "fips": "36"
+      "fips": "36",
+      "road_factor": 0.0021,
+      "walk": 68
      },
      "NC": {
       "name": "North Carolina",
-      "fips": "37"
+      "fips": "37",
+      "road_factor": 0.0035,
+      "walk": 39
      },
      "ND": {
       "name": "North Dakota",
-      "fips": "38"
+      "fips": "38",
+      "road_factor": 0.0085,
+      "walk": 25
      },
      "OH": {
       "name": "Ohio",
-      "fips": "39"
+      "fips": "39",
+      "road_factor": 0.0033,
+      "walk": 44
      },
      "OK": {
       "name": "Oklahoma",
-      "fips": "40"
+      "fips": "40",
+      "road_factor": 0.0055,
+      "walk": 30
      },
      "OR": {
       "name": "Oregon",
-      "fips": "41"
+      "fips": "41",
+      "road_factor": 0.0033,
+      "walk": 48
      },
      "PA": {
       "name": "Pennsylvania",
-      "fips": "42"
+      "fips": "42",
+      "road_factor": 0.003,
+      "walk": 52
      },
      "RI": {
       "name": "Rhode Island",
-      "fips": "44"
+      "fips": "44",
+      "road_factor": 0.0019,
+      "walk": 48
      },
      "SC": {
       "name": "South Carolina",
-      "fips": "45"
+      "fips": "45",
+      "road_factor": 0.0038,
+      "walk": 36
      },
      "SD": {
       "name": "South Dakota",
-      "fips": "46"
+      "fips": "46",
+      "road_factor": 0.0085,
+      "walk": 26
      },
      "TN": {
       "name": "Tennessee",
-      "fips": "47"
+      "fips": "47",
+      "road_factor": 0.0037,
+      "walk": 40
      },
      "TX": {
       "name": "Texas",
-      "fips": "48"
+      "fips": "48",
+      "road_factor": 0.0047,
+      "walk": 35
      },
      "UT": {
       "name": "Utah",
-      "fips": "49"
+      "fips": "49",
+      "road_factor": 0.0033,
+      "walk": 34
      },
      "VT": {
       "name": "Vermont",
-      "fips": "50"
+      "fips": "50",
+      "road_factor": 0.0052,
+      "walk": 44
      },
      "VA": {
       "name": "Virginia",
-      "fips": "51"
+      "fips": "51",
+      "road_factor": 0.0033,
+      "walk": 43
      },
      "WA": {
       "name": "Washington",
-      "fips": "53"
+      "fips": "53",
+      "road_factor": 0.0028,
+      "walk": 49
      },
      "WV": {
       "name": "West Virginia",
-      "fips": "54"
+      "fips": "54",
+      "road_factor": 0.0048,
+      "walk": 29
      },
      "WI": {
       "name": "Wisconsin",
-      "fips": "55"
+      "fips": "55",
+      "road_factor": 0.0042,
+      "walk": 46
      },
      "WY": {
       "name": "Wyoming",
-      "fips": "56"
+      "fips": "56",
+      "road_factor": 0.011,
+      "walk": 24
      },
      "PR": {
       "name": "Puerto Rico",
@@ -331,13 +433,18 @@
      "paste_button": "Fill the form from the AI's answer",
      "placeholder": "Paste the AI's answer here",
      "mark": "AI draft, check: "
+    },
+    "state_sources": {
+     "road_miles": "PersonalizeTransit.com: FHWA road miles per person for the state, times the population",
+     "walk_score": "PersonalizeTransit.com: the Walk Score average for the state"
     }
    },
    "save_text": "Save your form to your computer at any time, and open it here again to carry on. Return the saved file to the person who sent you this page: the sources you name are added to the list below for the next city.",
    "legend": {
     "guessed": "Dashed: our guess, or an AI draft. Rough, and better than nothing. Type over it.",
     "known": "Solid: found in a public source, or typed by you."
-   }
+   },
+   "estimate_note": "A wild guess at a mature network, based on government data. Actual networks will start in niches and deploy out based on market realities."
   },
   "resources": {
    "international": []

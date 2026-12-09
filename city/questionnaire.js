@@ -133,7 +133,7 @@
     const asked = bySector(q => !has(q) && !guessed(q), q => '- ' + q.text + (q.unit ? ' (' + q.unit + ')' : ''));
     const listed = DATA.sources.map(s => '- ' + s.name + (s.url ? ': ' + s.url : ''));
     const mine = state.sources.filter(s => s.name).map(s => '- ' + s.name + (s.url ? ': ' + s.url : '') + (s.covers ? ' (' + s.covers + ')' : ''));
-    const parts = [open];
+    const parts = [open, 'NOTE: ' + DATA.note + ' Say so where the brief gives a figure for the whole network.'];
     if (known.length) parts.push('What we already know. Check each figure, and say where you find a different one:\n\n' + known.join('\n\n'));
     if (guesses.length) parts.push('Our guesses. Each is rough. Replace each with the real figure and its source:\n\n' + guesses.join('\n\n'));
     if (asked.length) parts.push('What we do not yet know. Find each of these:\n\n' + asked.join('\n\n'));
@@ -193,7 +193,7 @@
       const place = KNOWN.places[key];
       if (!place) return;
       Object.entries(place.a || {}).forEach(([id, [value, year, src, kind]]) => {
-        const r = fillBlank(id, value, year, KNOWN.src[src], kind === 'draft' ? 'draft' : 'found');
+        const r = fillBlank(id, value, year, KNOWN.src[src], kind === 'draft' || kind === 'guess' ? kind : 'found');
         if (r) done[r].push(DATA.questions.find(q => q.id === id).text.toLowerCase());
       });
     });
@@ -283,6 +283,10 @@
       const r = fillBlank(id, (f.prefix || '') + (f.digits ? n.toFixed(f.digits) : Math.round(n).toLocaleString('en-US')), '', L.source);
       (r === 'kept' ? kept : filled).push(DATA.questions.find(q => q.id === id).text);
     });
+    // Road miles and Walk Score from the state's averages, the same figures PersonalizeTransit.com uses (Q93). Estimates: dashed.
+    const pop = v(vars[0]), S = L.state_sources || {};
+    if (st[1].road_factor && pop > 0 && fillBlank('road_miles', Math.round(pop * st[1].road_factor).toLocaleString('en-US'), '', S.road_miles, 'guess') === 'filled') filled.push('Road miles (estimate)');
+    if (st[1].walk && fillBlank('walk_score', String(st[1].walk), '', S.walk_score, 'guess') === 'filled') filled.push('Walk Score (estimate)');
     drawFacts(); changed();
     say('Found ' + best[col('NAME')] + '. Filled: ' + (filled.join(', ') || 'nothing') + '.' + (kept.length ? ' Kept the figure already there for: ' + kept.join(', ') + '.' : '') + ' Check each figure below.');
   }
