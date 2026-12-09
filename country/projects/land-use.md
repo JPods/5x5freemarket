@@ -203,13 +203,18 @@ Many cities have not yet given this land to cars. The choice is still open. The
 
 ### Tulsa: the land and the taxes it pays
 
-![Tulsa County by kind of place: acres, net tax per acre and net tax a year for walkable commercial, walkable recreational and car-centric areas](images/tulsa-land-tax.svg)
+![Tulsa County: 0.7% of the land pays 24% of the taxes; the car-centric 96% loses $880 million a year. One row for each kind of place: share of the land, share of the taxes, taxes less cost to serve](images/tulsa-land-tax.svg)
 
 Walkable commercial areas are 0.7% of Tulsa County, Oklahoma, and pay 24% of its taxes: about $401
 million a year more than they cost to serve. Car-centric areas are 96% of the land, pay 76% of the
 taxes and take 97% of the cost: about $880 million a year more than they pay. Each acre is a small
 loss, $2,500 a year, but there are 351,800 of them. Net tax is the property and sales tax an acre
 pays less what it costs to serve: streets, pipes, police, fire.
+
+Strong Towns shows how a city can do this arithmetic itself: divide each parcel's value and tax by its
+acres [16], and set the cost of keeping the streets and pipes against the taxes that pay for them
+[17, 18]. In Lafayette, Louisiana, the streets and pipes would cost $32 billion to replace; all the
+property they serve is worth $16 billion [17].
 
 It is the national pattern. Walkable places are 1.2% of the land of the 35 largest metropolitan
 areas of the United States and make 19.1% of the nation's GDP [15]. Their rents and prices are 35
@@ -258,3 +263,6 @@ the same form draw its own chart.
 13. TomTom Traffic Index: https://www.tomtom.com/traffic-index/
 14. Bill James, Tulsa land use and tax revenue, 2025, after Urban3 value-per-acre studies: https://www.urbanthree.com
 15. Smart Growth America and George Washington University, Foot Traffic Ahead 2023, as reported by the World Economic Forum, March 2023: https://www.weforum.org/stories/2023/03/why-walkable-urban-areas-are-america-s-efficient-economic-engines/
+16. Daniel Herriges, Value Per Acre Analysis: A How-To for Beginners, Strong Towns, October 19, 2018: https://www.strongtowns.org/journal/2018/10/19/value-per-acre-analysis-a-how-to-for-beginners
+17. Charles Marohn, The Real Reason Your City Has No Money, Strong Towns, January 2017: https://www.strongtowns.org/journal/2017/1/9/the-real-reason-your-city-has-no-money
+18. Nathan Hawryluk, How to #DoTheMath for Non-Math Majors, Strong Towns, February 2021: https://www.strongtowns.org/journal/2021/2/20/how-to-dothemath-for-non-math-majors
