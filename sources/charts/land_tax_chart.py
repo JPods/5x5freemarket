@@ -3,76 +3,86 @@
 
     python3 land_tax_chart.py tulsa-land-tax.json ../../country/projects/images/tulsa-land-tax.svg
 
-Three columns, one row for each kind of place: acres, net tax per acre a year, net tax a year.
-Each column has its own linear scale from zero. Net = tax per acre - service cost per acre.
-Every figure is drawn dashed when the JSON calls it an estimate.
+Bill, 2026-12-09: "The pie chart is shocking." The left is a pie of the acres: nearly all the land is
+car-centric. The right is the net tax each kind of place pays a year, one bar from zero on one linear
+scale, with acres x net per acre written under it: a small loss on each acre, times the acres, is the
+volume of the loss. Net = tax per acre - service cost per acre. Tax bars are dashed when estimates.
 """
-import json, sys
+import json, math, sys
 from xml.sax.saxutils import escape
 
-W, ROW_H, TOP, LEFT = 1400, 92, 120, 240
-COLS = [(LEFT, 330), (LEFT + 370, 380), (LEFT + 780, 370)]   # x, width of each column, labels included
-LABEL = 100   # room kept for a value's label beyond the longest bar on each side
+W, H = 1200, 660
+PIE_X, PIE_Y, R = 210, 290, 160
+BAR_X0, BAR_X1, BAR_TOP, BAR_BOT = 560, 1170, 130, 500   # the bar panel; the zero line falls where the data put it
 
 
-def money(v, unit=''):
-    s = f'${abs(v):,.0f}' if abs(v) < 1e6 else f'${abs(v) / 1e6:,.0f}M'
-    return ('−' if v < 0 else '+' if v > 0 else '') + s + unit
-
-
-def bars(x, w, values, fmt, dashed=False):
-    """One column: a zero line, then a bar for each row from zero, on one linear scale."""
-    lo, hi = min(0, *values), max(0, *values)
-    left = LABEL if lo < 0 else 0
-    right = LABEL if hi > 0 else 0
-    k = (w - left - right) / (hi - lo)
-    zero = x + left + (-lo) * k
-    out = [f'<line x1="{zero:.1f}" y1="{TOP - 8}" x2="{zero:.1f}" y2="{TOP + ROW_H * len(values)}" stroke="#555" stroke-width="1.5"/>']
-    for i, v in enumerate(values):
-        y = TOP + i * ROW_H + 26
-        a, b = sorted((zero, zero + v * k))
-        dash = ' stroke-dasharray="6 4"' if dashed else ''
-        out.append(f'<rect class="bar r{i}" x="{a:.1f}" y="{y}" width="{max(b - a, 1.5):.1f}" height="34"{dash}/>')
-        # the label sits outside the bar's end, on the side away from zero
-        if v >= 0:
-            out.append(f'<text x="{b + 6:.1f}" y="{y + 23}" class="v">{escape(fmt(v))}</text>')
-        else:
-            out.append(f'<text x="{a - 6:.1f}" y="{y + 23}" class="v" text-anchor="end">{escape(fmt(v))}</text>')
-    return out
+def money(v):
+    s = f'${abs(v):,.0f}' if abs(v) < 1e6 else f'${abs(v) / 1e6:,.0f} million'
+    return ('−' if v < 0 else '+' if v > 0 else '') + s
 
 
 def main(src, dst):
     d = json.load(open(src))
     rows = d['rows']
     acres = [r['acres'] for r in rows]
-    total_acres = sum(acres)
-    net_acre = [r['tax_per_acre'] - r['cost_per_acre'] for r in rows]
-    net = [a * n for a, n in zip(acres, net_acre)]
-    H = TOP + ROW_H * len(rows) + 80
-    est = d['kind'] == 'estimate'   # the per-acre taxes and costs; acres are the county's split
+    total = sum(acres)
+    per = [r['tax_per_acre'] - r['cost_per_acre'] for r in rows]
+    net = [a * p for a, p in zip(acres, per)]
+    est = d['kind'] == 'estimate'
     css = ''.join(f'.r{i}{{fill:{r["color"]}}}' for i, r in enumerate(rows))
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="100%" role="img" aria-label="{escape(d["title"])}">',
-         f'<style>text{{font-family:Helvetica,Arial,sans-serif;fill:#222}} .t{{font-size:26px;font-weight:bold}} .h{{font-size:17px;font-weight:bold}} '
-         f'.n{{font-size:17px}} .s{{font-size:13px;fill:#666}} .v{{font-size:16px}} .bar{{stroke:#333;stroke-width:1}} {css}</style>',
+         f'<style>text{{font-family:Helvetica,Arial,sans-serif;fill:#222}} .t{{font-size:26px;font-weight:bold}} .h{{font-size:20px;font-weight:bold}} '
+         f'.n{{font-size:16px}} .s{{font-size:13px;fill:#555}} .big{{font-size:19px;font-weight:bold}} .neg{{fill:#b2182b}} .pos{{fill:#1a7a40}} '
+         f'.seg{{stroke:white;stroke-width:1.5}} .bar{{stroke:#333;stroke-width:1}} {css}</style>',
          '<rect width="100%" height="100%" fill="white"/>',
          f'<text x="20" y="40" class="t">{escape(d["title"])}</text>',
-         f'<text x="20" y="66" class="s">{escape(d["source"])}</text>']
-    heads = ['Acres', 'Net tax per acre, a year', 'Net tax, a year']
-    for (x, w), h in zip(COLS, heads):
-        s.append(f'<text x="{x}" y="{TOP - 18}" class="h">{h}</text>')
+         f'<text x="20" y="64" class="s">{escape(d["source"])}</text>',
+         f'<text x="{PIE_X}" y="{PIE_Y - R - 22}" class="h" text-anchor="middle">Acres</text>']
+
+    # ---- pie of the acres, from twelve o'clock, clockwise
+    a0 = -math.pi / 2
+    for i, a in enumerate(acres):
+        a1 = a0 + 2 * math.pi * a / total
+        x0, y0 = PIE_X + R * math.cos(a0), PIE_Y + R * math.sin(a0)
+        x1, y1 = PIE_X + R * math.cos(a1), PIE_Y + R * math.sin(a1)
+        big = 1 if a1 - a0 > math.pi else 0
+        s.append(f'<path class="seg r{i}" d="M{PIE_X},{PIE_Y} L{x0:.1f},{y0:.1f} A{R},{R} 0 {big} 1 {x1:.1f},{y1:.1f} Z"/>')
+        a0 = a1
+    # legend under the pie
     for i, r in enumerate(rows):
-        y = TOP + i * ROW_H
-        s.append(f'<text x="20" y="{y + 42}" class="n">{escape(r["name"])}</text>')
-        s.append(f'<text x="20" y="{y + 62}" class="s">Walk Score {r["walk_score"]}</text>')
-    s += bars(*COLS[0], acres, lambda v: f'{v:,} ({v / total_acres:.1%})')
-    s += bars(*COLS[1], net_acre, money, est)
-    s += bars(*COLS[2], net, money, est)
-    yb = TOP + ROW_H * len(rows) + 30
-    s.append(f'<text x="20" y="{yb}" class="n">All {total_acres:,} acres together: {money(sum(net))} a year.</text>')
-    s.append(f'<text x="20" y="{yb + 28}" class="s">{escape(d["note"])}{' Dashed: estimate.' if est else ''}</text>')
+        y = PIE_Y + R + 30 + i * 24
+        s.append(f'<rect class="r{i}" x="{PIE_X - R}" y="{y - 13}" width="16" height="16"/>')
+        s.append(f'<text x="{PIE_X - R + 24}" y="{y}" class="n">{escape(r["name"])}: {acres[i]:,} acres, {acres[i] / total:.1%}</text>')
+
+    # ---- net tax a year: one linear scale from zero
+    lo, hi = min(0, *net), max(0, *net)
+    k = (BAR_BOT - BAR_TOP) / (hi - lo)
+    zero = BAR_TOP + hi * k
+    s.append(f'<text x="{(BAR_X0 + BAR_X1) / 2}" y="{BAR_TOP - 38}" class="h" text-anchor="middle">Net tax, a year</text>')
+    s.append(f'<line x1="{BAR_X0}" y1="{zero:.1f}" x2="{BAR_X1}" y2="{zero:.1f}" stroke="#555" stroke-width="1.5"/>')
+    s.append(f'<text x="{BAR_X0 - 6}" y="{zero + 5:.1f}" class="s" text-anchor="end">$0</text>')
+    slot = (BAR_X1 - BAR_X0) / len(rows)
+    bw = slot * 0.5
+    dash = ' stroke-dasharray="6 4"' if est else ''
+    for i, (r, v) in enumerate(zip(rows, net)):
+        cx = BAR_X0 + slot * (i + 0.5)
+        y0, y1 = sorted((zero, zero - v * k))
+        s.append(f'<rect class="bar r{i}" x="{cx - bw / 2:.1f}" y="{y0:.1f}" width="{bw:.1f}" height="{max(y1 - y0, 1.5):.1f}"{dash}/>')
+        cls = 'neg' if v < 0 else 'pos'
+        ly = y1 + 24 if v < 0 else y0 - 10   # the value sits beyond the bar's end
+        s.append(f'<text x="{cx:.1f}" y="{ly:.1f}" class="big {cls}" text-anchor="middle">{escape(money(v))}</text>')
+        # name and the multiplication that makes the volume, above the bar when it goes down, below when it goes up
+        ny = zero - 46 if v < 0 else zero + 22
+        s.append(f'<text x="{cx:.1f}" y="{ny:.1f}" class="n" text-anchor="middle">{escape(r["name"])}</text>')
+        s.append(f'<text x="{cx:.1f}" y="{ny + 18:.1f}" class="s" text-anchor="middle">{acres[i]:,} acres × {escape(money(per[i]))}</text>')
+
+    yb = H - 40
+    s.append(f'<text x="20" y="{yb}" class="n">All {total:,} acres together: <tspan class="big neg">{escape(money(sum(net)))} a year</tspan>. '
+             f'A small loss on each acre, times the acres, is the volume of the loss.</text>')
+    s.append(f'<text x="20" y="{yb + 24}" class="s">{escape(d["note"])}{" Dashed: estimate." if est else ""}</text>')
     s.append('</svg>')
     open(dst, 'w').write('\n'.join(s) + '\n')
-    print(dst, 'acres', total_acres, 'net', [f'{n:,}' for n in net], 'sum', f'{sum(net):,}')
+    print(dst, 'acres', total, 'net', [f'{n:,}' for n in net], 'sum', f'{sum(net):,}')
 
 
 if __name__ == '__main__':
