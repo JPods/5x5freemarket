@@ -201,6 +201,26 @@ day a person has 0.9 friends on the street; on a street with 200 vehicles a day,
 Many cities have not yet given this land to cars. The choice is still open. The
 [questionnaire](questionnaire.html) asks for the local figures.
 
+### Tulsa: the land and the taxes it pays
+
+![Tulsa County by kind of place: acres, net tax per acre and net tax a year for walkable commercial, walkable recreational and car-centric areas](images/tulsa-land-tax.svg)
+
+Walkable commercial areas are 0.7% of Tulsa County, Oklahoma, and pay about $401 million a year more
+than they cost to serve. Car-centric areas are 96% of the land and cost about $880 million a year
+more than they pay. Each acre is a small loss, $2,500 a year, but there are 351,800 of them. Net tax
+is the property and sales tax an acre pays less what it costs to serve: streets, pipes, police, fire.
+
+| Kind of place | Walk Score | Acres | Share of the land | Tax per acre | Cost to serve per acre | Net per acre | Net a year |
+|---|---|---|---|---|---|---|---|
+| Walkable commercial | 75 | 2,500 | 0.7% | $175,500 | $15,000 | +$160,500 | +$401 million |
+| Walkable recreational | 60 | 10,500 | 2.9% | $150 | $3,500 | −$3,350 | −$35 million |
+| Car-centric | 35 | 351,800 | 96.4% | $4,000 | $6,500 | −$2,500 | −$880 million |
+| All | | 364,800 | | | | | −$513 million |
+
+The taxes and costs per acre are estimates, not the assessor's figures [14]. The chart is drawn from
+`sources/charts/tulsa-land-tax.json` by `sources/charts/land_tax_chart.py`: a place's own figures in
+the same form draw its own chart.
+
 ## To check
 
 - Column spacing. 30 metres is from the JPods library page on land use. Another working note uses 25 metres, which gives 40 columns and 136 m² for each km.
@@ -213,6 +233,7 @@ Many cities have not yet given this land to cars. The choice is still open. The
 - The list of car speeds in 50 cities is from the JPods library page Faster, which says its source was moved. The source and the year are to be found again.
 - The motorcycle is counted at 30 km/h and the car at 48 km/h. In a city of motorcycles the speeds are to be measured locally.
 - The Boston and New York figures are taken from the two pictures, which list their sources. They have not been checked against those sources.
+- The Tulsa taxes and costs per acre are estimates made in 2025 after the pattern Urban3 and Strong Towns find in American cities. The Tulsa County assessor's parcel values and the county and city budgets are to replace them. The split of the county's acres by kind of place is also to be checked.
 - The pictures of Siena, Atlanta, Milwaukee and the car and bicycle parking were made by others. Their makers, where shown, are named on the pictures.
 
 ## Sources
@@ -230,3 +251,4 @@ Many cities have not yet given this land to cars. The choice is still open. The
 11. Amtrak, Specification 63, Track Design: https://amtrak.com/content/dam/projects/dotcom/english/public/documents/real-estate/Amtrak-Specification-063-Track-Design-060115.pdf
 12. US Department of Energy, Fact of the Week 1333, average occupants per trip, 2022: https://www.energy.gov/cmei/vehicles/articles/fotw-1333-march-11-2024-2022-average-number-occupants-trip-household
 13. TomTom Traffic Index: https://www.tomtom.com/traffic-index/
+14. Bill James, Tulsa land use and tax revenue, 2025, after Urban3 value-per-acre studies: https://www.urbanthree.com

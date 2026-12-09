@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 476" width="100%" role="img" aria-label="Tulsa County: land and the taxes it pays">
+<style>text{font-family:Helvetica,Arial,sans-serif;fill:#222} .t{font-size:26px;font-weight:bold} .h{font-size:17px;font-weight:bold} .n{font-size:17px} .s{font-size:13px;fill:#666} .v{font-size:16px} .bar{stroke:#333;stroke-width:1} .r0{fill:#1a9850}.r1{fill:#e0a100}.r2{fill:#d73027}</style>
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="40" class="t">Tulsa County: land and the taxes it pays</text>
+<text x="20" y="66" class="s">Bill James, RoadCostsTaxesGraphLosses_Tulsa.xlsx, July 2025, after the Urban3 / Strong Towns value-per-acre pattern</text>
+<text x="240" y="102" class="h">Acres</text>
+<text x="610" y="102" class="h">Net tax per acre, a year</text>
+<text x="1020" y="102" class="h">Net tax, a year</text>
+<text x="20" y="162" class="n">Walkable commercial</text>
+<text x="20" y="182" class="s">Walk Score 75</text>
+<text x="20" y="254" class="n">Walkable recreational</text>
+<text x="20" y="274" class="s">Walk Score 60</text>
+<text x="20" y="346" class="n">Car-centric</text>
+<text x="20" y="366" class="s">Walk Score 35</text>
+<line x1="240.0" y1="112" x2="240.0" y2="396" stroke="#555" stroke-width="1.5"/>
+<rect class="bar r0" x="240.0" y="146" width="1.6" height="34"/>
+<text x="247.6" y="169" class="v">2,500 (0.7%)</text>
+<rect class="bar r1" x="240.0" y="238" width="6.9" height="34"/>
+<text x="252.9" y="261" class="v">10,500 (2.9%)</text>
+<rect class="bar r2" x="240.0" y="330" width="230.0" height="34"/>
+<text x="476.0" y="353" class="v">351,800 (96.4%)</text>
+<line x1="713.7" y1="112" x2="713.7" y2="396" stroke="#555" stroke-width="1.5"/>
+<rect class="bar r0" x="713.7" y="146" width="176.3" height="34" stroke-dasharray="6 4"/>
+<text x="896.0" y="169" class="v">+$160,500</text>
+<rect class="bar r1" x="710.0" y="238" width="3.7" height="34" stroke-dasharray="6 4"/>
+<text x="704.0" y="261" class="v" text-anchor="end">−$3,350</text>
+<rect class="bar r2" x="710.9" y="330" width="2.7" height="34" stroke-dasharray="6 4"/>
+<text x="704.9" y="353" class="v" text-anchor="end">−$2,500</text>
+<line x1="1236.7" y1="112" x2="1236.7" y2="396" stroke="#555" stroke-width="1.5"/>
+<rect class="bar r0" x="1236.7" y="146" width="53.3" height="34" stroke-dasharray="6 4"/>
+<text x="1296.0" y="169" class="v">+$401M</text>
+<rect class="bar r1" x="1232.1" y="238" width="4.7" height="34" stroke-dasharray="6 4"/>
+<text x="1226.1" y="261" class="v" text-anchor="end">−$35M</text>
+<rect class="bar r2" x="1120.0" y="330" width="116.7" height="34" stroke-dasharray="6 4"/>
+<text x="1114.0" y="353" class="v" text-anchor="end">−$880M</text>
+<text x="20" y="426" class="n">All 364,800 acres together: −$513M a year.</text>
+<text x="20" y="454" class="s">Acres are the split of Tulsa County by kind of place. Taxes and service costs per acre are estimates; a city's own assessor and budget should replace them. Dashed: estimate.</text>
+</svg>
