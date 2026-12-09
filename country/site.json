@@ -247,7 +247,7 @@
       "guessed": "Dashed: our guess, or an AI draft. Rough, and better than nothing. Type over it.",
       "known": "Solid: found in a public source, or typed by you."
     },
-    "estimate_note": "A wild guess at a mature network, based on government data. Actual networks will start in niches and deploy out based on market realities."
+    "estimate_note": "A wild guess at a mature network, based on government data. Actual networks will start in niches and deploy out based on market realities. Within each of the three layers of the Physical Internet there are niches for alternatives: within the Middle-Mile, suspended, wheels-down and cable systems each have places where they have the advantage. A free market is needed to refine the alternatives to match the desires of the Wisdom of the Many."
   },
   "brief": {
     "task": "Write a brief for the government of the COUNTRY in four parts. Use plain words. Each part ends in the outcome named. Begin with a one-page summary: four short paragraphs, one for each part, each with its single most important figure.",
