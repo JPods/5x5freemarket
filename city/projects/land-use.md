@@ -203,13 +203,24 @@ A city in the United States has already given this land to cars. It can be taken
 
 ### Tulsa: the land and the taxes it pays
 
-![Tulsa County: a pie of the land, with each kind of place's taxes less its cost to serve, a year, drawn out to the right. Walkable commercial, 0.7% of the land, gains $401 million; car-centric, 69.9%, loses $638 million; undeveloped, 26.5%, loses $2 million; the county loses $274 million](../../country/projects/images/tulsa-land-pie.svg)
+![Tulsa County: a pie of the land, with each kind of place's taxes less its cost to serve, a year, drawn out to the right. Walkable commercial, 0.7% of the land, gains $401 million; car-centric, 69.9%, loses $638 million; undeveloped, 26.5%, loses $2 million; the land loses $274 million, and deferred road maintenance adds $434 million, $708 million in all](../../country/projects/images/tulsa-land-pie.svg)
 
 Walkable commercial areas are 0.7% of Tulsa County, Oklahoma, and pay 30% of its taxes: about $401
 million a year more than they cost to serve. Car-centric areas are 70% of the land and pay 70% of the
 taxes, but cost about $638 million a year more than they pay. Each acre is a small loss, $2,500 a
 year, but there are 255,012 of them. The farms, 27% of the land [19], pay little and cost little. Net tax
 is the property and sales tax an acre pays less what it costs to serve: streets, pipes, police, fire.
+
+The taxes counted are every layer's: state, county, cities and schools. Tulsa County's levies come
+to about $1.0 billion a year in property tax and $1.2 billion or more in sales tax [20]; the City of
+Tulsa's own taxes are $580 million of it [21]. A city's chart counts only the city's books.
+
+Budgets balance on paper. What does not show is the maintenance put off: 48% of Oklahoma's roads are
+in poor or fair condition, and each motorist pays $925 a year driving on roads in need of repair
+[22]. That is the Maintenance Deficit, the cost moved off the books and onto the roads and the
+drivers: about 469,200 vehicles in the county × $925, $434 million a year. With it the county's
+land loses about $708 million a year. Tulsa scores every street's condition [23] but publishes no
+backlog in dollars; when it does, that figure replaces this one.
 
 These are the figures we think every government should report to its citizens: what each acre pays
 in taxes and what it costs to serve. Most do not. This report can only guess at them from the best
@@ -226,7 +237,9 @@ to 45% higher, because there are so few of them: zoning makes most of them illeg
 | Walkable recreational | 60 | 10,500 | 2.9% | $150 | $3,500 | −$3,350 | −$35 million |
 | Car-centric | 35 | 255,012 | 69.9% | $4,000 | $6,500 | −$2,500 | −$638 million |
 | Undeveloped (farms) | | 96,788 | 26.5% | $15 | $40 | −$25 | −$2 million |
-| All | | 364,800 | | | | | −$274 million |
+| All the land | | 364,800 | | | | | −$274 million |
+| Maintenance Deficit, deferred | | 469,200 vehicles | | | | × −$925 | −$434 million |
+| All | | | | | | | −$708 million |
 
 The taxes and costs per acre are estimates, not the assessor's figures [14]. The chart is drawn from
 `sources/charts/tulsa-land-tax.json` by `sources/charts/land_pie_chart.py`: a place's own figures in
@@ -244,6 +257,7 @@ the same form draw its own chart.
 - The list of car speeds in 50 cities is from the JPods library page Faster, which says its source was moved. The source and the year are to be found again.
 - The motorcycle is counted at 30 km/h and the car at 48 km/h. In a city of motorcycles the speeds are to be measured locally.
 - The Boston and New York figures are taken from the two pictures, which list their sources. They have not been checked against those sources.
+- The county's 469,200 vehicles are an estimate: about 680,000 people × the City of Tulsa's 0.69 vehicles a person (ACS). The county's registrations should replace it, and the City's pavement backlog in dollars should replace the $925 a motorist.
 - The Tulsa taxes and costs per acre are estimates made in 2025 after the pattern Urban3 and Strong Towns find in American cities. The Tulsa County assessor's parcel values and the county and city budgets are to replace them. The split of the county's acres by kind of place is also to be checked. Undeveloped is the land in farms, 96,788 acres (USDA Census of Agriculture 2022), taken out of car-centric (Bill, Q107); its $15 tax and $40 cost an acre are guesses. The City of Tulsa's own value-per-acre study of 2017 is to be read for measured figures: https://www.cityoftulsa.org/media/7024/tulsavalueperacre-06-07-2017.pdf
 - The pictures of Siena, Atlanta, Milwaukee and the car and bicycle parking were made by others. Their makers, where shown, are named on the pictures.
 
@@ -268,3 +282,7 @@ the same form draw its own chart.
 17. Charles Marohn, The Real Reason Your City Has No Money, Strong Towns, January 2017: https://www.strongtowns.org/journal/2017/1/9/the-real-reason-your-city-has-no-money
 18. Nathan Hawryluk, How to #DoTheMath for Non-Math Majors, Strong Towns, February 2021: https://www.strongtowns.org/journal/2021/2/20/how-to-dothemath-for-non-math-majors
 19. USDA, Census of Agriculture 2022, Tulsa County profile: https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Oklahoma/cp40143.pdf
+20. Tulsa County, Annual Comprehensive Financial Report 2024 (unaudited): sales tax $52.3 million, ad valorem $101.5 million, net assessed value $8.13 billion, direct and overlapping mills; the countywide totals are our arithmetic: https://countyclerk.tulsacounty.org/audit/CAFR_2024_UNAUDITED.pdf
+21. City of Tulsa, FY26 Budget, Executive Summary: taxes $580.3 million, of which sales $354.2 million and property $109.1 million: https://www.cityoftulsa.org/media/28269/02-executive-summary.pdf
+22. American Society of Civil Engineers, Oklahoma Infrastructure Facts, December 2025: https://infrastructurereportcard.org/wp-content/uploads/2026/03/oklahoma-2026-fact-sheet-1.pdf
+23. City of Tulsa, Pavement Condition Index presentation: https://www.cityoftulsa.org/media/7018/pci_presentation.pdf

@@ -49,5 +49,16 @@
     "url": "https://www.weforum.org/stories/2023/03/why-walkable-urban-areas-are-america-s-efficient-economic-engines/",
     "kind": "measured"
   },
-  "place_name": "Tulsa County"
+  "place_name": "Tulsa County",
+  "layers": "Taxes counted: every layer (state, county, cities, schools), about $1.0B property and $1.2B+ sales tax a year in the county. The City of Tulsa alone: $580M.",
+  "maintenance_deficit": {
+    "name": "Maintenance Deficit, deferred",
+    "vehicles": 469200,
+    "vehicles_basis": "Tulsa County population about 680,000 × 0.69 vehicles a person (City of Tulsa, ACS); an estimate",
+    "per_motorist": 925,
+    "source": "ASCE, Oklahoma infrastructure facts, December 2025: each motorist pays $925 a year driving on roads in need of repair",
+    "url": "https://infrastructurereportcard.org/wp-content/uploads/2026/03/oklahoma-2026-fact-sheet-1.pdf",
+    "kind": "estimate",
+    "why": "Budgets balance by deferring maintenance; the deferral is the hidden deficit (Bill 12-10, Q119)."
+  }
 }

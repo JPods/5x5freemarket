@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="100%" role="img" aria-label="Tulsa County: the land and what it earns or loses">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="100%" role="img" aria-label="Tulsa County: the land and what it earns or loses">
 <style>text{font-family:Helvetica,Arial,sans-serif;fill:#222} .t{font-size:25px;font-weight:bold} .h{font-size:16px;font-weight:bold} .n{font-size:16px;font-weight:bold} .s{font-size:13px;fill:#555} .p{font-size:15px;font-weight:bold} .neg{fill:#b2182b} .pos{fill:#1a7a40} .w{fill:#fff} .seg{stroke:#fff;stroke-width:1.5} .lead{stroke:#666;stroke-width:1;fill:none} .r0{fill:#1a9850}.r1{fill:#e0a100}.r2{fill:#d73027}.r3{fill:#b8ad8a}</style>
 <rect width="100%" height="100%" fill="white"/>
 <text x="20" y="40" class="t">Tulsa County: the land and what it earns or loses</text>
@@ -16,39 +16,46 @@
 <text x="336" y="139" class="n">Undeveloped</text>
 <text x="336" y="158" class="s">26.5% of the land</text>
 <text x="336" y="175" class="s">0.1% of the taxes</text>
-<rect x="964.1" y="130" width="1.5" height="26" fill="#d73027" stroke="#333" stroke-width=".8" stroke-dasharray="5 3"/>
-<text x="956.1" y="149" class="p neg" text-anchor="end">−$2M</text>
+<rect x="964.2" y="130" width="1.5" height="26" fill="#d73027" stroke="#333" stroke-width=".8" stroke-dasharray="5 3"/>
+<text x="956.2" y="149" class="p neg" text-anchor="end">−$2M</text>
 <text x="740" y="175" class="s">96,788 acres × −$25 an acre</text>
 <path class="lead" d="M267.0,290.0 C327.0,290.0 270,221 330,221"/>
 <circle cx="267.0" cy="290.0" r="2.5" fill="#666"/>
 <text x="336" y="217" class="n">Walkable commercial</text>
 <text x="336" y="236" class="s">0.7% of the land</text>
 <text x="336" y="253" class="s">30.0% of the taxes</text>
-<rect x="965.0" y="208" width="141.6" height="26" fill="#1a9850" stroke="#333" stroke-width=".8" stroke-dasharray="5 3"/>
-<text x="1035.8" y="227" class="p w" text-anchor="middle">+$401M</text>
+<rect x="965.0" y="208" width="127.5" height="26" fill="#1a9850" stroke="#333" stroke-width=".8" stroke-dasharray="5 3"/>
+<text x="1028.8" y="227" class="p w" text-anchor="middle">+$401M</text>
 <text x="740" y="253" class="s">2,500 acres × +$160,500 an acre</text>
 <path class="lead" d="M266.4,300.8 C326.4,300.8 270,299 330,299"/>
 <circle cx="266.4" cy="300.8" r="2.5" fill="#666"/>
 <text x="336" y="295" class="n">Walkable recreational</text>
 <text x="336" y="314" class="s">2.9% of the land</text>
 <text x="336" y="331" class="s">0.1% of the taxes</text>
-<rect x="952.6" y="286" width="12.4" height="26" fill="#d73027" stroke="#333" stroke-width=".8" stroke-dasharray="5 3"/>
-<text x="944.6" y="305" class="p neg" text-anchor="end">−$35M</text>
+<rect x="953.8" y="286" width="11.2" height="26" fill="#d73027" stroke="#333" stroke-width=".8" stroke-dasharray="5 3"/>
+<text x="945.8" y="305" class="p neg" text-anchor="end">−$35M</text>
 <text x="740" y="331" class="s">10,500 acres × −$3,350 an acre</text>
 <path class="lead" d="M224.0,352.7 C284.0,352.7 270,377 330,377"/>
 <circle cx="224.0" cy="352.7" r="2.5" fill="#666"/>
 <text x="336" y="373" class="n">Car-centric</text>
 <text x="336" y="392" class="s">69.9% of the land</text>
 <text x="336" y="409" class="s">69.8% of the taxes</text>
-<rect x="740.0" y="364" width="225.0" height="26" fill="#d73027" stroke="#333" stroke-width=".8" stroke-dasharray="5 3"/>
-<text x="852.5" y="383" class="p w" text-anchor="middle">−$638M</text>
+<rect x="762.4" y="364" width="202.6" height="26" fill="#d73027" stroke="#333" stroke-width=".8" stroke-dasharray="5 3"/>
+<text x="863.7" y="383" class="p w" text-anchor="middle">−$638M</text>
 <text x="740" y="409" class="s">255,012 acres × −$2,500 an acre</text>
 <line x1="330" y1="424" x2="1180" y2="424" stroke="#999"/>
-<text x="336" y="461" class="n">All of Tulsa County</text>
-<rect x="868.3" y="442" width="96.7" height="26" fill="#d73027" stroke="#333" stroke-width=".8" stroke-dasharray="5 3"/>
-<text x="916.7" y="461" class="p w" text-anchor="middle">−$274M</text>
-<line x1="965" y1="108" x2="965" y2="476" stroke="#333" stroke-width="1.2"/>
-<text x="20" y="506" class="s">Acres: Bill James 2025; undeveloped is the land in farms (USDA 2022), taken out of car-centric. Taxes and costs per acre are estimates, to be replaced by the assessor's and the budgets' figures.</text>
-<text x="20" y="526" class="s">Dashed: estimate. The walkable slices are drawn true to size and pulled out of the pie.</text>
-<text x="20" y="546" class="s">Nationally, walkable places are 1.2% of the land of the 35 largest US metros and make 19.1% of GDP, measured: Foot Traffic Ahead 2023; World Economic Forum.</text>
+<text x="336" y="451" class="n">Maintenance Deficit, deferred</text>
+<text x="336" y="470" class="s">roads in need of repair: ASCE Oklahoma 2026</text>
+<rect x="827.1" y="442" width="137.9" height="26" fill="#d73027" stroke="#333" stroke-width=".8" stroke-dasharray="5 3"/>
+<text x="896.0" y="461" class="p w" text-anchor="middle">−$434M</text>
+<text x="740" y="487" class="s">469,200 vehicles × $925 a motorist</text>
+<line x1="330" y1="502" x2="1180" y2="502" stroke="#999"/>
+<text x="336" y="539" class="n">All of Tulsa County: land + deferred</text>
+<rect x="740.0" y="520" width="225.0" height="26" fill="#d73027" stroke="#333" stroke-width=".8" stroke-dasharray="5 3"/>
+<text x="852.5" y="539" class="p w" text-anchor="middle">−$708M</text>
+<line x1="965" y1="108" x2="965" y2="554" stroke="#333" stroke-width="1.2"/>
+<text x="20" y="606" class="s">Taxes counted: every layer (state, county, cities, schools), about $1.0B property and $1.2B+ sales tax a year in the county. The City of Tulsa alone: $580M.</text>
+<text x="20" y="626" class="s">Acres: Bill James 2025; undeveloped is the land in farms (USDA 2022), taken out of car-centric. Taxes and costs per acre are estimates, to be replaced by the assessor's and the budgets' figures.</text>
+<text x="20" y="646" class="s">Dashed: estimate. The walkable slices are drawn true to size and pulled out of the pie.</text>
+<text x="20" y="666" class="s">Nationally, walkable places are 1.2% of the land of the 35 largest US metros and make 19.1% of GDP, measured: Foot Traffic Ahead 2023; World Economic Forum.</text>
 </svg>

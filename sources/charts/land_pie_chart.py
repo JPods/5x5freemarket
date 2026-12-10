@@ -12,7 +12,7 @@ with acres x net per acre under it. Estimates are dashed.
 import json, math, sys
 from xml.sax.saxutils import escape
 
-W, H = 1200, 560
+W, H = 1200, 680
 CX, CY, R = 150, 290, 93    # R cut 30% twice to print on one page (Bill 12-09)
 PULL = 20                       # how far the walkable slices stand out of the pie
 LEAD_X = 330                    # where the leaders meet the rows
@@ -38,7 +38,10 @@ def main(src, dst):
     tot = sum(acres)
     net = [r['acres'] * (r['tax_per_acre'] - r['cost_per_acre']) for r in rows]
     tax = [r['acres'] * r['tax_per_acre'] for r in rows]
-    scale = min(NEG_W / max(-min(net), 1), POS_W / max(max(net), 1))
+    md = d.get('maintenance_deficit')          # deferred maintenance, below the land rows (Bill 12-10, Q119)
+    md_net = -md['vehicles'] * md['per_motorist'] if md else 0
+    total = sum(net) + md_net
+    scale = min(NEG_W / max(-min(net + [total]), 1), POS_W / max(max(net), 1))
     css = ''.join(f'.r{i}{{fill:{r["color"]}}}' for i, r in enumerate(rows))
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="100%" role="img" aria-label="{escape(d["title"])}">',
          '<style>text{font-family:Helvetica,Arial,sans-serif;fill:#222} .t{font-size:25px;font-weight:bold} '
@@ -100,12 +103,23 @@ def main(src, dst):
             s.append(f'<text x="{x + w + 8:.1f}" y="{y + 19}" class="p {cls}">{lab}</text>')
         s.append(f'<text x="{ZERO_X - NEG_W}" y="{y + 45}" class="s">{acres[i]:,} acres × {escape(money(net[i] // acres[i]))} an acre</text>')
     y = top + len(rows) * gap
+    if md:
+        s.append(f'<line x1="{LEAD_X}" y1="{y - 18}" x2="{W - 20}" y2="{y - 18}" stroke="#999"/>')
+        s.append(f'<text x="{LEAD_X + 6}" y="{y + 9}" class="n">{escape(md["name"])}</text>')
+        s.append(f'<text x="{LEAD_X + 6}" y="{y + 28}" class="s">roads in need of repair: ASCE Oklahoma 2026</text>')
+        w = abs(md_net) * scale
+        s.append(f'<rect x="{ZERO_X - w:.1f}" y="{y}" width="{w:.1f}" height="26" fill="#d73027" stroke="#333" stroke-width=".8" stroke-dasharray="5 3"/>')
+        s.append(f'<text x="{ZERO_X - w / 2:.1f}" y="{y + 19}" class="p w" text-anchor="middle">{escape(money(md_net, short=True))}</text>')
+        s.append(f'<text x="{ZERO_X - NEG_W}" y="{y + 45}" class="s">{md["vehicles"]:,} vehicles × ${md["per_motorist"]:,} a motorist</text>')
+        y += gap
     s.append(f'<line x1="{LEAD_X}" y1="{y - 18}" x2="{W - 20}" y2="{y - 18}" stroke="#999"/>')
-    s.append(f'<text x="{LEAD_X + 6}" y="{y + 19}" class="n">All of {escape(d["place_name"])}</text>')
-    w = abs(sum(net)) * scale
+    s.append(f'<text x="{LEAD_X + 6}" y="{y + 19}" class="n">All of {escape(d["place_name"])}{": land + deferred" if md else ""}</text>')
+    w = abs(total) * scale
     s.append(f'<rect x="{ZERO_X - w:.1f}" y="{y}" width="{w:.1f}" height="26" fill="#d73027" stroke="#333" stroke-width=".8" stroke-dasharray="5 3"/>')
-    s.append(f'<text x="{ZERO_X - w / 2:.1f}" y="{y + 19}" class="p w" text-anchor="middle">{escape(money(sum(net), short=True))}</text>')
+    s.append(f'<text x="{ZERO_X - w / 2:.1f}" y="{y + 19}" class="p w" text-anchor="middle">{escape(money(total, short=True))}</text>')
     s.append(f'<line x1="{ZERO_X}" y1="{top - 22}" x2="{ZERO_X}" y2="{y + 34}" stroke="#333" stroke-width="1.2"/>')
+    if d.get('layers'):
+        s.append(f'<text x="20" y="{H - 74}" class="s">{escape(d["layers"])}</text>')
     s.append(f'<text x="20" y="{H - 54}" class="s">{escape(d["note"])}</text>')
     s.append(f'<text x="20" y="{H - 34}" class="s">Dashed: estimate. The walkable slices are drawn true to size and pulled out of the pie.</text>')
     cmp = d.get('compare')
@@ -115,7 +129,7 @@ def main(src, dst):
     open(dst, 'w').write('\n'.join(s) + '\n')
     for i, r in enumerate(rows):
         print(f'{r["name"]:22} {acres[i]:>8,} {100 * acres[i] / tot:5.1f}%  net {net[i]:>14,}')
-    print('all', f'{sum(net):,}', 'acres', f'{tot:,}')
+    print('land', f'{sum(net):,}', 'deferred', f'{md_net:,}', 'all', f'{total:,}', 'acres', f'{tot:,}')
 
 
 if __name__ == '__main__':
