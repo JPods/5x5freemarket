@@ -60,5 +60,20 @@
     "url": "https://infrastructurereportcard.org/wp-content/uploads/2026/03/oklahoma-2026-fact-sheet-1.pdf",
     "kind": "estimate",
     "why": "Budgets balance by deferring maintenance; the deferral is the hidden deficit (Bill 12-10, Q119)."
+  },
+  "forecast": {
+    "shift": 0.6,
+    "shift_basis": "car-miles cut where cities turned walkable (the PersonalizeTransit.com ★ assumption)",
+    "road_miles": 3750,
+    "road_miles_basis": "City of Tulsa 2,276 road miles × county/city population (680,000 / 413,000); an estimate",
+    "lanes_per_road_mile": 2,
+    "lane_cut": 0.8,
+    "per_lane_mile": 25000,
+    "miles_per_vehicle": 12000,
+    "pod_share": 0.5,
+    "fare_per_mile": 2.0,
+    "local_share": 0.05,
+    "source": "PersonalizeTransit.com model (Bill 12-10): lanes retired = 80% of the car-miles cut; local governments get 5% of pod fares at $2 a mile on half the miles cut, the rest go to bikes",
+    "kind": "forecast"
   }
 }

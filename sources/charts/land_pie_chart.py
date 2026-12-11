@@ -12,7 +12,7 @@ with acres x net per acre under it. Estimates are dashed.
 import json, math, sys
 from xml.sax.saxutils import escape
 
-W, H = 1200, 680
+W, H = 1200, 860
 CX, CY, R = 150, 290, 93    # R cut 30% twice to print on one page (Bill 12-09)
 PULL = 20                       # how far the walkable slices stand out of the pie
 LEAD_X = 330                    # where the leaders meet the rows
@@ -41,7 +41,18 @@ def main(src, dst):
     md = d.get('maintenance_deficit')          # deferred maintenance, below the land rows (Bill 12-10, Q119)
     md_net = -md['vehicles'] * md['per_motorist'] if md else 0
     total = sum(net) + md_net
-    scale = min(NEG_W / max(-min(net + [total]), 1), POS_W / max(max(net), 1))
+    fc = d.get('forecast')                     # JPods forecasts, dotted (Bill 12-10: "yes", forecast rows on the county chart)
+    fcs = []
+    if fc:
+        lanes = round(fc['road_miles'] * fc['lanes_per_road_mile'] * fc['shift'] * fc['lane_cut'])
+        cut = (md['vehicles'] if md else 0) * fc['miles_per_vehicle'] * fc['shift']
+        pod = cut * fc['pod_share']
+        fcs = [('Forecast: maintenance avoided', lanes * fc['per_lane_mile'],
+                f'{lanes:,} lane miles retired × ${fc["per_lane_mile"]:,}'),
+               (f"Forecast: local {fc['local_share']:.0%} of pod fares", pod * fc['fare_per_mile'] * fc['local_share'],
+                f'{pod / 1e9:.2f}B pod-miles × ${fc["fare_per_mile"]:.2f}')]
+    after = total + sum(v for _, v, _ in fcs)
+    scale = min(NEG_W / max(-min(net + [total, after]), 1), POS_W / max(max(net + [v for _, v, _ in fcs]), 1))
     css = ''.join(f'.r{i}{{fill:{r["color"]}}}' for i, r in enumerate(rows))
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="100%" role="img" aria-label="{escape(d["title"])}">',
          '<style>text{font-family:Helvetica,Arial,sans-serif;fill:#222} .t{font-size:25px;font-weight:bold} '
@@ -117,11 +128,26 @@ def main(src, dst):
     w = abs(total) * scale
     s.append(f'<rect x="{ZERO_X - w:.1f}" y="{y}" width="{w:.1f}" height="26" fill="#d73027" stroke="#333" stroke-width=".8" stroke-dasharray="5 3"/>')
     s.append(f'<text x="{ZERO_X - w / 2:.1f}" y="{y + 19}" class="p w" text-anchor="middle">{escape(money(total, short=True))}</text>')
+    if fcs:
+        sg = 58
+        y += sg
+        for name, v, sub in fcs:
+            w = abs(v) * scale
+            s.append(f'<text x="{LEAD_X + 6}" y="{y + 9}" class="n">{escape(name)}</text>')
+            s.append(f'<text x="{LEAD_X + 6}" y="{y + 28}" class="s">{escape(sub)}</text>')
+            s.append(f'<rect x="{ZERO_X:.1f}" y="{y}" width="{w:.1f}" height="26" fill="#1a9850" fill-opacity=".55" stroke="#333" stroke-width="1.2" stroke-dasharray="1.5 2.5"/>')
+            s.append(f'<text x="{ZERO_X + w + 8:.1f}" y="{y + 19}" class="p pos">{escape(money(v, short=True))}</text>')
+            y += sg
+        s.append(f'<line x1="{LEAD_X}" y1="{y - 18}" x2="{W - 20}" y2="{y - 18}" stroke="#999"/>')
+        s.append(f'<text x="{LEAD_X + 6}" y="{y + 19}" class="n">After JPods (forecast)</text>')
+        w = abs(after) * scale
+        s.append(f'<rect x="{ZERO_X - w:.1f}" y="{y}" width="{w:.1f}" height="26" fill="#d73027" stroke="#333" stroke-width="1.2" stroke-dasharray="1.5 2.5"/>')
+        s.append(f'<text x="{ZERO_X - w / 2:.1f}" y="{y + 19}" class="p w" text-anchor="middle">{escape(money(after, short=True))}</text>')
     s.append(f'<line x1="{ZERO_X}" y1="{top - 22}" x2="{ZERO_X}" y2="{y + 34}" stroke="#333" stroke-width="1.2"/>')
     if d.get('layers'):
         s.append(f'<text x="20" y="{H - 74}" class="s">{escape(d["layers"])}</text>')
     s.append(f'<text x="20" y="{H - 54}" class="s">{escape(d["note"])}</text>')
-    s.append(f'<text x="20" y="{H - 34}" class="s">Dashed: estimate. The walkable slices are drawn true to size and pulled out of the pie.</text>')
+    s.append(f'<text x="20" y="{H - 34}" class="s">{"Dotted: JPods forecast. " if fcs else ""}Dashed: estimate. The walkable slices are drawn true to size and pulled out of the pie.</text>')
     cmp = d.get('compare')
     if cmp:
         s.append(f'<text x="20" y="{H - 14}" class="s">Nationally, walkable places are {cmp["land_pct"]}% of the land of the 35 largest US metros and make {cmp["gdp_pct"]}% of GDP, measured: Foot Traffic Ahead 2023; World Economic Forum.</text>')
@@ -130,6 +156,9 @@ def main(src, dst):
     for i, r in enumerate(rows):
         print(f'{r["name"]:22} {acres[i]:>8,} {100 * acres[i] / tot:5.1f}%  net {net[i]:>14,}')
     print('land', f'{sum(net):,}', 'deferred', f'{md_net:,}', 'all', f'{total:,}', 'acres', f'{tot:,}')
+    for name, v, sub in fcs:
+        print(name, f'{v:,.0f}', sub)
+    print('after', f'{after:,.0f}')
 
 
 if __name__ == '__main__':

@@ -203,7 +203,7 @@ Many cities have not yet given this land to cars. The choice is still open. The
 
 ### Tulsa: the land and the taxes it pays
 
-![Tulsa County: a pie of the land, with each kind of place's taxes less its cost to serve, a year, drawn out to the right. Walkable commercial, 0.7% of the land, gains $401 million; car-centric, 69.9%, loses $638 million; undeveloped, 26.5%, loses $2 million; the land loses $274 million, and deferred road maintenance adds $434 million, $708 million in all](images/tulsa-land-pie.svg)
+![Tulsa County: a pie of the land, with each kind of place's taxes less its cost to serve, a year, drawn out to the right. Walkable commercial, 0.7% of the land, gains $401 million; car-centric, 69.9%, loses $638 million; undeveloped, 26.5%, loses $2 million; the land loses $274 million, and deferred road maintenance adds $434 million, $708 million in all; dotted JPods forecasts, $90 million of maintenance avoided and $169 million as local governments' 5% of pod fares, leave $449 million](images/tulsa-land-pie.svg)
 
 Walkable commercial areas are 0.7% of Tulsa County, Oklahoma, and pay 30% of its taxes: about $401
 million a year more than they cost to serve. Car-centric areas are 70% of the land and pay 70% of the
@@ -222,6 +222,14 @@ drivers: about 469,200 vehicles in the county × $925, $434 million a year. With
 land loses about $708 million a year. Tulsa scores every street's condition [23] but publishes no
 backlog in dollars; when it does, that figure replaces this one.
 
+What JPods could change is drawn dotted, as a forecast. If 60% of car-miles move off the roads, as
+in cities that turned walkable, 80% as many lane miles can be retired: about 3,600 of the county's
+roughly 7,500 lane miles, at $25,000 a lane mile a year, $90 million of maintenance avoided. Half
+the car-miles cut ride pods and half go to bikes on streets made safe for them; at $2 a mile, local
+governments' 5% of pod fares is about $169 million a year. The loss falls from $708 million to
+about $449 million. These are the same assumptions PersonalizeTransit.com uses, and each one is
+there to be argued with.
+
 These are the figures we think every government should report to its citizens: what each acre pays
 in taxes and what it costs to serve. Most do not. This report can only guess at them from the best
 sources it can find; a city's own data should replace them. A guess is at least an attempt; if it is
@@ -239,7 +247,10 @@ to 45% higher, because there are so few of them: zoning makes most of them illeg
 | Undeveloped (farms) | | 96,788 | 26.5% | $15 | $40 | −$25 | −$2 million |
 | All the land | | 364,800 | | | | | −$274 million |
 | Maintenance Deficit, deferred | | 469,200 vehicles | | | | × −$925 | −$434 million |
-| All | | | | | | | −$708 million |
+| All, today | | | | | | | −$708 million |
+| Forecast: maintenance avoided | | 3,600 lane miles | | | | × $25,000 | +$90 million |
+| Forecast: local 5% of pod fares | | 1.69 billion pod-miles | | | | × $2 × 5% | +$169 million |
+| After JPods (forecast) | | | | | | | −$449 million |
 
 The taxes and costs per acre are estimates, not the assessor's figures [14]. The chart is drawn from
 `sources/charts/tulsa-land-tax.json` by `sources/charts/land_pie_chart.py`: a place's own figures in
